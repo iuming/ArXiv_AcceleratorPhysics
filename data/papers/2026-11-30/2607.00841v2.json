@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2607.00841v2",
+  "url": "https://arxiv.org/abs/2607.00841v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.00841v2.pdf",
+  "title": "Real-Time FPGA-Based SiPM Detector Emulation Using a Temporally Quantized Model",
+  "abstract": "We present a real-time hardware emulator of silicon photomultiplier (SiPM) signals. Photon-level hits are generated live on a system-on-chip processor or streamed from a host using the open-source SimSiPM library, which models crosstalk, afterpulsing, dark counts, and cell recovery. These hits are quantized upstream into 0.8 ns bins with summed amplitudes. A field-programmable gate array (FPGA) synthesizes the waveform using a pre-convolution stage to preserve sub-cycle timing, followed by three one-pole recursive filters. Look-ahead transformed to run at 156.25 MHz, these filters generate one rising and two decaying exponentials at 1.25 gigasamples per second (GS/s), which are then interpolated to 2.5 GS/s. A C simulation of the core matches the register-transfer-level implementation bit-for-bit across nine test sequences. Across six sets of time constants and closely spaced pile-up events, the core agrees with a double-precision reference model to within 1.1 least-significant bits and clips cleanly at full scale. At the analog output, measured waveforms match the simulated core output (convolved with a fitted output-chain model verified on five independent parameter sets) to within 0.5% RMS of the peak on the pulse body and 2.4% at the peak. The system achieves a period jitter of 29 ps RMS and sustains a real-time throughput of 55 million non-empty bins per second per channel (up to 78 million without data loss). Finally, live SimSiPM simulations reach the analog output without altering the mean photoelectron count or crosstalk probability. When calibrated against a Hamamatsu S13360 sensor under a pulsed laser, the emulator reproduces the light spectrum within statistical uncertainties and matches the single-photoelectron pulse shape to within 1.8% RMS.",
+  "authors": [
+    "Stefano Carsi",
+    "Edoardo Proserpio",
+    "Andrea Abba",
+    "Francesco Caponio",
+    "Valentina Arosio"
+  ],
+  "published": "2026-07-01T12:08:36Z",
+  "updated": "2026-11-27T11:03:06Z",
+  "categories": [
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.ins-det"
+}

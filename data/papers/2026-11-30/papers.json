@@ -1,0 +1,1214 @@
+[
+  {
+    "arxiv_id": "2611.37729v1",
+    "url": "https://arxiv.org/abs/2611.37729v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37729v1.pdf",
+    "title": "PET-GeoM: Exact determination of two-photon geometric efficiency for arbitrary source positions in cylindrical PET scanners",
+    "abstract": "The sensitivity of a positron emission tomography (PET) scanner depends on the source position, yet closed-form results for the two-photon geometric efficiency exist only on the scanner axis, and the off-centre behaviour remains debated. We present PET-GeoM, an exact method for the two-photon geometric efficiency at an arbitrary source position. For a cylindrical scanner, the resulting surface integral reduces analytically to a one-dimensional integral. The method, released as an open-source Python library, was validated against a geometric Monte Carlo (MC) model, compared with GATE simulations and an independent exact model, and applied to point and line sources and to organ-like regions in four clinical scanner geometries. PET-GeoM agrees with the MC reference within its statistical uncertainty and with the independent exact model to $5\\times10^{-9}$, at about 50 $μ$s per evaluation. For a point source, the efficiency depends jointly on the transaxial and axial position: in the central plane it decreases with transaxial offset, by 12% at 10 cm for a scanner with the dimensions of the Philips Vereos. The reported increase for line sources is due to axial averaging. For organ-like regions, the sign of the change depends on the fraction of the axial field-of-view (AFOV) they cover. For a line source spanning the AFOV, geometry alone predicts an increase of only 0.6-1.7% at the NEMA 10 cm offset, comparable to detector effects. Approximations based on the nearer end cap hold only inside two cones spanned by the end-cap rims and the scanner centre, i.e. in one-third of the scanner volume. A transaxial offset therefore does not in general increase sensitivity.",
+    "authors": [
+      "Wojciech Zdeb",
+      "Mateusz Bała",
+      "Beatrix C. Hiesmayr",
+      "Konrad Klimaszewski",
+      "Michał Obara",
+      "Lech Raczyński",
+      "Roman Y. Shopa",
+      "Wojciech Krzemien"
+    ],
+    "published": "2026-11-27T16:44:44Z",
+    "updated": "2026-11-27T16:44:44Z",
+    "categories": [
+      "physics.med-ph",
+      "physics.ins-det"
+    ],
+    "primary_category": "physics.med-ph"
+  },
+  {
+    "arxiv_id": "2611.37721v1",
+    "url": "https://arxiv.org/abs/2611.37721v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37721v1.pdf",
+    "title": "Applicability Limits and Effectiveness of Canonical Angular Momentum as a Design Parameter in Arbitrary Magnetic Fields",
+    "abstract": "Canonical quantities provide a natural framework for describing beam transport in spatially varying magnetic fields. In this study, the vector potential associated with a three-dimensional magnetic-field map is reconstructed using equivalent current elements determined by truncated singular-value decomposition. The reconstruction is adapted to the local magnetic-field symmetry and reproduces the reference field distribution along the representative injection trajectory. In the approximately axisymmetric region, the reconstructed vector potential is used to evaluate the canonical angular momentum. The inclusion of the vector-potential contribution substantially suppresses the variation of the mechanical angular momentum, resulting in an approximately constant canonical angular momentum. Extension to the non-axisymmetric injection region requires further examination of the consistency between independently reconstructed field regions.",
+    "authors": [
+      "H. Iinuma",
+      "R. Matsushita",
+      "K. Sasaki"
+    ],
+    "published": "2026-11-27T16:37:55Z",
+    "updated": "2026-11-27T16:37:55Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2611.37576v1",
+    "url": "https://arxiv.org/abs/2611.37576v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37576v1.pdf",
+    "title": "Accurate PIC Simulation of Ion Optics using p-Adaptation on Tetrahedral Meshes",
+    "abstract": "Satellites operating in Very Low Earth Orbit (VLEO) experience significant atmospheric drag and material erosion caused by impinging atomic oxygen (AO). To reproduce VLEO-relevant AO impact conditions on a laboratory scale, a negative-ion beamline is being developed. A key component of this beamline is an electrostatic deceleration unit, which reduces the kinetic energy of the O- ions from 20 keV to 5 eV using a linearly decreasing electrical potential. Accurately resolving the resulting ion optics requires a numerical model that can handle complex, curved geometries. In this work, we present a full three-dimensional Particle-In-Cell (PIC) simulation of the deceleration unit performed with the Plasma Kinetic Code PICLas, using unstructured tetrahedral meshes discretized with a continuous Galerkin field solver and a leapfrog time integrator. To balance accuracy and computational cost, we additionally employ local polynomial order (p-)adaption of the field solution, increasing the polynomial degree only in regions of high potential or charge-density gradients. Results of the transverse velocity for fixed polynomial orders p = 1 to p = 4 are compared against a locally p-adapted simulation. While p = 1 severely underresolves the transverse velocity spread of the beam, p >= 2 simulations converge to a consistent velocity distribution. The p-adapted simulation reproduces this converged solution while reducing the runtime by about 33% compared to a uniform p = 4 simulation, demonstrating that local p-adaption is an effective strategy for efficient, high-fidelity PIC simulation of ion optics on unstructured tetrahedral meshes.",
+    "authors": [
+      "Kim-Sophie Ellenberger",
+      "Tobias Ott",
+      "Lasse Voigt",
+      "Stefanos Fasoulas",
+      "Marcel Pfeiffer"
+    ],
+    "published": "2026-11-27T15:00:59Z",
+    "updated": "2026-11-27T15:00:59Z",
+    "categories": [
+      "physics.plasm-ph",
+      "physics.comp-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2609.08666v2",
+    "url": "https://arxiv.org/abs/2609.08666v2",
+    "pdf_url": "https://arxiv.org/pdf/2609.08666v2.pdf",
+    "title": "Event-by-Event Space-Charge Gain Suppression in LGADs and Its Impact on Time Resolution",
+    "abstract": "Low Gain Avalanche Detectors (LGADs) achieve time resolutions below 50 ps through internal charge multiplication, but the gain is not a fixed device property as the space charge of the multiplied carriers screens the gain layer field and suppresses further impact ionization. TCAD simulations reproduce the average suppression, but cannot capture the event-by-event fluctuations that determine the timing performance. We present a Monte Carlo study of this effect using Garfield++, in which the dynamic field of the drifting carriers, represented by coarse-grained charged rings, is superimposed on TCAD static field maps of sensors produced by Centro Nacional de Microelectrónica (CNM) and Hamamatsu Photonics (HPK), while preserving single carrier avalanche statistics. Without free parameters, the model agrees with infrared laser gain curves and reproduces two photon absorption-transient current technique measurements of the suppression across two orders of magnitude in injected charge, including the dependence on injection depth. For minimum ionizing particles, the event-by-event coupling between deposited charge and gain compresses the Landau tail of the multiplied charge and improves the intrinsic time resolution of the HPK-S1 sensor from 61.1 $\\pm$ 2.1 ps to 49.6 $\\pm$ 2.0 ps, and that of the CNM-50 sensor by 19% at a similar gain and by 35% when matching the bulk field. The improvement is found for every timing estimator, from constant fraction discrimination to the signal centroid. Describing the primary ionization as a stochastic sequence of charge clusters, we show analytically that any suppression that makes the gain decrease with the cluster size narrows the centroid time distribution, thereby generalizing the result.",
+    "authors": [
+      "Djunes Janssens",
+      "Michael Moll",
+      "Heinrich Schindler"
+    ],
+    "published": "2026-09-08T12:31:16Z",
+    "updated": "2026-11-27T13:41:01Z",
+    "categories": [
+      "physics.ins-det"
+    ],
+    "primary_category": "physics.ins-det"
+  },
+  {
+    "arxiv_id": "2611.37424v1",
+    "url": "https://arxiv.org/abs/2611.37424v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37424v1.pdf",
+    "title": "Oxygen Outgassing Measurements and Mitigation for the RELICS Liquid Xenon Time Projection Chamber",
+    "abstract": "The REactor neutrino LIquid xenon Coherent elastic Scattering (RELICS) experiment searches for reactor coherent elastic neutrino-nucleus scattering (CE$ν$NS) using a dual-phase liquid xenon time projection chamber, where an ionization-only analysis requires a long electron lifetime. Material outgassing is a persistent source of electronegative impurities and must be quantified for reliable purity predictions and suppressed to improve xenon purity. In this work, we developed a rate-of-rise system combined with residual gas analysis to measure oxygen-specific outgassing rates of detector materials. Their temperature dependence was studied to estimate cryogenic impurity loads. To test whether material outgassing can account for the prototype impurity load, these estimates were compared with source terms inferred from fits of the RELICS purity-evolution model to prototype data. PTFE is an important contributor to the estimated detector impurity load. A vacuum-baking treatment was therefore evaluated and shown to substantially reduce its outgassing, although subsequent air exposure weakened this benefit. These results provide material-source inputs for predicting the purity evolution of future RELICS detectors.",
+    "authors": [
+      "Jingfan Gu",
+      "Jiachen Yu",
+      "Chang Cai",
+      "Jiangyu Chen",
+      "Huayu Dai",
+      "Rundong Fang",
+      "Fei Gao",
+      "Hongrui Gao",
+      "Jiheng Guo",
+      "Xiaoran Guo",
+      "Xu Han",
+      "Yanzhou Hao",
+      "Zhen Hu",
+      "Yang Lei",
+      "Kaihang Li",
+      "Shengchao Li",
+      "Siyin Li",
+      "Yuechen Li",
+      "Qing Lin",
+      "Jiajun Liu",
+      "Zhu Liu",
+      "Yuanyuan Ren",
+      "Lijun Tong",
+      "Yuhuang Wan",
+      "Jun Wang",
+      "Wei Wang",
+      "Xiaoping Wang",
+      "Xiaoyu Wang",
+      "Yuehuan Wei",
+      "Xiang Xiao",
+      "Lingfeng Xie",
+      "Jijun Yang",
+      "Litao Yang",
+      "Jingqiang Ye",
+      "Qian Yue",
+      "Yuyong Yue",
+      "Tianyuan Zha",
+      "Honghui Zhang",
+      "Zhicai Zhang",
+      "Yifei Zhao"
+    ],
+    "published": "2026-11-27T13:18:51Z",
+    "updated": "2026-11-27T13:18:51Z",
+    "categories": [
+      "physics.ins-det",
+      "hep-ex"
+    ],
+    "primary_category": "physics.ins-det"
+  },
+  {
+    "arxiv_id": "2611.37372v1",
+    "url": "https://arxiv.org/abs/2611.37372v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37372v1.pdf",
+    "title": "Potential energy curves and transition dipole moments of I$_2$, I$_2^+$ and I$_2^-$: visible absorption spectroscopy",
+    "abstract": "We present the potential energy curves for the ground and lower electronically excited states, as well as transition dipole moments for the I$_2$, I$_2^+$ and I$_2^-$ systems, obtained from relativistic multireference configuration interaction calculations which include spin-orbit coupling effects already at the mean-field description. From these data, we simulated the visible absorption spectra of the three molecules for temperatures ranging from 300K to 1200K. These results serve as basis to a better understanding of the physical and chemical properties of low-pressure iodine plasmas.",
+    "authors": [
+      "Sylvain Badin",
+      "Andre Severo Pereira Gomes",
+      "Nicolas Sisourat"
+    ],
+    "published": "2026-11-27T12:43:39Z",
+    "updated": "2026-11-27T12:43:39Z",
+    "categories": [
+      "physics.chem-ph",
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.chem-ph"
+  },
+  {
+    "arxiv_id": "2611.37365v1",
+    "url": "https://arxiv.org/abs/2611.37365v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37365v1.pdf",
+    "title": "Investigating the mechanisms behind current redistribution and energy transport in magnetic flux pumping scenarios: long-term saturated dynamics",
+    "abstract": "We develop a reduced analytical and numerical model of the magnetic flux pumping dynamics for a tokamak plasma in the presence of a core saturated quasi-interchange MHD mode. We focus on the long-time quasi-stationary regime where the safety factor q, the core pressure profile, and the perturbed fields interact dynamically to self-organise. The key novelty is to evaluate the perturbed radial flow consistently with the evolving equilibrium quantities. In this way we can also explain why the helical core appears to be in a stable state despite the existence of a continuous radial flow transporting flux inwards and energy outwards. The developed model is implemented in an integrated modelling framework and applied to an ASDEX Upgrade flux pumping scenario, where we can explain the observed magnetic flux dynamo. Additionally, the magnetic flux pumping dynamo is found to peak where the current drive peaks, due to the effects of local variations of the q profile on the dynamo shape. This feature of the model suggests that magnetic flux pumping can be an effective mechanism to redistribute current driven by ECCD and maintain a flat q profile in the core, as observed in the experiment.",
+    "authors": [
+      "Federico Stefanelli",
+      "Emiliano Fable",
+      "Haowei Zhang",
+      "Hartmut Zohm",
+      "the ASDEX Upgrade team"
+    ],
+    "published": "2026-11-27T12:41:05Z",
+    "updated": "2026-11-27T12:41:05Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2510.07314v5",
+    "url": "https://arxiv.org/abs/2510.07314v5",
+    "pdf_url": "https://arxiv.org/pdf/2510.07314v5.pdf",
+    "title": "GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence Simulations",
+    "abstract": "Nuclear fusion plays a pivotal role in the quest for reliable and sustainable energy production. A major roadblock to viable fusion power is understanding plasma turbulence, which significantly impairs plasma confinement, and is vital for next-generation reactor design. Plasma turbulence is governed by the nonlinear gyrokinetic equation, which evolves a 5D distribution function over time. Due to its high computational cost, reduced-order models are often employed in practice to approximate turbulent transport of energy. However, they omit nonlinear effects unique to the full 5D dynamics. To tackle this, we introduce GyroSwin, the first scalable 5D neural surrogate that can model 5D nonlinear gyrokinetic simulations, thereby capturing the physical phenomena neglected by reduced models, while providing accurate estimates of turbulent heat transport. GyroSwin (i) extends hierarchical Vision Transformers to 5D, (ii) introduces cross-attention and integration modules for latent 3D$\\leftrightarrow$5D interactions between electrostatic potential fields and the distribution function, and (iii) performs channelwise mode separation inspired by nonlinear physics. We demonstrate that GyroSwin outperforms widely used reduced numerics on heat flux prediction, captures the turbulent energy cascade, and reduces the cost of fully resolved nonlinear gyrokinetics by three orders of magnitude while remaining physically verifiable. GyroSwin shows promising scaling laws, tested up to one billion parameters, paving the way for scalable neural surrogates for gyrokinetic simulations of plasma turbulence.",
+    "authors": [
+      "Fabian Paischer",
+      "Gianluca Galletti",
+      "William Hornsby",
+      "Paul Setinek",
+      "Lorenzo Zanisi",
+      "Naomi Carey",
+      "Stanislas Pamela",
+      "Johannes Brandstetter"
+    ],
+    "published": "2025-10-08T17:59:10Z",
+    "updated": "2026-11-27T12:36:13Z",
+    "categories": [
+      "physics.plasm-ph",
+      "cs.AI",
+      "stat.ML"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2601.22713v2",
+    "url": "https://arxiv.org/abs/2601.22713v2",
+    "pdf_url": "https://arxiv.org/pdf/2601.22713v2.pdf",
+    "title": "Hybrid MCP-PMT characterisation on a testbeam with Cherenkov setup",
+    "abstract": "A novel photodetector based on a vacuum tube with microchannel plate and encapsulated CMOS ASIC has been tested at the CERN SPS high energy hadron beam, using a Ring Imaging Cherenkov setup. The tube was operated at a very low gain of 9.9$\\times$10$^3$ and allowed the imaging of single-photons from Cherenkov rings with timing resolution of about 280~ps and with 55~$\\mathrm{μm}$ anode pixel pitch.",
+    "authors": [
+      "G. Romolini",
+      "J. Alozy",
+      "R. Ballabriga",
+      "N. V. Biesuz",
+      "R. Bolzonella",
+      "M. Campbell",
+      "G. Cavallero",
+      "V. Cavallini",
+      "A. Cotta Ramusino",
+      "M. Fiorini",
+      "E. Franzoso",
+      "M. Guarise",
+      "X. Llopart Cudie",
+      "A. Saputi",
+      "D. Vincenzi"
+    ],
+    "published": "2026-01-30T08:37:03Z",
+    "updated": "2026-11-27T11:17:49Z",
+    "categories": [
+      "physics.ins-det"
+    ],
+    "primary_category": "physics.ins-det"
+  },
+  {
+    "arxiv_id": "2607.00841v2",
+    "url": "https://arxiv.org/abs/2607.00841v2",
+    "pdf_url": "https://arxiv.org/pdf/2607.00841v2.pdf",
+    "title": "Real-Time FPGA-Based SiPM Detector Emulation Using a Temporally Quantized Model",
+    "abstract": "We present a real-time hardware emulator of silicon photomultiplier (SiPM) signals. Photon-level hits are generated live on a system-on-chip processor or streamed from a host using the open-source SimSiPM library, which models crosstalk, afterpulsing, dark counts, and cell recovery. These hits are quantized upstream into 0.8 ns bins with summed amplitudes. A field-programmable gate array (FPGA) synthesizes the waveform using a pre-convolution stage to preserve sub-cycle timing, followed by three one-pole recursive filters. Look-ahead transformed to run at 156.25 MHz, these filters generate one rising and two decaying exponentials at 1.25 gigasamples per second (GS/s), which are then interpolated to 2.5 GS/s. A C simulation of the core matches the register-transfer-level implementation bit-for-bit across nine test sequences. Across six sets of time constants and closely spaced pile-up events, the core agrees with a double-precision reference model to within 1.1 least-significant bits and clips cleanly at full scale. At the analog output, measured waveforms match the simulated core output (convolved with a fitted output-chain model verified on five independent parameter sets) to within 0.5% RMS of the peak on the pulse body and 2.4% at the peak. The system achieves a period jitter of 29 ps RMS and sustains a real-time throughput of 55 million non-empty bins per second per channel (up to 78 million without data loss). Finally, live SimSiPM simulations reach the analog output without altering the mean photoelectron count or crosstalk probability. When calibrated against a Hamamatsu S13360 sensor under a pulsed laser, the emulator reproduces the light spectrum within statistical uncertainties and matches the single-photoelectron pulse shape to within 1.8% RMS.",
+    "authors": [
+      "Stefano Carsi",
+      "Edoardo Proserpio",
+      "Andrea Abba",
+      "Francesco Caponio",
+      "Valentina Arosio"
+    ],
+    "published": "2026-07-01T12:08:36Z",
+    "updated": "2026-11-27T11:03:06Z",
+    "categories": [
+      "physics.ins-det"
+    ],
+    "primary_category": "physics.ins-det"
+  },
+  {
+    "arxiv_id": "2609.07378v3",
+    "url": "https://arxiv.org/abs/2609.07378v3",
+    "pdf_url": "https://arxiv.org/pdf/2609.07378v3.pdf",
+    "title": "Ton-scale Xenon Gas TPC for $0νββ$ Search at Atmospheric Pressure",
+    "abstract": "We explore aspects of an unorthodox ton-scale xenon gas time projection chamber detector operated at normal temperature and pressure (NTP), designed for $0νββ$ discovery at $\\sim10^{27}$ year sensitivity. At fixed active mass, a greater transparency to $γ$-ray backgrounds and better track clarity exists at NTP relative to higher density. Operation at NTP also alleviates difficulties with pressure containment and significantly reduces HV requirements. With metre-scale electron tracks at a few MeV, event topology can be used to efficiently reject the copious $γ$-ray backgrounds by factors ranging from 550--1200, largely compensating for the greater surface area of the detector. Event topology is captured from anode plane signals combined with sensing the secondary ion component arriving at the cathode plane. A molecular gas admixture limits diffusion of the secondary electron tracks to less than one cm rms and provides stable proportional avalanche gain for measurement of energy. An energy resolution $δ$E/E $\\leq$ 1\\% FWHM seems possible. A 100 kg scale demonstrator for this detector technology could lead directly to a ton-scale search.",
+    "authors": [
+      "Y. Mei",
+      "K. Mistry",
+      "D. R. Nygren"
+    ],
+    "published": "2026-09-07T11:53:23Z",
+    "updated": "2026-11-27T10:24:51Z",
+    "categories": [
+      "physics.ins-det",
+      "hep-ex"
+    ],
+    "primary_category": "physics.ins-det"
+  },
+  {
+    "arxiv_id": "2611.37179v1",
+    "url": "https://arxiv.org/abs/2611.37179v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37179v1.pdf",
+    "title": "Ballistic surfing acceleration: A physical alternative to diffusive shock acceleration for cosmic rays",
+    "abstract": "Particle acceleration at collisionless shocks is widely invoked to explain the origin of cosmic rays and non-thermal emission throughout the Universe, yet its physical basis remains unresolved. While the standard paradigm of diffusive shock acceleration (DSA) attributes energization to stochastic shock crossings, its theoretical foundations have recently been called into question. A first-principles electrodynamic analysis instead identifies stochastic wave energization (SWE) and ballistic surfing acceleration (BSA) as the dominant mechanisms that accelerate particles from thermal to relativistic velocities at shocks. While SWE operates within the shock structure via strong wave-particle interactions, BSA is initiated once the particle gyroradius exceeds the shock transition width, operating primarily in the region external to the shock layer. Driven by the convective electric field, BSA quantitatively reproduces the observed cosmic-ray spectral index of -2.7 below the knee and -3 above the knee. The knee energy at 5 PeV is interpreted as a geometric condition occurring when the particle gyrodiameter matches the characteristic shock length ~1 pc. This mechanism predicts acceleration times of approximately 500 years, consistent with astrophysical constraints, and requires potential drops of only ~10 TV along supernova remnant shocks to account for the PeV-scale spectrum. When applied to relativistic electrons in galaxy-cluster merger shocks, BSA explains acceleration to Lorentz factors of $γ\\sim 10^4-10^5$ and accounts for the observed properties of radio-relic emission. By grounding shock acceleration directly in electric-field work, BSA provides a physically sound framework that fundamentally challenges the validity of the diffusive paradigm, which rests upon unphysical assumptions.",
+    "authors": [
+      "Krzysztof Stasiewicz"
+    ],
+    "published": "2026-11-27T10:11:15Z",
+    "updated": "2026-11-27T10:11:15Z",
+    "categories": [
+      "astro-ph.HE",
+      "hep-th",
+      "physics.plasm-ph",
+      "physics.space-ph"
+    ],
+    "primary_category": "astro-ph.HE"
+  },
+  {
+    "arxiv_id": "2611.28180v2",
+    "url": "https://arxiv.org/abs/2611.28180v2",
+    "pdf_url": "https://arxiv.org/pdf/2611.28180v2.pdf",
+    "title": "Machine-learning-assisted photon pairing for neutral-pion reconstruction at future Higgs factories",
+    "abstract": "Neutral-pion ($π^0$) reconstruction is important for physics studies at high-energy colliders, particularly in flavor, $τ$, and Higgs physics. We develop four machine-learning-based methods for $π^0$ candidate selection: a boosted decision tree (BDT), a multilayer perceptron (MLP), ParticleNet (PN), and Particle Transformer (ParT). These methods are compared with the classical baseline (MW), which uses an optimized diphoton mass window, in four benchmark physics processes at electron--positron colliders. Performance is evaluated using the product of selection efficiency and purity. At the reference ECAL energy resolution, all four machine-learning methods outperform the classical baseline. PN and ParT achieve relative improvements of 53% to 95% and 60% to 128%, respectively, primarily through improved rejection of combinatorial background. All four methods maintain their performance advantage across the investigated range of ECAL energy resolutions, which covers representative values for experiments at the high-energy frontier.",
+    "authors": [
+      "Yi Wang",
+      "Chao Yang",
+      "Tianyi Yang",
+      "Enrui Tian",
+      "Yuexin Wang",
+      "Song Pan",
+      "Jun Guo",
+      "Manqi Ruan"
+    ],
+    "published": "2026-11-20T09:34:30Z",
+    "updated": "2026-11-27T09:47:48Z",
+    "categories": [
+      "physics.ins-det",
+      "hep-ex"
+    ],
+    "primary_category": "physics.ins-det"
+  },
+  {
+    "arxiv_id": "2611.37127v1",
+    "url": "https://arxiv.org/abs/2611.37127v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37127v1.pdf",
+    "title": "Angular momentum eigenmodes of a cold magnetized plasma",
+    "abstract": "Waves can carry angular momentum, in both the form of spin (SAM) and orbital angular momentum (OAM). In magnetized plasmas, spin eigenmodes described by circularly polarized waves have long been studied, while orbital angular momentum modes have more recently gained interest. However, a potential issue in considering these modes separately and independently is that it is also well known that the total angular momentum (AM) of a wave cannot, in general, be split into SAM and OAM components. Recognizing this problem, we derive here the AM eigenmodes of a magnetized plasma, and show that they indeed are a nontrivial combination of SAM and OAM components. In clarifying the form of AM eigenmodes, this work is a stepping stone to model angular momentum coupling with a plasma, as contemplated for instance to drive plasma rotation for a number of applications including magnetic confinement fusion.",
+    "authors": [
+      "Jean-Marcel Rax",
+      "Julien Langlois",
+      "Renaud Gueroult"
+    ],
+    "published": "2026-11-27T09:14:47Z",
+    "updated": "2026-11-27T09:14:47Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2611.37079v1",
+    "url": "https://arxiv.org/abs/2611.37079v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37079v1.pdf",
+    "title": "Investigating the mechanisms behind magnetic and kinetic transport in flux pumping scenarios: linear and early saturation phases",
+    "abstract": "The physics mechanisms behind the magnetic field dynamo, energy and particle transport observed during a magnetohydrodynamic (MHD) flux pumping scenario are investigated analytically in the context of one-fluid full MHD equations and compared to the results obtained from JOREK simulations. Some of the mechanisms detailed maybe present in general during saturated core MHD activity characterized by plasma flow perturbations with a finite toroidal wavenumber. The focus in this work is on the linear and early saturation phase. The long-time non-linear dynamics will be investigated in a following work.",
+    "authors": [
+      "E. Fable",
+      "H. Zhang",
+      "F. Stefanelli",
+      "H. Zohm"
+    ],
+    "published": "2026-11-27T08:39:00Z",
+    "updated": "2026-11-27T08:39:00Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2611.37058v1",
+    "url": "https://arxiv.org/abs/2611.37058v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37058v1.pdf",
+    "title": "A multifluid model of hydrogen isotope separation in a partially ionized plasma centrifuge",
+    "abstract": "We present an axisymmetric, time-dependent multifluid model of a partially ionized plasma centrifuge and test it against the hydrogen-deuterium separation experiments of Korobtsev et al. The model reproduces the measured separation factors to within 26% at all five discharge currents. Unlike in earlier models, the properties of the plasma and the gas, such as the temperatures and ionization fraction, are computed rather than imposed from measurements or adjusted as free parameters. The main uncertainties of the model are the rarefaction of the gas in the core, the neglect of ion advection in the transport of the plasma density, and the omission of molecular processes, which will be the focus of future work.",
+    "authors": [
+      "Shujian Cao",
+      "Marco Acciarri"
+    ],
+    "published": "2026-11-27T08:19:57Z",
+    "updated": "2026-11-27T08:19:57Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2611.01770v3",
+    "url": "https://arxiv.org/abs/2611.01770v3",
+    "pdf_url": "https://arxiv.org/pdf/2611.01770v3.pdf",
+    "title": "LADA: A differential algebra-based simulation package for arbitrary-order charged-particle and light optics",
+    "abstract": "LADA computes charged-particle and light-optical transfer maps by differential algebra in Python, with arbitrary run-time order selection. It combines these established map methods with ATIMA-based stopping, straggling and scattering, the GLOBAL, CHARGE and ETACHA charge-state models, EPAX fragmentation, six-dimensional integration through measured or computed RF fields with reference-energy rebasing, and section-wise particle tracking with aperture and RF-window losses. Maps retain analytic dependence on external parameters; contraction with input moments gives beam observables and their sensitivities without particle tracking at each setting. Lattice import from COSY, MAD-X, Xsuite and MIRKO provides per-record status and comparisons with available codes. NumPy is the only required dependency. On the HHT benchmark, where the maps of both codes agree in every coefficient through ninth order, the optional compiled DA kernel on eight cores is 1.4 to 1.8 times faster than COSY at orders 3 to 9. Applications include the SIBAF irradiation facility through CALINA, proton microscopy and beam-line studies at GSI and FAIR.",
+    "authors": [
+      "Dmitry Varentsov",
+      "Sergey Litvinov",
+      "Maksym Miski-Oglu",
+      "Sergiy Trotsenko"
+    ],
+    "published": "2026-11-01T10:22:47Z",
+    "updated": "2026-11-27T07:46:07Z",
+    "categories": [
+      "physics.acc-ph",
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2611.36999v1",
+    "url": "https://arxiv.org/abs/2611.36999v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.36999v1.pdf",
+    "title": "The qRIXS instrument at the Linac Coherent Light Source",
+    "abstract": "qRIXS is a time-resolved resonant X-ray scattering (RIXS) instrument at the Linac Coherent Light Source (LCLS), primarily designed to exploit the high repetition rate of the LCLS-II X-ray free-electron laser and thereby overcome the low count rates that limit resonant inelastic X-ray scattering (RIXS). It enables high-energy-resolution studies of low-energy excitations in quantum materials driven out of equilibrium, with element and orbital selectivity. Complementary X-ray absorption spectroscopy (XAS) and resonant elastic X-ray scattering (REXS) capabilities support investigations of electronic structure, spin, orbital, and charge order, and their nonequilibrium dynamics. We describe the beam delivery optics and diagnostics, the qRIXS endstation and spectrometer, and the optical pump lasers and timing infrastructure. We report the commissioned performance of the instrument, including a resolving power above 10,000 across the soft X-ray window from the O K to the Cu L edges at a 33 kHz repetition rate, together with benchmark RIXS spectra of NiO and La$_2$CuO$_4$ and first time-resolved RIXS data on the cuprate superconductor La$_{2-x}$Ba$_x$CuO$_4$. We conclude with an outlook on planned upgrades to improve energy resolution and measurement efficiency and to extend the accessible science.",
+    "authors": [
+      "Lingjia Shen",
+      "Daniel Jost",
+      "Choongwon Seo",
+      "Martin Cross",
+      "Mina R. Bionta",
+      "Alexander N. Petsch",
+      "Matthias C. Hoffmann",
+      "Siqi Cheng",
+      "Matthew Bain",
+      "Patrick Oppermann",
+      "Christina Pino",
+      "Adam Berges",
+      "Nicholas Lentz",
+      "Margaret Ghaly",
+      "Quentin Yougoubare",
+      "Frank O'Dowd",
+      "Jim Defever",
+      "Amy Liang",
+      "Eli S. Griff-McMahon",
+      "Nishant Pandya",
+      "Sam W. Eisenberg",
+      "Stephanie Fung",
+      "Ryan Lodico",
+      "Joseph Dvorak",
+      "Daniele Cocco",
+      "Joshua J. Turner",
+      "Jake D. Koralek",
+      "Raybel Almeida",
+      "K Ninh",
+      "Douglas Garratt",
+      "David J. Hoffman",
+      "Kristjan Kunnus",
+      "Roopali Kukreja",
+      "Alessandra Milloch",
+      "Christopher T. Parzyck",
+      "Wei-Sheng Lee",
+      "Antoine Roll",
+      "Mark P. M. Dean",
+      "Sophia F. R. TenHuisen",
+      "Matteo Mitrano",
+      "Thorsten Schmitt",
+      "Ritika Dagar",
+      "Shubhadeep Biswas",
+      "Cheng Peng",
+      "Joseph Robinson",
+      "Matthias F. Kling",
+      "Apurva Mehta",
+      "Giacomo Coslovich",
+      "Georgi L. Dakovski"
+    ],
+    "published": "2026-11-27T07:01:55Z",
+    "updated": "2026-11-27T07:01:55Z",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.ins-det"
+    ],
+    "primary_category": "cond-mat.mtrl-sci"
+  },
+  {
+    "arxiv_id": "2611.36922v1",
+    "url": "https://arxiv.org/abs/2611.36922v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.36922v1.pdf",
+    "title": "Analysis of the Origin of the Peak Shift under Back-side Illumination in the SOI Pixel Detector XRPIX",
+    "abstract": "X-ray spectra obtained by Front Illumination (FI) or Back Illumination (BI) configurations have been deeply studied by using full depletion of around $300~\\mathrm{μm}$ silicon-on-insulator (SOI) pixel sensor called as XRPIX8 which has high detection efficiency over a wide energy range from soft to hard X-rays. The results show that the X-ray peak positions in the BI configuration shift toward lower energies, with a larger shift for lower energy X-rays. To investigate the origin of this peak shift, we evaluated the charge collection efficiency based on the trap density distribution obtained from reverse-bias I-V measurements and considered the effect of charge cloud spreading based on the electric field distribution. The results indicate that the contribution of charge loss due to back-side defects is limited and that the reduction in collected charge due to charge sharing associated with charge cloud spreading is the primary cause of the peak shift. These results are useful for high precision energy calibration and detector response modeling of BI-type XRPIX in future X-ray astronomical missions.",
+    "authors": [
+      "Fumiya Shiga",
+      "Takayoshi Kohmura",
+      "Yuusuke Uchida",
+      "Ikuo Kurachi",
+      "Kouichi Hagino"
+    ],
+    "published": "2026-11-27T05:34:17Z",
+    "updated": "2026-11-27T05:34:17Z",
+    "categories": [
+      "astro-ph.IM",
+      "physics.ins-det"
+    ],
+    "primary_category": "astro-ph.IM",
+    "doi": "10.1016/j.nima.2026.172245"
+  },
+  {
+    "arxiv_id": "2611.36842v1",
+    "url": "https://arxiv.org/abs/2611.36842v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.36842v1.pdf",
+    "title": "InGaAs/InP single-photon avalanche diodes with 50% detection efficiency and 0.7 kcps dark count rate",
+    "abstract": "InGaAs/InP single-photon avalanche diodes (SPADs) are widely used for near-infrared single-photon detection, where high photon-detection efficiency (PDE) and low dark-count rate (DCR) are essential. Here, we design and fabricate InGaAs/InP SPADs with state-of-the-art overall performance. Key improvements include thickening the InGaAs absorption layer, optimizing the guard-ring position, and refining the double-zinc diffusion process. These approaches effectively suppress premature edge breakdown under high electric fields, thereby reducing the DCR while maintaining high PDE. At 233 K under 1.25 GHz gating, the SPAD achieves a PDE of 50.4% at 1550 nm with a DCR of only 0.7 kcps. The proposed device can significantly improve the system performance in near-infrared single-photon detection applications.",
+    "authors": [
+      "Dajian Cui",
+      "Wei Chen",
+      "Yong Lei",
+      "Xuanyi Zhang",
+      "Qixia Tong",
+      "Pengyu Wen",
+      "Jianglin Zhao",
+      "Xxuefeng Yan",
+      "Yinlin Yan",
+      "Li Ren",
+      "Chao Yu",
+      "Jun Zhang",
+      "Chunhui Wang"
+    ],
+    "published": "2026-11-27T03:24:05Z",
+    "updated": "2026-11-27T03:24:05Z",
+    "categories": [
+      "physics.ins-det",
+      "physics.optics",
+      "quant-ph"
+    ],
+    "primary_category": "physics.ins-det"
+  },
+  {
+    "arxiv_id": "2610.29951v2",
+    "url": "https://arxiv.org/abs/2610.29951v2",
+    "pdf_url": "https://arxiv.org/pdf/2610.29951v2.pdf",
+    "title": "Evaluation of Transverse Incoherent Tune Shifts in the Electron-Ion Collider",
+    "abstract": "Achieving the Electron-Ion Collider (EIC) peak luminosity goal of 10 to the power of 34 per square centimeter per second requires high average currents, flat beams, non-circular vacuum chambers, and large transverse orbit offsets in the Hadron Storage Ring (HSR) and Electron Storage Ring (ESR). These conditions can generate collective effects and incoherent tune spreads that drive particles across low-order betatron resonances, causing emittance growth, halo formation, and reduced beam lifetime.   We quantitatively evaluate incoherent transverse betatron tune shifts from beam-beam interactions, direct space charge, and beam-environment interactions associated with image forces and vacuum chamber geometry. Xsuite and PyHEADTAIL simulations validate the analytical calculations for beam-beam and direct space-charge effects, respectively. For indirect space-charge effects, we review and compare several analytical formalisms and apply the Laslett image-charge formulation to rectangular vacuum chambers with off-axis beams. The analysis accounts for transverse orbit offsets of up to 20 mm in the HSR and 10 mm in the ESR.   The results establish baseline parameters and provide quantitative guidance for EIC design, optimization, and operation. The comparison of indirect space-charge formalisms also offers an accessible reference and methodology for studies of high-intensity beam dynamics.",
+    "authors": [
+      "Xiaofeng Gu",
+      "Alexei Blednykh"
+    ],
+    "published": "2026-10-21T16:12:43Z",
+    "updated": "2026-11-26T22:51:44Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2611.36672v1",
+    "url": "https://arxiv.org/abs/2611.36672v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.36672v1.pdf",
+    "title": "An AI scientist for autonomous quantum microscopy of magnetic minerals",
+    "abstract": "Integrating AI agents with scientific instruments creates opportunities for autonomous experimental discovery. Here we develop an end-to-end AI scientist that operates a quantum diamond microscope to investigate magnetic minerals and connects its measurements with mineralogical interpretation. With researchers setting goals and reviewing plans, the agent learns to operate the microscope from instrument documentation, calibrates the system, plans and executes measurements, and analyzes the results to decide subsequent experiments. We apply this workflow to mine tailings from a rare-earth-bearing deposit. By correlating the quantum magnetic imaging with electron microscopy, the AI scientist identifies nearly ten-fold variation in remanent magnetic moment among individual grains with similar electron image contrast. These results reveal magnetic heterogeneity that conventional electron microscopy alone does not distinguish, providing complementary information for critical mineral characterization. By coupling autonomous experimentation with physical reasoning, AI scientists offer researchers a route to scientific discovery beyond their existing expertise while substantially reducing hands-on effort.",
+    "authors": [
+      "Changyu Yao",
+      "Yizhou Wang",
+      "Emily G. Wright",
+      "Xuanying Lai",
+      "Jiahao Yan",
+      "Chunhao Bao",
+      "Jeffrey G. Catalano",
+      "Chuanwei Zhang",
+      "Chong Zu"
+    ],
+    "published": "2026-11-26T21:49:20Z",
+    "updated": "2026-11-26T21:49:20Z",
+    "categories": [
+      "quant-ph",
+      "physics.app-ph",
+      "physics.ins-det"
+    ],
+    "primary_category": "quant-ph"
+  },
+  {
+    "arxiv_id": "2611.36623v1",
+    "url": "https://arxiv.org/abs/2611.36623v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.36623v1.pdf",
+    "title": "A common control and data layer for automated electron microscopy",
+    "abstract": "Self-driving laboratories can now synthesize materials faster than they can be characterized. Transmission electron microscopy is one of the most informative characterization techniques, but remains among the hardest to automate. Each vendor exposes its own scripting interface, protection of the instrument is rebuilt for every new script or agent, and the conditions of each measurement are usually reconstructed after the experiment. Here we present NIMBUS, an open platform that controls JEOL and Thermo Fisher Scientific microscopes through a single generalized API, using only a small server on the microscope computer. Before an experiment starts, NIMBUS checks that the instrument provides the capabilities it needs, and that instrument-specific guardrails protect the microscope during unattended operation. In the experiments undertaken using the NIMBUS platform, each acquisition is written directly to a community-standard NXem record. These records include an explicit list of what the instrument could not report. The same code runs a correlated imaging, X-ray spectroscopy and diffraction workflow on microscopes from two different vendors, and drives an unattended electron tomography acquisition. NIMBUS provides a common foundation for automated electron microscopy in which every measurement leaves an interpretable record and a unified basis on which agentic control can be built.",
+    "authors": [
+      "Cedric Lim",
+      "Alexander J. Pattison",
+      "Peter Ercius",
+      "Mary C. Scott",
+      "Jörg Tatchen",
+      "Kersten Hahn",
+      "Peter A. van Aken",
+      "Karen Bustillo",
+      "Colin Ophus",
+      "Tara P. Mishra"
+    ],
+    "published": "2026-11-26T20:25:48Z",
+    "updated": "2026-11-26T20:25:48Z",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.ins-det"
+    ],
+    "primary_category": "cond-mat.mtrl-sci"
+  },
+  {
+    "arxiv_id": "2601.02576v2",
+    "url": "https://arxiv.org/abs/2601.02576v2",
+    "pdf_url": "https://arxiv.org/pdf/2601.02576v2.pdf",
+    "title": "Optomechanical platform for high-frequency gravitational wave and vector dark matter detection",
+    "abstract": "We present a proposal for a nanomechanical membrane resonator integrated into a moderate-finesse ($\\mathcal{F}\\sim 10$) optical cavity as a versatile platform for detecting high-frequency gravitational waves and vector dark matter. Gravitational-wave sensitivity arises from cavity-length modulation, which resonantly drives membrane motion via the radiation-pressure force. This force also enables in situ tuning of the membrane's resonance frequency by nearly a factor of two, allowing a frequency coverage from 0.5 to 40 kHz using six membranes. The detector achieves a peak strain sensitivity of $2\\times 10^{-23}/\\sqrt{\\text{Hz}}$ at 40 kHz. Using a silicon membrane positioned near a gallium-arsenide input mirror additionally provides sensitivity to vector dark matter via differential acceleration from their differing atomic-to-mass number ratios. The projected reach surpasses the existing limits in the range of $2\\times 10^{-12}$ to $2\\times 10^{-10}$ $\\text{eV}/c^2$ for a one-year measurement. Consequently, the proposed detector offers a unified approach to searching for physics beyond the Standard Model, probing both high-frequency gravitational waves and vector dark matter.",
+    "authors": [
+      "David Rousso",
+      "Moritz Bjoern Kristiansson Kunze",
+      "Christoph Reinhardt"
+    ],
+    "published": "2026-01-05T22:01:18Z",
+    "updated": "2026-11-26T16:54:04Z",
+    "categories": [
+      "astro-ph.IM",
+      "hep-ph",
+      "physics.ins-det"
+    ],
+    "primary_category": "astro-ph.IM"
+  },
+  {
+    "arxiv_id": "2611.36362v1",
+    "url": "https://arxiv.org/abs/2611.36362v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.36362v1.pdf",
+    "title": "Hybrid Asymmetric Linear Higgs Factory (HALHF) interim progress report (Pre-CDR)",
+    "abstract": "This document reports on the current status of the HALHF project, as an intermediate step towards a full Conceptual Design Report (CDR). After defining the structure of the project and the current baseline, the document details progress with physics studies, where substantial progress has been made both in understanding the beam--beam interaction for asymmetric collisions and its effects on the design of the interaction region. Representative physics processes have been considered, for which HALHF performs almost as well as a symmetric collider. Progress on the plasma linac is reported, including achromatic staging optics, simulations of several HALHF cells staged together and a simplified simulation of the full 48-cell accelerator. Studies of the transverse instability and tolerances are presented. Polarisation can be preserved during the acceleration process. The design of a suitable plasma cell and cooling is underway. The radiation environment and transport to the beam dumps represent a challenge. A scheme to distribute drivers to the PWFA cells is detailed. The polarised positron and electron sources are outlined. Finally, new ideas on the beam-delivery system are shown. The final section outlines the strategy for future work and estimates the resources required to produce a full CDR.",
+    "authors": [
+      "Erik Adli",
+      "Joshua Appleby",
+      "Timothy L. Barklow",
+      "Maria Enrica Biagini",
+      "Jonas Björklund Svensson",
+      "Mikael Berggren",
+      "Lucy Bishop",
+      "Simon Bohlen-Blöemers",
+      "Juan Pablo Díaz",
+      "Wang Dou",
+      "Keegan Downham",
+      "Pierre Drobniak",
+      "Calvin Dyson",
+      "Sinead Farrington",
+      "John Farmer",
+      "Angeles Faus-Golfe",
+      "Marvin Flores",
+      "Manuel Formela",
+      "Arianna Formenti",
+      "Louis Forrester",
+      "Brian Foster",
+      "Jie Gao",
+      "Spencer Gessner",
+      "Niclas Hamann",
+      "Alexander Harrison",
+      "Eir Eline Hørlyk",
+      "Maryam Huck",
+      "Daniel Kalvik",
+      "Lewis Kennedy",
+      "Alexander Knetsch",
+      "Antoine Laudrain",
+      "Rafael Legaspi",
+      "Remi Lehe",
+      "Xiaoping Li",
+      "Carl A. Lindstrøm",
+      "Benno List",
+      "Jenny List",
+      "Mike Litos",
+      "Xueying Lu",
+      "Edward Mactavish",
+      "Vasyl Maslov",
+      "Ryan McGuigan",
+      "Lukas Müller",
+      "Ibrahim Najmuddin",
+      "Emilio Nanni",
+      "John Osborne",
+      "Jens Osterhoff",
+      "Fern Pannell",
+      "Trupen Parik",
+      "Felipe Peña",
+      "Gudrid Moortgat Pick",
+      "Shriyansh Ranjan",
+      "Jürgen Reuter",
+      "Ted Schätzlein Liang",
+      "Dmitrii Samoilenko",
+      "Nela Sedlackova",
+      "Andrei Seryi",
+      "Kyrre Sjobak",
+      "Steinar Stapnes",
+      "Lodewyk Steyn",
+      "Rogelio Tomás García",
+      "Maxim Titov",
+      "Malte Trautwein",
+      "Maxence Thévenet",
+      "Nicholas J. Walker",
+      "Marc Wenskat",
+      "Matthew Wing",
+      "Jonathan Wood"
+    ],
+    "published": "2026-11-26T16:39:11Z",
+    "updated": "2026-11-26T16:39:11Z",
+    "categories": [
+      "physics.acc-ph",
+      "hep-ex"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2604.23233v3",
+    "url": "https://arxiv.org/abs/2604.23233v3",
+    "pdf_url": "https://arxiv.org/pdf/2604.23233v3.pdf",
+    "title": "Effect of total dose proton irradiation on the performance of Kinetic Inductance Detectors for far-Infrared space observatory",
+    "abstract": "Kinetic Inductance Detectors (KIDs) are a promising technology for future space missions, where exposure to high-energy particles may damage the detectors and degrade their performance. In this work, we discuss the effect of high energy proton beam irradiation on two different aluminum KID arrays, one based upon absorbers on 350~$μ$m thick solid silicon (Si) and one based upon antennas on a 100~nm thick SiN membrane. We used a total dose of 5.7~krad, equivalent to approximately 10 years of operation at the L2 Lagrange point. A comparison between pre-radiation and post-radiation measurements was done while keeping the detectors at 120 mK to prevent thermal annealing of possible defects created during proton beam irradiation. We find that there is no significant change in the quasi-particle lifetime $τ_{qp}^*$ and the dark responsivity $dθ/dP_{dark}$, but we do observe an increase in the noise and NEP that is attributed to limitations in the post radiation data analysis.",
+    "authors": [
+      "A. Besnard",
+      "G. Conenna",
+      "V. Sauvage",
+      "K. Karatsu",
+      "S. J. C. Yates",
+      "J. J. A Baselmans",
+      "B. Maffei",
+      "L. Ferrari"
+    ],
+    "published": "2026-04-25T10:06:46Z",
+    "updated": "2026-11-26T15:49:30Z",
+    "categories": [
+      "physics.ins-det",
+      "astro-ph.IM"
+    ],
+    "primary_category": "physics.ins-det"
+  },
+  {
+    "arxiv_id": "2607.08587v2",
+    "url": "https://arxiv.org/abs/2607.08587v2",
+    "pdf_url": "https://arxiv.org/pdf/2607.08587v2.pdf",
+    "title": "A Novel Hadronic Calorimeter With A Direct Neutron Readout",
+    "abstract": "A neutron-sensitive sampling calorimeter based on alternating lead absorber and gadolinium-loaded liquid scintillator layers is investigated using detailed Geant4 Monte Carlo simulations. In addition to the conventional prompt calorimetric signal, the proposed detector records delayed energy from neutron moderation and capture, providing direct information on the neutron component of hadronic showers. A six-layer Pb/LAB-Gd calorimeter exposed to 10 GeV protons is studied to characterize its neutron response and evaluate its impact on calorimetric performance. The delayed deposited energy is found to be almost perfectly proportional to the neutron-capture multiplicity, providing a direct calibration of the neutron-sensitive signal. Event-by-event analyses further reveal a clear relationship between the prompt calorimetric response and the delayed neutron observable, demonstrating that the latter contains substantial information on the invisible hadronic energy. Exploiting this correlation through a simple nonlinear event-by-event correction improves the prompt-energy resolution from 21.8% to 13.3% without rejecting events. Furthermore, the analysis of events with similar neutron multiplicities indicates that neutron-production fluctuations constitute a major contribution to the overall hadronic energy resolution. These results demonstrate the potential of gadolinium-loaded sampling calorimeters to recover part of the invisible hadronic energy and significantly improve hadronic energy reconstruction and energy resolution.",
+    "authors": [
+      "I. Giomataris",
+      "F. Jeanneau",
+      "T. Papaevangelou",
+      "G. Tsiledakis",
+      "M. Vandenbroucke"
+    ],
+    "published": "2026-07-09T15:24:04Z",
+    "updated": "2026-11-26T15:12:37Z",
+    "categories": [
+      "physics.ins-det",
+      "hep-ex"
+    ],
+    "primary_category": "physics.ins-det"
+  },
+  {
+    "arxiv_id": "2611.36156v1",
+    "url": "https://arxiv.org/abs/2611.36156v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.36156v1.pdf",
+    "title": "UniPlasmaTurb: A Unified Multi-Field Reconstruction and Forecasting Framework for Tokamak Edge Plasma Turbulence",
+    "abstract": "Observations of tokamak edge turbulence have limited resolution, sparse sampling, or missing physical fields. Reconstruction and forecasting must accommodate these conditions while retaining localized density structures that average field errors can obscure. This work constructs a coupled model of pressure, density, vorticity, and effective potential, including background-gradient driving and scrape-off-layer losses, and introduces UniPlasmaTurb for unified super-resolution, field completion, and forecasting. Observation histories, masks, and task indicators enter a shared network. Output projections preserve reconstruction measurements. Region-balanced supervision constrains the amplitude and local spatial coverage of strong positive density fluctuations while suppressing spurious background responses. Predicted four-field states are fed back for autoregressive forecasting. On simulated plasma trajectories, UniPlasmaTurb achieves lower reconstruction errors than the evaluated baselines and higher strong-density-structure recall at all evaluated forecasting horizons, with the lowest field error at the shortest horizon. Different rankings by field error and structure recall show the need to evaluate both overall accuracy and localized structures. The dataset and code will be publicly released on https://github.com/Event-AHU/OpenFusion",
+    "authors": [
+      "Xinxu Du",
+      "Xiao Wang",
+      "Xiang Gao",
+      "Qingquan Yang",
+      "Yaowei Wang",
+      "Yonghong Tian",
+      "Jin Tang",
+      "Guosheng Xu"
+    ],
+    "published": "2026-11-26T14:26:32Z",
+    "updated": "2026-11-26T14:26:32Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2611.36022v1",
+    "url": "https://arxiv.org/abs/2611.36022v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.36022v1.pdf",
+    "title": "RF Heating in a TESLA 9-Cell Cavity Using Modes of the First Dipole Passband: The reversed role of HOM Couplers",
+    "abstract": "Recent studies have demonstrated the possibility of improving the performance of bulk niobium cavities by baking under vacuum, typically in dedicated ovens or with external ohmic heaters. Alternatively, the authors have investigated rf heating via the fundamental power coupler, whose main limitation is poor coupling at room temperature. In this work, the coupling of higher-order-mode (HOM) antennas to modes above the fundamental passband is studied to maximize power transfer, contrary to their standard role as energy dampers. The first dipole passband of a standard 9-cell TESLA-type 1.3 GHz SRF cavity is used. This choice may seem counterintuitive given the dipole nature of the field distribution and the aim of achieving a homogeneous temperature distribution. However, it takes advantage of the beam-tube cutoff frequencies to avoid power losses. The temperature homogeneity achieved with modes of the first dipole passband is experimentally investigated using an infrared camera. Heat losses under ambient air conditions significantly reduced heating rates and maximum temperatures compared with vacuum conditions, but infrared imaging enabled a more detailed analysis of temperature gradients than discrete temperature sensors. These gradients are governed by thermal conductivity, rf power deposition, and heat-loss mechanisms. Assuming temperature-independent thermal and electrical conductivities, the relative temperature distribution can provide insight into the distribution expected at higher temperatures under vacuum. The study demonstrates almost ideal rf coupling, power handling of a standard HOM coupler above 200 W cw, and temperature spans across the cavity surface not exceeding 14 K.",
+    "authors": [
+      "René Schöder",
+      "Hans-Walter Glock",
+      "Jens Knobloch",
+      "Adolfo Velez"
+    ],
+    "published": "2026-11-26T12:44:01Z",
+    "updated": "2026-11-26T12:44:01Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2611.35957v1",
+    "url": "https://arxiv.org/abs/2611.35957v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.35957v1.pdf",
+    "title": "Helicity fluctuations in the mean-field dynamo model",
+    "abstract": "We consider a mean-field magnetic dynamo model in homogeneous and isotropic magnetohydrodynamic turbulence with fluctuating hydrodynamic helicity. These helicity fluctuations characterize the variability of mirror-asymmetry. We analyze the behavior of the averaged magnetic field harmonics (at fixed wavenumbers) and demonstrate the possibility of magnetic energy growth even in the case of zero mirror-asymmetry. Using the matrix exponential technique, we find the growth rates of the first and second moments of the magnetic field explicitly and demonstrate typical intermittency features. By calculating the Lyapunov exponent, we show that, despite the exponential growth of the statistical moments, the magnetic field almost certainly decreases. Thus, we conclude that in turbulent flows with zero average helicity, growing magnetic fields can be provided by rare realizations with explosive growth rates.",
+    "authors": [
+      "E. V. Yushkov",
+      "E. A. Illarionov",
+      "D. D. Sokoloff"
+    ],
+    "published": "2026-11-26T11:47:09Z",
+    "updated": "2026-11-26T11:47:09Z",
+    "categories": [
+      "physics.plasm-ph",
+      "astro-ph.SR",
+      "physics.flu-dyn"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2611.35870v1",
+    "url": "https://arxiv.org/abs/2611.35870v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.35870v1.pdf",
+    "title": "Introduction to Cyclotrons for Medical Applications",
+    "abstract": "Cyclotrons provide compact, reliable beams for radionuclide production, particle therapy and accelerator research. Their apparent simplicity conceals a number of challenging design aspects: the RF system must remain synchronous with the circulating ions, the magnetic field must provide transverse stability while compensating the relativistic change of revolution frequency, and the injection and extraction systems must control losses at high beam power. This note develops the relevant relations with one consistent relativistic notation. It distinguishes the smooth-orbit formulae used for first estimates from the closed-orbit calculations required for an azimuthally varying field. Particular attention is given to RF acceleration, isochronous field shaping, alternating-gradient focusing, turn separation, and electrostatic or stripping extraction. The consequences for two principal medical applications are then identified: high-current beams at moderate energy for radionuclide production, and fixed-energy proton beams followed by downstream energy selection for radiation therapy.",
+    "authors": [
+      "Alexander Gerbershagen"
+    ],
+    "published": "2026-11-26T10:27:07Z",
+    "updated": "2026-11-26T10:27:07Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2611.35861v1",
+    "url": "https://arxiv.org/abs/2611.35861v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.35861v1.pdf",
+    "title": "Beamlines and Degraders for Proton Therapy",
+    "abstract": "The accelerator in a proton therapy facility produces a beam, but the clinical treatment is defined by the beam delivery system. This note summarizes the beam transport and delivery systems between the medical accelerator and the patient. It briefly covers the physical motivation for proton therapy, focusing on the Bragg peak and the need to control range, transverse dose distribution, and irradiation time. The note then introduces magnetic rigidity, beam transport, degraders, energy selection systems, chromaticity, and dispersion suppression, with particular attention to fixed-energy cyclotron facilities in which treatment energies are obtained by controlled degradation. Gantry concepts are discussed from the viewpoint of beam optics, mechanical constraints, achromaticity, scanning geometry, and phase-space matching. The second part compares passive scattering with pencil-beam scanning and discusses upstream and downstream scanning, multiple Coulomb scattering, range shifters, treatment nozzles, organ-motion mitigation, volumetric rescanning, and large-momentum-acceptance transport.",
+    "authors": [
+      "Alexander Gerbershagen"
+    ],
+    "published": "2026-11-26T10:19:39Z",
+    "updated": "2026-11-26T10:19:39Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2607.29523v2",
+    "url": "https://arxiv.org/abs/2607.29523v2",
+    "pdf_url": "https://arxiv.org/pdf/2607.29523v2.pdf",
+    "title": "Runaway Electrons in Stellarators: Unlikely or Unavoidable?",
+    "abstract": "Generation of relativistic runaway electrons has historically not been considered a possible problem in stellarators, but this may not hold in reactor-scale stellarators despite the lack of an externally driven plasma current. The magnitude of the plasma current governs the exponential generation of runaways, and even if there is no externally driven plasma current, the bootstrap current could be considerable in reactor-relevant stellarators. In this paper, we present a pilot study on the generation of runaway electrons in stellarator temperature collapse scenarios. To reliably study runaway electrons in stellarators, we implemented a stellarator plasma model in the runaway electron simulation tool DREAM. The model is used to explore when runaway electrons can be generated with regard to combinations of initial plasma current, temperature decay time scale, and post-decay temperature. Special consideration is given to runaway generation through avalanche multiplication in stellarators, and how it compares to tokamaks. We find that significant runaway electron generation is possible also in stellarators, and demonstrate under which conditions it could be a concern. However, our findings support the conception that runaway electrons will be less of a concern in reactor-scale stellarators compared to tokamaks.",
+    "authors": [
+      "Ida Ekmark",
+      "Matt Landreman"
+    ],
+    "published": "2026-07-31T15:22:10Z",
+    "updated": "2026-11-26T09:54:03Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph",
+    "doi": "10.1103/t12b-ccjk"
+  },
+  {
+    "arxiv_id": "2611.35663v1",
+    "url": "https://arxiv.org/abs/2611.35663v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.35663v1.pdf",
+    "title": "Model-resilient multivariable tokamak feedback control using reinforcement learning",
+    "abstract": "Sustaining high-performance plasmas in nuclear fusion reactors requires simultaneous feedback control of multiple plasma parameters to their desired values. However, adjusting individual actuators in tokamaks induces coupled responses in multiple plasma parameters, necessitating coordinated feedback control. To enable intelligent coordination of these shared actuators, we employ reinforcement learning. In this work, we develop a single reinforcement-learning policy that jointly controls the stored energy and safety factor of a plasma in an integrated tokamak simulation environment. The policy coordinates plasma current, heating power, and elongation in response to plasma observations and target values. In particular, the trained policy still responds appropriately to artificially introduced measurement biases and maintains robust control under changes in the underlying physics model. These results indicate that the policy has learned to flexibly regulate the plasma state through observation-based feedback at each control step, rather than simply memorising control trajectories associated with given targets. This suggests that a controller trained entirely in simulation could potentially be transferred to real tokamaks, where measurement noise, biases, and uncertainties in the underlying physics are present. This simulation-based approach offers a route towards developing controllers for future devices such as ITER and for devices with limited experimental data.",
+    "authors": [
+      "JangWoo Choi",
+      "Hyungkeun Nam",
+      "Jaemin Seo"
+    ],
+    "published": "2026-11-26T07:14:09Z",
+    "updated": "2026-11-26T07:14:09Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2608.16440v2",
+    "url": "https://arxiv.org/abs/2608.16440v2",
+    "pdf_url": "https://arxiv.org/pdf/2608.16440v2.pdf",
+    "title": "Proton Radiography with Isotrajectory Optics",
+    "abstract": "We consider a compact isotrajectory-optics scheme for proton radiography. The calculation uses a 30--60 MeV proton interval as a reference example, typical of high-energy short-pulse laser acceleration in the TNSA regime. The idea is to use synchronized time-dependent fields such that, for one selected energy--arrival-time branch, the proton energy changes mainly the arrival time and not the transverse image position. The reference lattice consists of four pulsed electric quadrupoles with horizontal sign pattern $+ - + -$, magnification $M_x=M_y=-3.0$ at a detector plane of $2.57\\,\\mathrm{m}$, a common Fourier plane at $z_F=0.987\\,\\mathrm{m}$, and equal outer and equal inner lens lengths. The lenses are calculated as pulsed electrostatic quadrupoles with fringe fields, through which the voltage changes while a proton passes. For a point object and a $1\\,\\mathrm{mrad}$ half-acceptance the closure residual of the accepted protons over 30--60 MeV is $0.25\\,μ\\mathrm{m}$ ($x$) and $0.21\\,μ\\mathrm{m}$ ($y$) rms in the object plane; it is set by the relativistic energy dependence. A $0.1\\,\\%$ voltage error or a $10\\,\\mathrm{ps}$ timing error of a pulse is a larger contribution. These are numerical closure tests and tolerances of the optics, not experimental resolution predictions. This version replaces the numerical results of the first one, which were obtained for an equivalent static lattice; with the real pulses that lattice is out of focus.",
+    "authors": [
+      "Dmitry Varentsov",
+      "Maksym Miski-Oglu",
+      "Zs. Major",
+      "Paul Neumayer",
+      "Martin Schanz",
+      "John Schmidt"
+    ],
+    "published": "2026-08-17T11:37:06Z",
+    "updated": "2026-11-26T06:47:46Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2509.17716v3",
+    "url": "https://arxiv.org/abs/2509.17716v3",
+    "pdf_url": "https://arxiv.org/pdf/2509.17716v3.pdf",
+    "title": "Experimental and numerical study on Following Streamer mechanism for SF6 streamer propagation induced by floating linear metal particles under negative applied voltage",
+    "abstract": "A recently proposed Following Streamer mechanism (Feng et al 2025 Phys. Rev. Appl. 23 064039) seeks to explain how floating metal particles induce SF6 streamer propagation in the combined gap. This mechanism is derived from a two-dimensional (2D) axisymmetric fluid model, which has limitations in describing multiple streamer events in real-world three-dimensional (3D) scenarios. To further study the Following Streamer mechanism, we experimentally investigate the discharge morphology of SF6 streamers induced by a floating linear metal particle under negative applied voltage. The results are then compared with those from 2D axisymmetric fluid simulations. The comparison reveals both consistencies and discrepancies. Regarding consistencies, experimentally observed features-such as streamer inception at both ends of the metal particle and the formation of subsequent luminous phenomena within the SF6 streamer channel-are qualitatively consistent with the general idea of the Following Streamer mechanism. Regarding discrepancies, the experiments show a larger number of following streamers and off-axis propagation paths, which cannot be described in the 2D simulation. For scientific rigor, an extended conceptual model was proposed to improve the description of the Following Streamer mechanism, using 3D schematic for visualization.",
+    "authors": [
+      "Zihao Feng",
+      "Liyang Zhang",
+      "Xiaobing Zou",
+      "Haiyun Luo"
+    ],
+    "published": "2025-09-22T12:51:36Z",
+    "updated": "2026-11-26T03:50:33Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph",
+    "doi": "10.1088/1361-6595/aeadcb"
+  },
+  {
+    "arxiv_id": "2603.03384v3",
+    "url": "https://arxiv.org/abs/2603.03384v3",
+    "pdf_url": "https://arxiv.org/pdf/2603.03384v3.pdf",
+    "title": "Structured generalized sliced Wasserstein distance for keV X-ray polarization analysis with gas pixel detector",
+    "abstract": "Because of the special angular distribution of excited electrons by the photoelectric effect, the Gas Pixel Detector (GPD) is effective in measuring keV X-ray polarization of astrophysical events (e.g. gamma-ray bursts), by capturing ionization tracks of excited electrons as polarized images. Traditionally, the emission angles of photoelectrons are extracted from polarized images first, and statistics are then performed on these angles to infer the polarization direction and intensity. However, observation with the wide field of view requires the incident angle of X-rays not directly attainable through the traditional analysis process. In this paper, we propose using the generalized sliced Wasserstein (GSW) distance, projected by neural networks with random weights, as a completely data-driven approach to analyze X-ray polarization based on two-dimensional polarized images. We find the structures of the randomized neural networks matter when focusing on different aspects of the polarized images, and take advantage of the discrimination abilities by different neural network structures. The proposed method, named the structured GSW distance, successfully distinguishes polarized images with different configurations of incident angles and polarization directions. Furthermore, we build a simplified statistical model based on the von Mises distribution and the circular Wasserstein distance and compare the model against the proposed method, showing their high consistency. The computational method reported in this paper may benefit GPD-based polarimetry in astroparticle experiments and also pattern analysis on raw data from pixel detectors.",
+    "authors": [
+      "Pengcheng Ai",
+      "Hongtao Qin",
+      "Xiangming Sun",
+      "Dong Wang",
+      "Huanbo Feng",
+      "Hongbang Liu"
+    ],
+    "published": "2026-03-03T06:59:44Z",
+    "updated": "2026-11-26T02:50:13Z",
+    "categories": [
+      "physics.data-an",
+      "astro-ph.IM",
+      "physics.ins-det"
+    ],
+    "primary_category": "physics.data-an",
+    "doi": "10.1140/epjc/s10052-026-16660-6"
+  },
+  {
+    "arxiv_id": "2611.35293v1",
+    "url": "https://arxiv.org/abs/2611.35293v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.35293v1.pdf",
+    "title": "Correlating electron microscopy and synchrotron X-ray measurements: design and implementation of a TEM-holder-compatible vacuum chamber at the Advanced Light Source",
+    "abstract": "We present the design of an experimental solution that enables an air-free transfer between a commercial transmission electron microscope (TEM), under high vacuum, and the ambient pressure x-ray photoelectron spectroscopy, x-ray absorption spectroscopy, and x-ray scattering endstation. The setup adds additional capability to APPEXS (ambient-pressure photoemission and x-ray scattering) endstation of beamline 11.0.2.1 at the Advanced Light Source (ALS), where the TEM sample holder can be loaded directly into the ultrahigh vacuum chamber and positioned within the working distance of the hemispherical electron analyzer and x-ray beam. The presented solution is compatible with numerous commercially available sample holders providing different measurement modalities, which can be used for cross-correlative measurements between synchrotron and TEM experiments. Here, we demonstrate the use of this setup by synchrotron spectroscopic measurements in both UHV conditions and higher pressures directly compared with imaging of the same sample in the TEM without exposure to air.",
+    "authors": [
+      "John C. Thomas",
+      "Tara P. Mishra",
+      "Karen C. Bustillo",
+      "Alisson S. Thill",
+      "Lucas Kistulentz",
+      "Livia Pugens Matte",
+      "Xian'e Li",
+      "Aaron Bostwick",
+      "Martin Keller",
+      "Xin Chen",
+      "Damian Guenzing",
+      "Matthew Roizin-Prior",
+      "Fabiano Bernardi",
+      "Damon English",
+      "Dilworth Y. Parkinson",
+      "Slavomir Nemsak"
+    ],
+    "published": "2026-11-25T22:52:05Z",
+    "updated": "2026-11-25T22:52:05Z",
+    "categories": [
+      "physics.app-ph",
+      "physics.ins-det"
+    ],
+    "primary_category": "physics.app-ph"
+  },
+  {
+    "arxiv_id": "2611.35286v1",
+    "url": "https://arxiv.org/abs/2611.35286v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.35286v1.pdf",
+    "title": "Development of a Novel High Angular Resolution Tracking System at the CERN SPS North Area Test Beam",
+    "abstract": "The BIPXL telescope is a high-precision tracking system developed at CERN for the characterization of bent silicon crystals in secondary particle beams. The system enables the measurement of crystal alignment, track deflection and channeling efficiency. It consists of two 10 m tracking arms equipped with up to eight hybrid pixel detector (HPD) planes, scintillator-photomultiplier tube (PMT) trigger stations, adjustable detector stages, and a high-precision multi-axis goniometer for crystal alignment. Its configurable geometry accommodates different test scenarios depending on tracking performance requirements. The current prototype setup consists of four Timepix3 HPDs as tracking detector planes and achieves a spatial and angular resolution down to 20 $μ$m and 20 $μ$rad, respectively. The HPDs are integrated using a radiation-hard readout architecture developed within the CERN Beam Instrumentation (BI) group. Dedicated solutions for motion control, system coordination and online reconstruction enabled development and deployment of the full system in less than a year and stable multi-day test-beam campaigns since then. First measurements demonstrate reliable operation and confirm the performance expected from simulations. Still, further improvements in effective detection area and material budget are necessary to meet tracking requirements. The presented prototype system represents a first step towards a low-material-budget high angular resolution telescope, with future developments based on next-generation Timepix hybrid pixel detectors, an improved readout and control architecture, and modular liquid cooling during reference-detector operation.",
+    "authors": [
+      "J. Braach",
+      "H. Sandberg",
+      "J. Storey",
+      "J. Jõul",
+      "L. Golino",
+      "L. S. Esposito",
+      "M. McLean",
+      "M. M. Bay",
+      "W. Devauchelle"
+    ],
+    "published": "2026-11-25T22:39:53Z",
+    "updated": "2026-11-25T22:39:53Z",
+    "categories": [
+      "physics.ins-det"
+    ],
+    "primary_category": "physics.ins-det"
+  },
+  {
+    "arxiv_id": "2607.22816v3",
+    "url": "https://arxiv.org/abs/2607.22816v3",
+    "pdf_url": "https://arxiv.org/pdf/2607.22816v3.pdf",
+    "title": "Relativistic chiral MHD with application to the early Universe",
+    "abstract": "We present a systematic derivation of the equations of relativistic chiral magnetohydrodynamics (MHD) for a plasma of charged fermions in an expanding universe. Through a combination of a coordinate transformation and a rescaling of the dynamical variables, we bring the full system to the same form as in the Minkowski metric, with the Hubble expansion surviving only in the chirality-flipping rate and the kinematic viscosity. Retaining all four contributions to both the electric and the axial current yields terms absent from standard chiral MHD: charge-density corrections to the evolution equations for the chemical potentials, and an electric current proportional to the charge chemical potential $μ$ and the bulk velocity. The latter is mandated by current conservation, requires no chirality imbalance, and drives the charge-flow instability studied in a follow-up paper. For the radiation-dominated era, we evaluate all the coefficients in physical units and use them to estimate the magnetic Reynolds number, the attainable magnetic field strength, and the minimum temperature at which the chiral dynamo can operate. The resulting equations are cast in a form ready for direct numerical implementation.",
+    "authors": [
+      "Deepen Lark",
+      "Jennifer Schober"
+    ],
+    "published": "2026-07-24T18:00:04Z",
+    "updated": "2026-11-25T19:53:03Z",
+    "categories": [
+      "astro-ph.CO",
+      "astro-ph.HE",
+      "hep-ph",
+      "physics.plasm-ph"
+    ],
+    "primary_category": "astro-ph.CO",
+    "doi": "10.1103/crtp-2dd9"
+  },
+  {
+    "arxiv_id": "2611.34909v1",
+    "url": "https://arxiv.org/abs/2611.34909v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.34909v1.pdf",
+    "title": "The thermodynamic budget of objectivity",
+    "abstract": "An event becomes a fact when enough independent records of it exist such that no operation is possible that leaves all observers ignorant of it again. Records are physical, and creating, keeping, and destroying them have thermodynamic costs. We compute these costs exactly in a minimal broadcast model with a driven central qubit writing records into $N$ initially thermal registers, with work sources and baths at temperature $T$. The basic arguments for the operations are outlined here, with full treatment in the text. Creation of one event record at redundancy $R$ and information deficit $δ$ requires work $W \\ge R\\, k_\\mathrm{B}T \\ln 2\\, (1-δ) H(\\varepsilon)$, linear in redundancy at the Landauer coefficient. Recording in a basis misaligned by $θ$ with the einselecting interaction fails at a critical angle, $θ_c = 2\\arcsin\\sqrt{H_2^{-1}(δ)}$, beyond which objectivity is unreachable at any work, and below $θ_c$ the optimal work is a closed form in the pointer basis that minimizes the work of objectivity. Reducing objectivity is impossible at any work with access to fewer than $R - R_{\\min} + 1$ records, while work protects nothing if given access. Inter-record redundancy is extractable free energy and erasing the accessed records yields a net gain of work beyond the first copy. The second law constrains the destruction of the correlation: erasing a fact from a sector an adversary controls dissipates at least the mutual information erased, but a consolidation dissipates nothing. Records in re-thermalizing media are nonequilibrium steady states, and the minimal power to maintain a record at $(R,δ)$ is the known two-state driving bound evaluated at the record-quality boundary.",
+    "authors": [
+      "Wonyong Chung"
+    ],
+    "published": "2026-11-25T18:56:11Z",
+    "updated": "2026-11-25T18:56:11Z",
+    "categories": [
+      "quant-ph",
+      "cond-mat.stat-mech",
+      "physics.ins-det"
+    ],
+    "primary_category": "quant-ph"
+  },
+  {
+    "arxiv_id": "2610.32085v2",
+    "url": "https://arxiv.org/abs/2610.32085v2",
+    "pdf_url": "https://arxiv.org/pdf/2610.32085v2.pdf",
+    "title": "Plasma transport by carrier electrons: delocalization length for heat-flux",
+    "abstract": "The kinetic understanding of the three magnetized heat-flux components is unified in the linear regime with a full electron-electron collision operator and a converged harmonic expansion of the electron distribution (up to $f_6$). The delocalization length $λ_d=λ_{ei} Z/\\sqrt{Z+4.45}$ is an improved heat-flux non-locality metric accounting for the localizing effect of electron-electron collisions on the electron population carrying heat-flux. Magnetization also localizes the carrier electrons; the delocalization Hall parameter $ψ_d=13.4 χZ/(Z+4.45)$ shows that this occurs at a faster rate than magnetization of thermal conductivity ($ψ_κ= 9.94χ(Z+0.17)/(Z+5.88)$). The traditional Knudsen number, which uses the electron-ion mean-free path, does not fairly represent non-locality across ionization and magnetization; $Kn_d = 8.28λ_{d\\bot}/L_T$ should instead be used. Righi-Leduc suppression is found to be the square of the perpendicular suppression, with no additional length-scale required. This approach lays the groundwork for consistent treatment of kinetic plasma transport, with subsequent papers addressing the kinetically-modified induction equation.",
+    "authors": [
+      "C. A. Walsh"
+    ],
+    "published": "2026-10-23T02:45:23Z",
+    "updated": "2026-11-25T18:53:32Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2207.13539v3",
+    "url": "https://arxiv.org/abs/2207.13539v3",
+    "pdf_url": "https://arxiv.org/pdf/2207.13539v3.pdf",
+    "title": "Interaction-Free Polarimetry",
+    "abstract": "The combination of interaction-free measurement and the quantum Zeno effect has been shown to both increase the signal-to-noise ratio of imaging, and reduce the energy absorbed by the imaged object. So far, however, it has not been used for quantitative polarimetry, the reconstruction of a sample's Mueller matrix. In this paper, we extend this to the polarimetry of diattenuating samples. For polarisation components that the sample strongly absorbs, the protocol identifies the sample with far less absorbed energy than a single-pass measurement, a benefit for delicate samples probed with high-frequency radiation. For weakly absorbing components the repeated passes through the sample absorb more, so the benefit is confined to strongly diattenuating features. A Fisher-information analysis shows that, for a sample with a lossless transmitting axis, the protocol locates the absorbing axis with far fewer absorbed photons than single-pass polarimetry, while it measures partial transmittances no more efficiently per absorbed photon, and that the same sorting of lossy components to one output port responds to retardance and depolarisation.",
+    "authors": [
+      "Shushmi Chowdhury",
+      "John Rarity",
+      "Jonte R. Hance"
+    ],
+    "published": "2022-07-27T14:25:44Z",
+    "updated": "2026-11-25T18:09:22Z",
+    "categories": [
+      "quant-ph",
+      "physics.app-ph",
+      "physics.ins-det"
+    ],
+    "primary_category": "quant-ph"
+  },
+  {
+    "arxiv_id": "2611.34766v1",
+    "url": "https://arxiv.org/abs/2611.34766v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.34766v1.pdf",
+    "title": "Plasma transport by carrier electrons: Nernst advection beyond the heat-flow analogy due to kinetic stress",
+    "abstract": "Nernst advection of magnetic fields down temperature gradients is lowered by kinetic stress from the $\\underline{\\underline{f}}_2$ electron distribution harmonic, which allows fluxes to stream past one another without isotropizing their lateral momentum. The long-held tie between heat-flow and Nernst advection is disrupted. When the distance between electron collisions is comparable to the magnetic field length-scale $L_B$, the kinetic stress affects magnetic transport in plasmas otherwise regarded as classical. This is from carrier electrons being deflected back and forth over the course of their trajectory. The field structure Knudsen number is defined: $Kn_B=14.8\\frac{λ_{ei}}{L_B}\\frac{Z+0.40}{Z+4.86}$, with Nernst velocity halved by kinetic effects at $Kn_B=1$. The kinetic stress is relocalized by magnetization, following the relocalization of heat-flux. Righi-Leduc heat-flow is found to be similarly suppressed by kinetic stress. The linear results of this paper are found to faithfully represent the non-linear evolution of magnetic field at a heat-front, indicating that low-$Z$ plasmas throughout magnetized-HED are demagnetized more slowly than previously anticipated.",
+    "authors": [
+      "C. A. Walsh"
+    ],
+    "published": "2026-11-25T17:34:10Z",
+    "updated": "2026-11-25T17:34:10Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2611.34717v1",
+    "url": "https://arxiv.org/abs/2611.34717v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.34717v1.pdf",
+    "title": "A 2D fluid model in BOUT++/Hermes-3 for simulating detached divertor plasmas in tokamaks",
+    "abstract": "Detached divertor operation is essential for controlling target heat fluxes in future high-power tokamaks. We present a two-dimensional fluid model implemented in BOUT++/Hermes-3 for simulating detached divertor plasmas with plasma-neutral interactions and fixed-fraction impurity radiation. We report improvements to the PETSc SNES-based steady-state solver used for two-dimensional axisymmetric transport simulations with fluid neutrals and assess the performance of several sparse-solver preconditioning strategies. For the cases considered here, STRUMPACK used as an ILU preconditioner with low-rank compression provides the most favorable performance, reducing the linear-to-nonlinear iteration ratio and achieving approximately a fivefold speedup relative to \\HYPRE{}-based configurations. The optimized solver is then applied to DIII-D shot $\\#174287$ at 4000~ms to characterize detached divertor conditions. Cross-field transport coefficients are adjusted to reproduce upstream experimental profiles, and detachment is modeled using nitrogen fixed-fraction radiation. Steady-state particle and energy balances are evaluated by decomposing the density and pressure equations into their transport and source terms. In the outer divertor, electron energy losses are dominated by ionization and impurity radiation, while ion energy losses occur mainly through collisional transfer to electrons. An upstream separatrix density scan shows decreasing target electron temperature and a rollover of the integrated target ion saturation current at higher $n_{e,\\mathrm{sep}}$ consistent with expected detachment trends. These developments establish a foundation for future multispecies simulations. Hermes-3 is publicly available on GitHub under the GPL-3 open-source license.",
+    "authors": [
+      "Malamas Tsagkaridis",
+      "Ben Dudson",
+      "Mike Kryjak",
+      "Nami Li",
+      "Xueqiao Xu"
+    ],
+    "published": "2026-11-25T17:08:44Z",
+    "updated": "2026-11-25T17:08:44Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2611.34699v1",
+    "url": "https://arxiv.org/abs/2611.34699v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.34699v1.pdf",
+    "title": "Diagnosing internal leakage currents through magnetometry of lithium-ion cells",
+    "abstract": "Internal leakage currents are difficult to detect and to localize through measurements at the terminals of lithium-ion cells. We measured the magnetic fields of pouch cells non-invasively with a magnetometer while a battery cycler set the current and recorded the voltage. A three-axis magnetoresistive sensor remains fixed inside a three-layer magnetic shield, and two linear stages move the cell in two dimensions relative to the sensor to acquire a map of the magnetic field above the cell. The field of an intact cell was linear in current from 10 to 420 mA, and its maps were symmetric between charge and discharge. To create internal leakage currents, two 600 mAh cells were damaged by mechanical indentation. Both cells developed a magnetic field at zero applied current that decayed over hours, while the cell voltage showed a loss of charge by self-discharge. This field breaks the symmetry between the charge and discharge maps, which allows leakage to be detected while the cell is being cycled. At rest, the setup detects leakage currents down to about 1--3 mA. The results highlight opportunities for battery diagnostics and safety, and may help in designing techniques for characterizing soft shorts.",
+    "authors": [
+      "Shaurya Shukla",
+      "Chengtong Zhang",
+      "Yinan Hu",
+      "Stefan Benders",
+      "Mykhailo Flaks",
+      "Dmitry Budker",
+      "Alexej Jerschow"
+    ],
+    "published": "2026-11-25T16:54:34Z",
+    "updated": "2026-11-25T16:54:34Z",
+    "categories": [
+      "physics.app-ph",
+      "physics.ins-det"
+    ],
+    "primary_category": "physics.app-ph"
+  },
+  {
+    "arxiv_id": "2611.34677v1",
+    "url": "https://arxiv.org/abs/2611.34677v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.34677v1.pdf",
+    "title": "First Order Real Resonant Digital Filters and A Novel Orthogonal State Generator",
+    "abstract": "We describe FOREST, a real, first order digital resonant filter and orthogonal state generator. We show that in spite of the imaginary nature of the roots of the transfer function of a resonator, appropriate interpretation of this transfer function nonetheless leads to a practical first order filter with real coefficients. We use a discrete state space model of FOREST to predict the resonator properties, and implement the filter in digital signal processing slices on a digital signal processing platform. Applications are in real time digital signal processing, engineering fields such as mains electricity monitoring and motor control, any application requiring a phase locked loop, and physics applications utilising high-quality-factor resonators.",
+    "authors": [
+      "Edward J. Daw"
+    ],
+    "published": "2026-11-25T16:40:32Z",
+    "updated": "2026-11-25T16:40:32Z",
+    "categories": [
+      "eess.SP",
+      "astro-ph.IM",
+      "hep-ex",
+      "physics.ins-det"
+    ],
+    "primary_category": "eess.SP"
+  },
+  {
+    "arxiv_id": "2611.15542v3",
+    "url": "https://arxiv.org/abs/2611.15542v3",
+    "pdf_url": "https://arxiv.org/pdf/2611.15542v3.pdf",
+    "title": "Experimental Evidence for MeV Undulator Radiation Generated by Ultrarelativistic Positrons in a Periodically Bent Crystal",
+    "abstract": "We report evidence for undulator radiation generated by ultrarelativistic positrons in a large-amplitude, long-period crystalline undulator. A pattern of Si$_3$N$_4$ stressors periodically bend the (110) planes of a Silicon crystal with a geometry measured independently by x-ray diffraction. Under planar alignment, the forward energy loss showed a localized excess at $6.8 \\pm 0.3$~MeV, matching the predictions of simulations. Experimental results also indicate that an intense positron beam could make the undulator competitive in brilliance with state-of-the-art inverse-Compton gamma-ray sources.",
+    "authors": [
+      "L. Bandiera",
+      "N. Canale",
+      "S. Carsi",
+      "M. Cavallina",
+      "F. Cescato",
+      "N. Charitonidis",
+      "D. De Salvador",
+      "M. Diaz Castro",
+      "E. Diociaiuti",
+      "P. Fedeli",
+      "L. G. Foggetta",
+      "A. Forlani",
+      "A. Gianoli",
+      "V. Guidi",
+      "L. Malagutti",
+      "F. Mancarella",
+      "S. Mangiacavalli",
+      "A. Mazzolari",
+      "R. Negrello",
+      "G. Paternò",
+      "M. Prest",
+      "J. Reyes Garrido",
+      "M. Romagnoni",
+      "A. Saputi",
+      "F. Sgarbossa",
+      "A. Sytov",
+      "V. V. Tikhomirov",
+      "E. Vallazza",
+      "D. Valzani"
+    ],
+    "published": "2026-11-11T14:26:42Z",
+    "updated": "2026-11-25T16:08:19Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2608.26369v4",
+    "url": "https://arxiv.org/abs/2608.26369v4",
+    "pdf_url": "https://arxiv.org/pdf/2608.26369v4.pdf",
+    "title": "A European high-capacity 100 MeV-per-nucleon heavy-ion facility for electronics irradiation based at CERN: Conceptual Design Report",
+    "abstract": "This proposal presents a conceptual design for a European high-energy heavy-ion facility dedicated to electronics radiation-effects testing, directly addressing the critical challenges of global beam time shortages and energy limitations in existing facilities. Aligned with the HORIZON-CL4-2026-SPACE-03-85 call under Horizon Europe's Cluster 4 (Digital, Industry, and Space), the facility will enhance European sovereignty in space technology by providing approximately 1,900 additional hours of high-energy heavy-ion beam time annually, an increase of about 50% in the total heavy-ion beam time currently available in Europe for single-event-effect testing, and by extending the accessible ion energy range up to 100 MeV/nucleon, significantly improving penetration capabilities for state-of-the-art electronics testing. The facility will leverage CERN's ion injector chain up to the Low Energy Ion Ring (LEIR) synchrotron, adding a second ion source, a dedicated slow-extraction system, a transfer line and a user experimental area. The project timeline includes a pre-technical-design (pre-TDR) phase and a technical design phase leading to a Technical Design Report (TDR), followed by infrastructure and hardware production, installation, commissioning, and user operations. Funding is envisaged through a collaborative framework involving CERN and the European Union, with the aim of ensuring sustainable deployment and long-term operational success.",
+    "authors": [
+      "Edgar Cristopher Cortés García",
+      "Ruben García Alia",
+      "Matthew Alexander Fraser",
+      "Maciej Slupecki",
+      "Andreas Waets",
+      "Markus Widorski"
+    ],
+    "published": "2026-08-26T19:54:00Z",
+    "updated": "2026-11-25T14:38:54Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2611.34459v1",
+    "url": "https://arxiv.org/abs/2611.34459v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.34459v1.pdf",
+    "title": "Uphill Diffusion in Yukawa Plasmas",
+    "abstract": "In a fluid mixture of many species an individual species can diffuse toward higher concentration without any external driving force because its flux is coupled to the gradients of other components. Such `uphill diffusion' is well known in the chemical and metallurgy literature but to our knowledge has not been studied for strongly coupled plasmas in neutron star and white dwarf interiors. We have previously developed a semi-analytic diffusion model that accurately predicts diffusion coefficients of individual species in a mixture in equilibrium. Uphill diffusion allows us to test this model out of equilibrium, and also test a generalized Darken relation for predicting diffusivities. We derive an analytic theory and compare to three-component molecular dynamics simulations and find very good agreement. This provides a novel out-of-equilibrium test of the generalization of our diffusion model to arbitrary multi-component mixtures.",
+    "authors": [
+      "Matt E. Caplan",
+      "Evan B. Bauer",
+      "Mohammed Bettioua"
+    ],
+    "published": "2026-11-25T14:32:20Z",
+    "updated": "2026-11-25T14:32:20Z",
+    "categories": [
+      "physics.plasm-ph",
+      "astro-ph.HE",
+      "astro-ph.SR",
+      "cond-mat.stat-mech"
+    ],
+    "primary_category": "physics.plasm-ph"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2611.37576v1",
+  "url": "https://arxiv.org/abs/2611.37576v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.37576v1.pdf",
+  "title": "Accurate PIC Simulation of Ion Optics using p-Adaptation on Tetrahedral Meshes",
+  "abstract": "Satellites operating in Very Low Earth Orbit (VLEO) experience significant atmospheric drag and material erosion caused by impinging atomic oxygen (AO). To reproduce VLEO-relevant AO impact conditions on a laboratory scale, a negative-ion beamline is being developed. A key component of this beamline is an electrostatic deceleration unit, which reduces the kinetic energy of the O- ions from 20 keV to 5 eV using a linearly decreasing electrical potential. Accurately resolving the resulting ion optics requires a numerical model that can handle complex, curved geometries. In this work, we present a full three-dimensional Particle-In-Cell (PIC) simulation of the deceleration unit performed with the Plasma Kinetic Code PICLas, using unstructured tetrahedral meshes discretized with a continuous Galerkin field solver and a leapfrog time integrator. To balance accuracy and computational cost, we additionally employ local polynomial order (p-)adaption of the field solution, increasing the polynomial degree only in regions of high potential or charge-density gradients. Results of the transverse velocity for fixed polynomial orders p = 1 to p = 4 are compared against a locally p-adapted simulation. While p = 1 severely underresolves the transverse velocity spread of the beam, p >= 2 simulations converge to a consistent velocity distribution. The p-adapted simulation reproduces this converged solution while reducing the runtime by about 33% compared to a uniform p = 4 simulation, demonstrating that local p-adaption is an effective strategy for efficient, high-fidelity PIC simulation of ion optics on unstructured tetrahedral meshes.",
+  "authors": [
+    "Kim-Sophie Ellenberger",
+    "Tobias Ott",
+    "Lasse Voigt",
+    "Stefanos Fasoulas",
+    "Marcel Pfeiffer"
+  ],
+  "published": "2026-11-27T15:00:59Z",
+  "updated": "2026-11-27T15:00:59Z",
+  "categories": [
+    "physics.plasm-ph",
+    "physics.comp-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

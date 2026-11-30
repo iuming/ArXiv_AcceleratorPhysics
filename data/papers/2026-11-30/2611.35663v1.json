@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2611.35663v1",
+  "url": "https://arxiv.org/abs/2611.35663v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.35663v1.pdf",
+  "title": "Model-resilient multivariable tokamak feedback control using reinforcement learning",
+  "abstract": "Sustaining high-performance plasmas in nuclear fusion reactors requires simultaneous feedback control of multiple plasma parameters to their desired values. However, adjusting individual actuators in tokamaks induces coupled responses in multiple plasma parameters, necessitating coordinated feedback control. To enable intelligent coordination of these shared actuators, we employ reinforcement learning. In this work, we develop a single reinforcement-learning policy that jointly controls the stored energy and safety factor of a plasma in an integrated tokamak simulation environment. The policy coordinates plasma current, heating power, and elongation in response to plasma observations and target values. In particular, the trained policy still responds appropriately to artificially introduced measurement biases and maintains robust control under changes in the underlying physics model. These results indicate that the policy has learned to flexibly regulate the plasma state through observation-based feedback at each control step, rather than simply memorising control trajectories associated with given targets. This suggests that a controller trained entirely in simulation could potentially be transferred to real tokamaks, where measurement noise, biases, and uncertainties in the underlying physics are present. This simulation-based approach offers a route towards developing controllers for future devices such as ITER and for devices with limited experimental data.",
+  "authors": [
+    "JangWoo Choi",
+    "Hyungkeun Nam",
+    "Jaemin Seo"
+  ],
+  "published": "2026-11-26T07:14:09Z",
+  "updated": "2026-11-26T07:14:09Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

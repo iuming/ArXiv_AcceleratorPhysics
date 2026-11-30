@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2611.36623v1",
+  "url": "https://arxiv.org/abs/2611.36623v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.36623v1.pdf",
+  "title": "A common control and data layer for automated electron microscopy",
+  "abstract": "Self-driving laboratories can now synthesize materials faster than they can be characterized. Transmission electron microscopy is one of the most informative characterization techniques, but remains among the hardest to automate. Each vendor exposes its own scripting interface, protection of the instrument is rebuilt for every new script or agent, and the conditions of each measurement are usually reconstructed after the experiment. Here we present NIMBUS, an open platform that controls JEOL and Thermo Fisher Scientific microscopes through a single generalized API, using only a small server on the microscope computer. Before an experiment starts, NIMBUS checks that the instrument provides the capabilities it needs, and that instrument-specific guardrails protect the microscope during unattended operation. In the experiments undertaken using the NIMBUS platform, each acquisition is written directly to a community-standard NXem record. These records include an explicit list of what the instrument could not report. The same code runs a correlated imaging, X-ray spectroscopy and diffraction workflow on microscopes from two different vendors, and drives an unattended electron tomography acquisition. NIMBUS provides a common foundation for automated electron microscopy in which every measurement leaves an interpretable record and a unified basis on which agentic control can be built.",
+  "authors": [
+    "Cedric Lim",
+    "Alexander J. Pattison",
+    "Peter Ercius",
+    "Mary C. Scott",
+    "Jörg Tatchen",
+    "Kersten Hahn",
+    "Peter A. van Aken",
+    "Karen Bustillo",
+    "Colin Ophus",
+    "Tara P. Mishra"
+  ],
+  "published": "2026-11-26T20:25:48Z",
+  "updated": "2026-11-26T20:25:48Z",
+  "categories": [
+    "cond-mat.mtrl-sci",
+    "physics.ins-det"
+  ],
+  "primary_category": "cond-mat.mtrl-sci"
+}

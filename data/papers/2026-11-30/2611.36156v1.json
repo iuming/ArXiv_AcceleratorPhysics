@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2611.36156v1",
+  "url": "https://arxiv.org/abs/2611.36156v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.36156v1.pdf",
+  "title": "UniPlasmaTurb: A Unified Multi-Field Reconstruction and Forecasting Framework for Tokamak Edge Plasma Turbulence",
+  "abstract": "Observations of tokamak edge turbulence have limited resolution, sparse sampling, or missing physical fields. Reconstruction and forecasting must accommodate these conditions while retaining localized density structures that average field errors can obscure. This work constructs a coupled model of pressure, density, vorticity, and effective potential, including background-gradient driving and scrape-off-layer losses, and introduces UniPlasmaTurb for unified super-resolution, field completion, and forecasting. Observation histories, masks, and task indicators enter a shared network. Output projections preserve reconstruction measurements. Region-balanced supervision constrains the amplitude and local spatial coverage of strong positive density fluctuations while suppressing spurious background responses. Predicted four-field states are fed back for autoregressive forecasting. On simulated plasma trajectories, UniPlasmaTurb achieves lower reconstruction errors than the evaluated baselines and higher strong-density-structure recall at all evaluated forecasting horizons, with the lowest field error at the shortest horizon. Different rankings by field error and structure recall show the need to evaluate both overall accuracy and localized structures. The dataset and code will be publicly released on https://github.com/Event-AHU/OpenFusion",
+  "authors": [
+    "Xinxu Du",
+    "Xiao Wang",
+    "Xiang Gao",
+    "Qingquan Yang",
+    "Yaowei Wang",
+    "Yonghong Tian",
+    "Jin Tang",
+    "Guosheng Xu"
+  ],
+  "published": "2026-11-26T14:26:32Z",
+  "updated": "2026-11-26T14:26:32Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

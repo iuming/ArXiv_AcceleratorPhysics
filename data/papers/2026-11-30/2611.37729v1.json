@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2611.37729v1",
+  "url": "https://arxiv.org/abs/2611.37729v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.37729v1.pdf",
+  "title": "PET-GeoM: Exact determination of two-photon geometric efficiency for arbitrary source positions in cylindrical PET scanners",
+  "abstract": "The sensitivity of a positron emission tomography (PET) scanner depends on the source position, yet closed-form results for the two-photon geometric efficiency exist only on the scanner axis, and the off-centre behaviour remains debated. We present PET-GeoM, an exact method for the two-photon geometric efficiency at an arbitrary source position. For a cylindrical scanner, the resulting surface integral reduces analytically to a one-dimensional integral. The method, released as an open-source Python library, was validated against a geometric Monte Carlo (MC) model, compared with GATE simulations and an independent exact model, and applied to point and line sources and to organ-like regions in four clinical scanner geometries. PET-GeoM agrees with the MC reference within its statistical uncertainty and with the independent exact model to $5\\times10^{-9}$, at about 50 $μ$s per evaluation. For a point source, the efficiency depends jointly on the transaxial and axial position: in the central plane it decreases with transaxial offset, by 12% at 10 cm for a scanner with the dimensions of the Philips Vereos. The reported increase for line sources is due to axial averaging. For organ-like regions, the sign of the change depends on the fraction of the axial field-of-view (AFOV) they cover. For a line source spanning the AFOV, geometry alone predicts an increase of only 0.6-1.7% at the NEMA 10 cm offset, comparable to detector effects. Approximations based on the nearer end cap hold only inside two cones spanned by the end-cap rims and the scanner centre, i.e. in one-third of the scanner volume. A transaxial offset therefore does not in general increase sensitivity.",
+  "authors": [
+    "Wojciech Zdeb",
+    "Mateusz Bała",
+    "Beatrix C. Hiesmayr",
+    "Konrad Klimaszewski",
+    "Michał Obara",
+    "Lech Raczyński",
+    "Roman Y. Shopa",
+    "Wojciech Krzemien"
+  ],
+  "published": "2026-11-27T16:44:44Z",
+  "updated": "2026-11-27T16:44:44Z",
+  "categories": [
+    "physics.med-ph",
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.med-ph"
+}
