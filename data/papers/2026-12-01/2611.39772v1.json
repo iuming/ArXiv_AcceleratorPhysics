@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2611.39772v1",
+  "url": "https://arxiv.org/abs/2611.39772v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.39772v1.pdf",
+  "title": "G4HepEm: A Geant4 Extension for Efficient Electromagnetic Shower Simulation in High-Energy Physics",
+  "abstract": "Tracking electrons, positrons and photons dominates the CPU cost of detailed Geant4 detector simulation for the Large Hadron Collider (LHC) experiments. G4HepEm specialises this part of a Geant4 simulation with dedicated tracking loops and a compact, stateless electromagnetic physics library that can run on both CPU and GPU, while geometry and navigation remain native Geant4. Sensitive detectors and user actions are invoked through the standard Geant4 interfaces, allowing application code that relies on these interfaces to be used unchanged. Optional algorithmic performance optimisations, such as Woodcock tracking of photons and a combined multiple-scattering and transportation algorithm, provide further speedup. G4HepEm reproduces native Geant4 results in a sampling calorimeter and the CMS High-Granularity Calorimeter test beam while simulating electron showers at speedups of 2.1-2.2$\\times$. In full-detector simulations of top-quark pair events, it reduces the simulation time by 14.1% (CMS Run 3), 21.0% (preliminary CMS Run 4) and 16.3% (ATLAS Run 3), while simulated CMS hit distributions and reconstructed ATLAS observables remain in close agreement with native Geant4. G4HepEm is open source and integrated into the CMS and ATLAS software frameworks, where it can contribute significantly to the experiments' efforts to cope with the computing challenges of the High-Luminosity LHC (HL-LHC) era.",
+  "authors": [
+    "Mihály Novák",
+    "Jonas Hahnfeld",
+    "Ben Morgan"
+  ],
+  "published": "2026-11-29T15:35:18Z",
+  "updated": "2026-11-29T15:35:18Z",
+  "categories": [
+    "physics.ins-det",
+    "hep-ex",
+    "physics.comp-ph"
+  ],
+  "primary_category": "physics.ins-det"
+}

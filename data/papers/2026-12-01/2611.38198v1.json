@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2611.38198v1",
+  "url": "https://arxiv.org/abs/2611.38198v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.38198v1.pdf",
+  "title": "Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations",
+  "abstract": "In this paper, we propose a robust, mesh-free deep learning framework based on physics-informed neural networks (PINNs) to solve the full inverse problem governed by the Fredholm integral equation of the first kind. The proposed architecture consists of two jointly trained neural networks: one parameterizes the continuous energy spectrum using Fourier features, and the second network adaptively corrects the uncertainty in the empirical integral kernel (e.g., the Tabata-Ito formula for electron-beam attenuation). The method evaluates the Fredholm integral operator directly within a differentiable framework using Gauss-Legendre quadrature, eliminating the need for experimental data interpolation. We rigorously validate the method on synthetic multi-peak spectra, demonstrating high structural stability and accurate peak recovery even under 10 % random noise and significant data sparsification. We also apply the framework to experimental attenuation data from a nanosecond vacuum diode, revealing complex multi-peak spectral features and anomalous high-energy electrons. The proposed methodology provides a powerful, uncertainty-aware diagnostic tool for indirect charged-particle beam spectroscopy and for solving other ill-posed measurement problems.",
+  "authors": [
+    "Vasily Yu. Kozhevnikov",
+    "Victor F. Tarasenko",
+    "Andrey V. Kozyrev",
+    "Evgenii Kh. Baksht",
+    "Vladislav S. Igumnov"
+  ],
+  "published": "2026-11-27T19:19:12Z",
+  "updated": "2026-11-27T19:19:12Z",
+  "categories": [
+    "physics.plasm-ph",
+    "physics.comp-ph",
+    "physics.data-an",
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

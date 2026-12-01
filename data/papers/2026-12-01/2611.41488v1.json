@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2611.41488v1",
+  "url": "https://arxiv.org/abs/2611.41488v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.41488v1.pdf",
+  "title": "Diffusion Priors for Plasma Tomography: Bayesian Data-Driven Methods Applied to Soft X-Ray Reconstruction",
+  "abstract": "Plasma emissivity reconstruction from tomographic data is a severely ill-posed problem. Established approaches rely on penalized likelihood formulations (including Bayesian ones) or, more recently, deep learning. The former are robust, but their performance is limited by the expressiveness of the employed regularization/prior. The latter can reduce computation time, but are typically tied to the diagnostic configuration used for training, and uncertainty quantification is usually not available. We propose using diffusion models to enhance the expressiveness of the prior used in plasma tomographic reconstruction. We learn the prior by training a neural network on realistic synthetic data, then use the DiffPIR algorithm to perform posterior sampling, combining the prior with the likelihood of a given reconstruction problem. As learning and reconstruction are decoupled, the learned prior is agnostic to the diagnostic configuration. We conduct a phantom-based study, applying DiffPIR to three soft X-ray diagnostics of the TCV tokamak: RADCAM's SXR, the planned DMPX upgrade, and Pilatus. For SXR and DMPX, we show that DiffPIR, despite not relying on the magnetic equilibrium, can outperform an equilibrium-informed Bayesian approach that anisotropically promotes smoothness along flux surfaces. For the single-camera Pilatus, we propose DiffRD, an equilibrium-informed modification of DiffPIR that outperforms the other methods. We show that uncertainty quantification based on the variability of the posterior samples is more informative about the localization of reconstruction errors than that of the anisotropic Bayesian baseline. We also discuss the sensitivity of the learned prior to out-of-distribution data. Finally, we apply DiffPIR to experimental SXR data; the obtained reconstructions are consistent with the magnetic equilibrium, even though the equilibrium does not enter the reconstruction.",
+  "authors": [
+    "Daniele Hamm",
+    "Youssef Haouchat",
+    "Christian Theiler"
+  ],
+  "published": "2026-11-30T16:02:19Z",
+  "updated": "2026-11-30T16:02:19Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

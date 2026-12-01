@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2611.40181v1",
+  "url": "https://arxiv.org/abs/2611.40181v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.40181v1.pdf",
+  "title": "Scalable Solvers for Implicit Eulerian Models of Magnetized Plasmas",
+  "abstract": "Implicit Eulerian models of magnetized plasmas need GPU solvers for their stiff terms: the advection along the magnetic field, the field equation and the collisions. This paper describes such solvers in a discontinuous Galerkin code for gyrokinetic ions and drift-kinetic electrons in tokamaks, written in Kokkos. Its mesh extrudes flux-aligned triangles into field-aligned wedges, joined by a mortar that conserves mass exactly; energy is conserved to the time integrator's O(dt^4) per step. GMRES solves each implicit stage of the advection, preconditioned by an upwind sweep, block Gauss-Seidel in the drift's upwind order. With kinetic electrons at the physical mass ratio, Newton's method solves each stage together with the potential. Its linear solves are preconditioned by the sweep, by a fluid-electron block whose toroidal modes are independent plane problems for a geometric multigrid, and by an approximate transport step that we propose, the inflow transfer: inexpensive passes, each reusing the sweep's block inverses, that carry the fast electrons' inflow across the toroidal subdomains of the parallel decomposition. The solvers are PETSc objects and a custom batched GPU solver for the Landau collisions, published as verified examples, with porting prompts, for an LLM code assistant to implement in a user's code. The Cyclone base case's linear ion-temperature-gradient growth rate with gyrokinetic ions at rho* = 1/100 is 2 to 10% above GYSELA's, and on a shaped plane the geodesic acoustic mode's frequency is within 2% of the shaped-plasma relation, which is itself accurate to a few percent. Weak scaling to 256 NVIDIA A100 and AMD MI250X devices and strong scaling to 192 measure the four-dimensional decomposition of the five-dimensional phase space.",
+  "authors": [
+    "Mark F. Adams"
+  ],
+  "published": "2026-11-30T00:03:52Z",
+  "updated": "2026-11-30T00:03:52Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}
