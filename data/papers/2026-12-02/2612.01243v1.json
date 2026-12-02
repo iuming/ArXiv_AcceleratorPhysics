@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.01243v1",
+  "url": "https://arxiv.org/abs/2612.01243v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.01243v1.pdf",
+  "title": "Charge-conserving and implicit X-dispersionless Maxwell solvers for particle-in-cell simulations of laser--plasma interaction",
+  "abstract": "The rhombi-in-plane (RIP) Maxwell solver for particle-in-cell simulations propagates electromagnetic waves along one selected axis without numerical dispersion. We show that the RIP step can be written as a set of discrete Maxwell equations in which only the longitudinal fields that couple the transverse field components remain to be chosen, and that every such choice, used consistently by both propagation directions, conserves the discrete Gauss law exactly. This yields two new variants of the solver. An explicit variant makes the original solver charge-conserving with standard charge-conserving current deposition. An implicit variant conserves a discrete field energy exactly, is unconditionally stable and keeps the dispersion-free axis; it removes the time-step restriction of the explicit solver on fine transverse grids at the cost of one linear solve per step, which reduces to tridiagonal systems. Both variants extend to quasi-cylindrical geometry with any number of azimuthal modes and a charge-conserving deposition per mode. We further show that a charge-conserving current filter must smooth all current components in the same way as the charge density to keep relativistically drifting plasmas stable. With this filter, the implicit variant shows no numerical Cherenkov growth in streaming-plasma tests on fine transverse grids. In laser-wakefield benchmarks the solvers agree with the quasi-cylindrical pseudo-spectral code FBPIC, and the implicit variant remains stable with up to 16 azimuthal modes. The dispersion-free axis also makes the method attractive for high-harmonic generation at overdense targets.",
+  "authors": [
+    "Alexander Pukhov",
+    "Thomas C. Wilson"
+  ],
+  "published": "2026-12-01T08:13:40Z",
+  "updated": "2026-12-01T08:13:40Z",
+  "categories": [
+    "physics.plasm-ph",
+    "physics.comp-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

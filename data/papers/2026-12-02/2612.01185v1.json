@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.01185v1",
+  "url": "https://arxiv.org/abs/2612.01185v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.01185v1.pdf",
+  "title": "Simulation-based evaluation of 4D track reconstruction performance for a prototype time-of-flight ion Computed Tomography setup using Corryvreckan",
+  "abstract": "Ion computed tomography offers the potential to reduce range uncertainties in ion beam therapy by directly measuring the relative stopping power, thereby avoiding uncertainties associated with the conversion of Hounsfield units to relative stopping power in conventional X-ray-based imaging approaches. Within this work, a simulation framework based on OpenGATE was established for a prototype time-of-flight ion computed tomography setup. The framework incorporates single- particle track reconstruction capabilities using Corryvreckan, a reconstruction framework for test beam data. Simulations for particle rates ranging from 1E6 to 1E8 Hz have been performed for the case without material present in the system as well as for 5 cm thick phantoms consisting of water, bone and lung. From the time-of-flight of the reconstructed tracks, the corresponding water equivalent thickness of the simulated phantoms was evaluated. For particle rates up to 5E7 Hz, more than 89 % of reconstructed tracks were shown to be correctly reconstructed from a single primary particle. At particle rates exceeding 5E7 Hz, the time window defining the set of potential hits for track reconstruction in Corryvreckan includes hits originating from multiple particles. This increases the likelihood of incorrect hit-to-track associations and thereby limits the tracking capabilities. For the accuracy of the measured water equivalent thickness from the reconstructed tracks, a relative error below 0.6 % was achieved for all simulated cases.",
+  "authors": [
+    "Harald Handerkas",
+    "Tetyana Galatyuk",
+    "Yevhen Kozymka",
+    "Julia Müllner",
+    "Jerzy Pietraszko",
+    "Thomas Bergauer",
+    "Albert Hirtl",
+    "Felix Ulrich-Pur"
+  ],
+  "published": "2026-12-01T07:36:07Z",
+  "updated": "2026-12-01T07:36:07Z",
+  "categories": [
+    "physics.med-ph",
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.med-ph"
+}

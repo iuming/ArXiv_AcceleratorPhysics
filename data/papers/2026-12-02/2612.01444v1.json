@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.01444v1",
+  "url": "https://arxiv.org/abs/2612.01444v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.01444v1.pdf",
+  "title": "GyroSplat: Direct and Differentiable Linear Representations of Plasma Turbulence",
+  "abstract": "Gyrokinetic simulations model the plasma turbulence governing heat transport in magnetically confined fusion devices. Due to their 5D nature, these simulations are computationally expensive and produce massive data volumes, with a single run producing tens of terabytes of data. This makes directly storing intermediate timesteps impractical and motivates the use of (lossy) compression. Recent neural compression approaches achieve favorable rate-distortion trade-offs by augmenting reconstruction objectives with physics-informed losses that preserve derived quantities such as the electrostatic potential and heat flux. However, neural network based representations can be difficult to optimize and refine when additional constraints are imposed. We introduce GyroSplat, a compression method for gyrokinetic fields inspired by Gaussian splatting. GyroSplat represents each plasma field as a weighted sum of independent Gaussian-Gabor splats, yielding a representation that is linear in its coefficients. This linearity enables a staged optimization strategy in which splats are first fitted to minimize reconstruction error, then refined against the potential, and subsequently new splats are added to correct the transport. Moreover, derived quantities admit closed-form expressions in terms of the splat coefficients, enabling efficient refinement via a Gauss-Newton procedure. Experiments on gyrokinetic simulations show that GyroSplat achieves improved trade-offs at matched storage over established compression baselines on the potential and fitted heat-flux spectrum while remaining competitive on field reconstruction. Our experiments use one family of electrostatic turbulence with kinetic ions and adiabatic electrons. These results highlight Gaussian splatting as an effective and flexible approach to compression of scientific simulation data.",
+  "authors": [
+    "Gerald Gutenbrunner",
+    "Andreas Radler",
+    "Gianluca Galletti",
+    "William Hornsby",
+    "Lorenzo Zanisi",
+    "Naomi Carey",
+    "Edoardo Critelli",
+    "Stanislas Pamela",
+    "Johannes Brandstetter",
+    "Fabian Paischer"
+  ],
+  "published": "2026-12-01T10:02:37Z",
+  "updated": "2026-12-01T10:02:37Z",
+  "categories": [
+    "physics.plasm-ph",
+    "cs.LG"
+  ],
+  "primary_category": "physics.plasm-ph"
+}
