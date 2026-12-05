@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.03815v1",
+  "url": "https://arxiv.org/abs/2612.03815v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.03815v1.pdf",
+  "title": "Implementation of spin- and polarisation-resolved QED processes in the particle-in-cell code EPOCH",
+  "abstract": "We describe a spin and polarisation package for the open-source particle-in-cell (PIC) code EPOCH. Spin and polarisation change how leptons radiate and how photons create pairs in intense laser fields, and they are the observables of proposed sources of polarised electron, positron, and $γ$-ray beams and of tests of vacuum birefringence. Leptons carry their rest-frame spin vector and photons their Stokes vector. Spins precess according to the Thomas--Bargmann--Michel--Telegdi (T-BMT) equation with the field-dependent anomalous magnetic moment, and nonlinear Compton scattering (NCS) and nonlinear Breit--Wheeler (NBW) pair production use fully spin- and polarisation-resolved rates in the locally constant crossed-field approximation. The package also includes polarised linear Breit--Wheeler (LBW) pair production, vacuum birefringence, and, to our knowledge for the first time in a PIC code, polarised Bethe--Heitler (BH) pair production and bremsstrahlung. For every process, the evolution of particles that do not undergo an event follows from a single density-matrix equation; this results in the quantum no-event evolution. Each part is validated against theory, experiment, or other codes. T-BMT spin precession is second-order accurate in the time step in prescribed fields; the Sokolov--Ternov equilibrium polarisation and relaxation time agree with theory to $0.1\\%$ and $1\\%$ for $χ=0.1$--$3$; the photon polarisation agrees with the synchrotron limit and with the Monte Carlo code Ptarmigan; the polarised linear Breit--Wheeler cross-sections agree with theory within $1.7\\%$; vacuum birefringence follows the one-loop result to $2\\times10^{-3}$ per photon in a focused three-dimensional pulse; and the Bethe--Heitler helicity transfer agrees with the Olsen--Maximon theory to $10^{-3}$ and with the KEK-ATF measurement of positron polarisation.",
+  "authors": [
+    "Zheyuan Chen",
+    "Diana Gorlova",
+    "Chris Ridgers"
+  ],
+  "published": "2026-12-02T13:25:00Z",
+  "updated": "2026-12-02T13:25:00Z",
+  "categories": [
+    "physics.plasm-ph",
+    "hep-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

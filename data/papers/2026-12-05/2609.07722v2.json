@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2609.07722v2",
+  "url": "https://arxiv.org/abs/2609.07722v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.07722v2.pdf",
+  "title": "Real-time blind indexing by cross-frame consensus",
+  "abstract": "In protein serial crystallography, each frame is a snapshot of a crystal in an unknown orientation. When a frame has only a few peaks, a blind search for the unit cell and its orientation, with no prior cell, often returns the wrong answer. GLINT is a consensus-based indexer that pools the candidate cells of many frames, establishes the cell by a vote, and indexes every frame with that cell on a GPU. An upper bound is derived on the probability that the vote ever establishes a wrong cell, under a stated condition on the joint distribution of candidate counts in each frame given the preceding frames. The data available do not yet make the bound tight enough to certify a 5% risk on new data. On 2,228 frames of a free-electron laser run, with identical peaks, GLINT's per-frame indexer indexes 677 and one fast-execution XGANDALF instance 543. The consensus and the known-cell indexing after it raise GLINT to 1,340 (60%), at a sixteenth of XGANDALF's time per frame (one GPU against one CPU core). Over 3,200 random orders of 480 frames with many peaks, the vote established the cell after a median of six to seven frames, and a wrong cell in three of the orders. The blind search stops once the cell is established. Each later frame needs only the known-cell indexer, 5 to 12 times faster. Merged through the same integration on the same frames, GLINT's orientations give CC_{1/2} of 0.37, 0.22 and 0.21 on three runs, and CrystFEL's 0.32, 0.22 and 0.41. With the peaks scrambled to remove the lattice, none of the blind indexers tested passes the strict criterion on any scrambled frame tested. With the cell supplied, 15% of the scrambled frames of the free-electron laser run still pass it.",
+  "authors": [
+    "Stefano Marchesini",
+    "Yuan Ni"
+  ],
+  "published": "2026-09-07T16:34:34Z",
+  "updated": "2026-12-02T17:32:32Z",
+  "categories": [
+    "physics.ins-det",
+    "physics.comp-ph",
+    "physics.data-an"
+  ],
+  "primary_category": "physics.ins-det"
+}

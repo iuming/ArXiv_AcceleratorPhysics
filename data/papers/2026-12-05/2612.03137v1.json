@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.03137v1",
+  "url": "https://arxiv.org/abs/2612.03137v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.03137v1.pdf",
+  "title": "Bayesian Optimal Experimental Design for Time-zero determination",
+  "abstract": "Accurate determination of the temporal overlap between optical pump and electron probe pulses is a prerequisite for ultrafast electron diffraction (UED) experiments. Conventional approaches rely on iterative human-guided delay scans requiring approximately 250 measurements with manual interpretation, imposing significant overhead on experimental throughput and reproducibility. Here we demonstrate fully autonomous closed-loop time-zero determination at the SLAC MeV-UED facility using Bayesian optimal experimental design (BOED), achieving sub-100 fs temporal precision within 50 measurements, a fivefold improvement in measurement efficiency over conventional methods. Using the Debye-Waller suppression of Bragg peak intensities in a photo-excited bismuth thin film as the observable, we implement and compare two BOED approaches: an amortized method using a pre-trained neural posterior sampling model that enables real-time inference, and an online Bayesian method that optimizes an acquisition function to determine the most informative next measurement. Both approaches are paired with automated uncertainty quantification routines, enabling objective convergence criteria absent in manual methods; when a beam realignment shifted time-zero by 0.5 ps, both methods automatically re-established the new time-zero. The automated framework applies directly to UED and X-ray free-electron-laser facilities, supporting time-resolved studies of ultrafast phenomena including coherent phonon dynamics, photoinduced phase transitions, and non-equilibrium carrier-lattice coupling in quantum materials.",
+  "authors": [
+    "Samuel Klein",
+    "Zhe Zhang",
+    "Dylan Kennedy",
+    "Surjendu Bhattacharyya",
+    "Xinxin Cheng",
+    "Sharon Philip",
+    "Auralee Edelen",
+    "Robert Joel England",
+    "Daniel Ratner",
+    "Ryan Roussel",
+    "Sean Gasiorowski",
+    "Fuhao Ji"
+  ],
+  "published": "2026-12-02T04:35:11Z",
+  "updated": "2026-12-02T04:35:11Z",
+  "categories": [
+    "physics.acc-ph",
+    "cond-mat.mtrl-sci",
+    "physics.data-an"
+  ],
+  "primary_category": "physics.acc-ph"
+}
