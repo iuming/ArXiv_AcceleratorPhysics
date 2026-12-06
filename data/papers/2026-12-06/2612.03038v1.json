@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.03038v1",
+  "url": "https://arxiv.org/abs/2612.03038v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.03038v1.pdf",
+  "title": "Numerical simulations of CCP-2D GEC with sGMRES",
+  "abstract": "Fluid simulations of capacitively coupled plasmas (CCP) require the advancement of many radio-frequency (RF) cycles, making both the discretization scheme and the linear solver important to the computational efficiency. This work develops a finite-volume framework for the 2D axisymmetric Gaseous Electronics Conference (GEC) reference cell on a structured, nonuniform cylindrical mesh. Both the explicit and the implicit schemes using the conventional drift-diffusion fluxes are compared with an implicit scheme incorporating the Scharfetter-Gummel (SG) discretization and an electron-energy flux correction. The resulting sparse linear systems are solved using the incomplete LU-preconditioned sketched GMRES (ILU-sGMRES). To the best of our knowledge, this is the first application of the randomized solver to the 2D axisymmetric GEC capacitively coupled plasma fluid simulations. The tests of the temporal resolution show that, at $150$ steps per RF cycle, the numerical schemes, \\FIP and \\FIPSGEFC, yield maximum relative differences in the final-cycle-averaged fields of $1.285\\%$ and $1.043\\%$, respectively, compared with their corresponding results with $600$ steps per RF cycle as the reference. Relative to ILU-GMRES, ILU-sGMRES reduces the end-to-end wall-clock time by up to $25.38\\%$ in the single-machine benchmark and $15.07\\%$ in the cluster benchmark. In a separate field comparison, the maximum relative difference between the two iterative solvers is only $0.194\\%$. Tests over $27$ voltage-pressure-frequency (v-p-f) combinations assess the persistence of the discharge, periodic convergence and the computational completion further. These results support the use of the implicit SG discretization and ILU-sGMRES for the efficient multidimensional plasma fluid simulations.",
+  "authors": [
+    "Zhenyu Zou",
+    "Haoran Guan",
+    "Kangxin Liu",
+    "Yufeng Wei",
+    "Yipei Chen",
+    "Peiting You",
+    "Yuwei Fan"
+  ],
+  "published": "2026-12-02T02:55:28Z",
+  "updated": "2026-12-02T02:55:28Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

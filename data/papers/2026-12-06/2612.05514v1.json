@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.05514v1",
+  "url": "https://arxiv.org/abs/2612.05514v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.05514v1.pdf",
+  "title": "Physics-Informed Adaptive Weighted Reconstruction for Drift Error Correction of Magnetic-Array Current Sensors",
+  "abstract": "Concurrent drift in multiple sensing channels reduces the accuracy of magnetic-array current sensors. This paper presents a physics-informed adaptive weighted reconstruction (PIAWR) method that recovers affected channel outputs from healthy measurements. A combinatorial search based on principal component analysis and squared prediction error identifies drifted channels. Local reconstruction combines calibration-based regularization with Huber weighting. The regularization parameter is selected offline using healthy data and synthetic drift, so correction requires no reference current sensor during operation. Experiments on an eight-element tunnel magnetoresistance array cover two-, three- and five-channel drift. PIAWR reduces the current root-mean-square error from 20.6 to 11.2 mA under two-channel drift and from 68.6 to 6.50 mA under five-channel drift, with three healthy channels remaining. Ablation shows that calibration regularization provides most of the improvement, while Huber weighting further reduces the error by 1--3\\% when a reference channel is contaminated at the selected regularization strength. For drift developing during measurement, the error decreases from 54.99 to 13.44 mA, comparable to Kalman self-calibration. In a staged test using fundamental waveforms synthesized from measured amplitudes and phases with added Gaussian noise, replacing identified channels reduces the fused-current root-mean-square phase error relative to the reference current from 2.00$^\\circ$ to 0.022$^\\circ$. The reconstructed current retains the phase reference provided by the healthy channels.",
+  "authors": [
+    "Keyu Hou",
+    "Zhengwei Qu",
+    "Xiaohu Liu",
+    "Shisong Li"
+  ],
+  "published": "2026-12-03T11:36:21Z",
+  "updated": "2026-12-03T11:36:21Z",
+  "categories": [
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.ins-det"
+}

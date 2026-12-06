@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2602.15073v2",
+  "url": "https://arxiv.org/abs/2602.15073v2",
+  "pdf_url": "https://arxiv.org/pdf/2602.15073v2.pdf",
+  "title": "GW-FALCON: A Novel Feature-Driven Deep Learning Approach for Early Warning Alerts of BNS and NSBH Inspirals in Next-Generation GW Observatories",
+  "abstract": "Next-generation GW observatories such as the Einstein Telescope (ET) and Cosmic Explorer (CE) will detect BNS and NSBH inspirals with high SNRs, making early-warning alerts valuable for electromagnetic follow-up of short gamma-ray bursts, kilonovae, and afterglows. In this work, we introduce GW-FALCON, a feature-driven deep-learning framework to distinguish early-inspiral GW signal-plus-noise from noise-only data. Instead of feeding raw time series to complex neural networks, we extract statistical, temporal, and spectral features from short observational time windows using the TSFEL library. The resulting fixed-length feature vectors are then used as input to feed-forward ANNs suitable for low-latency operation. We train separate ANN models at successive $f_{\\max}$ values using simulated BNS and NSBH inspirals in colored Gaussian noise based on ET and CE design PSDs. Test accuracies are approximately $90\\%$ for ET and above $97\\%$ for CE at the $p\\geq0.5$ foreground-class operating point, with per-window false-alarm probabilities of a few percent and well below $1\\%$, respectively. Detection efficiency increases with PI SNR, with CE-based models generally reaching high efficiencies at lower PI SNR than ET-based models. This behavior is largely retained under the $\\mathrm{FAP}\\leq1\\%$ requirement, although ET-based models show a greater efficiency reduction, with a similar relative trend at $\\mathrm{FAR}\\leq1\\,\\mathrm{day}^{-1}$. Under the $\\mathrm{FAP}\\leq1\\%$ constraint, representative ET-based high-PI-SNR detection efficiency plateaus range from $85-94\\%$ for BNS and $94-96\\%$ for NSBH injections. To the best of our knowledge, this is the first feature-based deep-learning GW detection framework for next-generation observatories using features extracted directly from strain data, and is extensible to real data and to more advanced neural-network architectures.",
+  "authors": [
+    "Grigorios Papigkiotis",
+    "Georgios Vardakas",
+    "Nikolaos Stergioulas"
+  ],
+  "published": "2026-02-15T23:03:44Z",
+  "updated": "2026-12-02T09:48:18Z",
+  "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE",
+    "gr-qc",
+    "physics.ins-det"
+  ],
+  "primary_category": "astro-ph.IM"
+}
