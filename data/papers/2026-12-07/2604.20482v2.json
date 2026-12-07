@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2604.20482v2",
+  "url": "https://arxiv.org/abs/2604.20482v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.20482v2.pdf",
+  "title": "Co-Design of Optimal Control and Cryogenic Electronics for Scalable Spin Shuttling",
+  "abstract": "Electron shuttling is emerging as a key mechanism for enabling long-range coupling in scalable spin-qubit architectures. Bringing shuttling waveform generation into the cryostat can improve scalability, but imposes strict area and power constraints on the control electronics. Concurrently, shuttling in Si/SiGe is further limited by valley disorder that can induce valley excitations and spin--valley entanglement, reducing spin coherence. Here, we co-design a cryogenic complementary metal--oxide--semiconductor (CMOS) shuttling-signal generator designed to control the qubit's velocity and an optimal-control approach adapted to its programmable settings. The programmable cryogenic circuit enables velocity modulation with compact digital control: an optimized waveform for a $10~μ\\mathrm{m}$ shuttle requires only 25 bits shared by all four phase cells, allowing local storage and replay without continuous waveform-data streaming. Using circuit--qubit co-simulation, we optimize the waveform against valley disorder and gate-voltage noise and validate its performance using independent noise realizations across ten valley maps. At $20~\\mathrm{m\\,s^{-1}}$ and $10~μ\\mathrm{V}$ RMS voltage noise, optimization reduces mean spin-state infidelity by approximately $90\\%$ for both broadband and quasi-static voltage noise. Power measurements on the fabricated CMOS chip at $6.5~\\mathrm{K}$ yield $8~μ\\mathrm{W}$ analog and $40~μ\\mathrm{W}$ digital-core power consumption at the corresponding operating point. Together, these results demonstrate the potential of co-designed cryogenic electronics and optimal control for scalable spin shuttling.",
+  "authors": [
+    "Pau Dietz Romero",
+    "Nermine Chaabani",
+    "Lammert Duipmans",
+    "Alessandro David",
+    "Lea Schreckenberg",
+    "Felix Motzoi",
+    "Stefan van Waasen",
+    "Lotte Geck"
+  ],
+  "published": "2026-04-22T12:14:16Z",
+  "updated": "2026-12-04T12:31:17Z",
+  "categories": [
+    "quant-ph",
+    "cond-mat.mes-hall",
+    "physics.ins-det"
+  ],
+  "primary_category": "quant-ph"
+}

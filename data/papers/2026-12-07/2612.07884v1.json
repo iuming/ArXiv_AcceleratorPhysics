@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.07884v1",
+  "url": "https://arxiv.org/abs/2612.07884v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.07884v1.pdf",
+  "title": "A new actor for ultrafast optical Monte Carlo simulations in GATE10",
+  "abstract": "Monte Carlo simulations of scintillation detectors either track every optical photon, which restricts them to single detectors and modest statistics, or omit optical photon transport and lose the detailed detector response. We present and characterize a novel GATE10 actor that couples arbitrary conditional generative models to the simulation as a surrogate for optical photon transport. As surrogate, we use conditional neural spline flows of a 13$\\times$13 LSO array. We evaluate the actor in three stages. First, we validate the actor-generated data against a full optical simulation using statistical observables. Second, we measure the speedup as a function of model size (36 models with 20,000 to 600,000 parameters), inference settings and number of simulated primaries. Third, we study how light yield and array geometry affect the speedup. All detector observables agree with the full optical simulation within statistical fluctuations. On one CPU thread and one GPU, the event loop runs about 4,000 times faster than the single-threaded reference with ROOT output, up to 26,000 times faster with NumPy output, and 680 to 1,590 times faster with online COG-positioning. A simulation of $10^6$ $γ$-photons of 511 keV, which would take about 17 days with the reference, finishes in about 6 min (ROOT), 1.2 min (NumPy) or 26 min (online COG). As the actor's run time depends only on the detected photons, while the reference slows down with every optical interface, the speedup increases with segmentation, from about 140 for a single crystal to 4,000 for the 13$\\times$13 array. The actor is the first interface in GATE10 that couples generative surrogates for optical transport directly to the running simulation, independent of the model architecture. By reducing the simulation time of realistic scintillation detectors, it makes it possible to bridge detector-level and system-level modeling.",
+  "authors": [
+    "Stephan Naunheim",
+    "Brandon Pardi",
+    "Elizabeth Melton",
+    "Emilie Roncali"
+  ],
+  "published": "2026-12-04T17:54:56Z",
+  "updated": "2026-12-04T17:54:56Z",
+  "categories": [
+    "physics.ins-det",
+    "physics.med-ph"
+  ],
+  "primary_category": "physics.ins-det"
+}
