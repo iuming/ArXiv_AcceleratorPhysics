@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.08685v2",
+  "url": "https://arxiv.org/abs/2612.08685v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.08685v2.pdf",
+  "title": "MDG-Net: Recovering Disrupted Plasma Density Signals for the EAST Tokamak",
+  "abstract": "Electron density is key for tokamak operation. On EAST, the POINT diagnostic measures it as eleven line-integrated channels. A channel is occasionally corrupted. Since corruption can span the whole window, it cannot be recovered from its own history, only from correlated variables. Existing time-series models mix all variables implicitly and lack explicit structure for when a variable is trustworthy, so clean information is easily contaminated during recovery. We propose MDG-Net (Mask-Derived Graph Network), which takes density and associated control signals as inputs. It first imputes corrupted channels from intact ones, then decomposes the density sequence into trend and frequency components and extracts three priors. It compresses 40 control signals into 10 features entering only the trend branch as sources. The mask-derived channel subgraph makes information transfer explicit, and its Kronecker product with a causal temporal subgraph gives each graph expert a directed graph explicit in variables and time, yielding an initial reconstruction. A conditioned bridge module then refines it with Heun updates, and supervision acts only on corrupted variables. We build EP-593 from 593 EAST discharges. MDG-Net attains MSE 0.0102 and MAE 0.0496 at corrupted positions, best among ten compared methods. With 8 of 11 channels corrupted, MSE is only 0.0139 higher than under three-channel corruption. The source code will be released on https://github.com/Event-AHU/OpenFusion",
+  "authors": [
+    "Xiao Wang",
+    "Jiale Hu",
+    "Hao Si",
+    "Guangxin Cui",
+    "Dijia Gu",
+    "Ting Lan",
+    "Yunxiang Xiang",
+    "Jianghao Wang",
+    "Guosheng Xu",
+    "Jin Tang"
+  ],
+  "published": "2026-12-05T08:31:30Z",
+  "updated": "2026-12-08T03:39:40Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}
