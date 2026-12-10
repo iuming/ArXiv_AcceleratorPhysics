@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2611.00104v2",
+  "url": "https://arxiv.org/abs/2611.00104v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.00104v2.pdf",
+  "title": "SpikePID: Real-Time Neuromorphic Cluster Counting in Future Drift Chambers",
+  "abstract": "Cluster counting ($dN/dx$) measures discrete ionization occurrences along a charged particle track traversing a gaseous medium and is currently being proposed to serve particle identification (PID) in next-generation drift chambers, as it is expected to offer higher separation power than the traditional approach based on the ionization energy loss measurement ($dE/dx$), which has intrinsically larger statistical fluctuations. However, measuring $dN/dx$ in drift chambers proposed for future colliders requires high-resolution waveforms, which result in very large data rates. Running the reconstruction at the edge would drastically reduce the bandwidth required to transmit data off the detector. In this paper, we introduce SpikePID, a neuromorphic computing approach applying spiking neural networks (SNNs) to this task due to their inherently sparse computing and processing nature. We show that an SNN with only 529 parameters improves the kaon-pion separation power by 17% over the traditional derivative-based method and by 4% over an MLP that has $8.6\\times$ more parameters. When synthesized to an FPGA, it processes one waveform sample per clock cycle and uses an order of magnitude fewer LUTs and FFs than the MLP. While further work is required to match the GHz sampling rate with some possible solutions suggested, these results make the SNN an excellent algorithmic candidate for real-time data readout in future drift chambers.",
+  "authors": [
+    "Ho Fung Tsoi",
+    "Kam Wai Lai",
+    "Dylan Sheldon Rankin"
+  ],
+  "published": "2026-10-26T18:01:04Z",
+  "updated": "2026-12-08T05:52:18Z",
+  "categories": [
+    "physics.ins-det",
+    "cs.AR",
+    "hep-ex"
+  ],
+  "primary_category": "physics.ins-det"
+}
