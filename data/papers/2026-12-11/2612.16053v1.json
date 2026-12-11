@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2612.16053v1",
+  "url": "https://arxiv.org/abs/2612.16053v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.16053v1.pdf",
+  "title": "A Synthetic-Diagnostic Framework and Neural Network for Local Plasma Profile Reconstruction from X-Ray Crystal Spectra: Validation on EAST",
+  "abstract": "X-ray crystal spectra combine emission from different radii along each line of sight (LOS), so reconstruction of a local ion-temperature \\(T_i\\) profile requires an inversion. A synthetic diagnostic for the EAST combines argon transport, local emission and a ray-traced instrument response to generate detector spectra from prescribed plasma profiles. A neural-network surrogate approximates this forward calculation during Bayesian sampling. In a zero-rotation synthetic benchmark, the surrogate and the full forward model yield similar posterior mean\\(T_i\\) profiles, and the full-model mean follows the prescribed core \\(T_i\\) more closely than Abel inversion. For direct inversion, the synthetic spectra and their generating profiles provide training pairs for a convolutional neural network that reconstructs local profiles from each spectrum and the corresponding plasma boundary.On 5,200 held-out synthetic realizations, the network reconstructs the local \\(T_i\\), toroidal velocity (\\(V_t\\)), electron temperature (\\(T_e\\)), and line-integrated ion temperature (LineTi) profiles with \\(R^2\\) values of 0.9944, 0.9895, 0.9814, and 0.9988, respectively. On 756 experimental spectra from 338 EAST discharges, the frozen network gives \\(R^2 = 0.8682\\) and a RMSE of \\(289.5\\,\\mathrm{eV}\\) relative to Abel-inverted \\(T_i\\) profiles.However, the network tends to underestimate \\(T_e\\) on experimental spectra.",
+  "authors": [
+    "Zichao Lin"
+  ],
+  "published": "2026-12-10T03:43:30Z",
+  "updated": "2026-12-10T03:43:30Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}
