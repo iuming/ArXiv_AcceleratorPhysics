@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.14435v1",
+  "url": "https://arxiv.org/abs/2612.14435v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.14435v1.pdf",
+  "title": "Dynamic-aperture optimization of a steady-state microbunching ring model using neural priors and local Gaussian processes",
+  "abstract": "Expensive multiobjective optimization aims to obtain a high-quality, well-distributed Pareto front under a limited budget of function evaluations (FE). In accelerator design, optimizing dynamic aperture (DA) and momentum acceptance (MA) typically requires multi-turn tracking of numerous particles through the accelerator lattice, making function evaluations computationally expensive. Achieving this goal is challenging because costly evaluations must be allocated effectively among competing objectives while balancing convergence, exploration, and Pareto-front coverage. Surrogate-assisted methods can improve evaluation efficiency, but capturing both global objective trends and local response variations while maintaining search diversity remains difficult. To address these challenges, we propose the Shared Neural Prior Gaussian Process-assisted Evolutionary Algorithm (SNP-GPEA). A shared neural-network prior captures global objective trends, while local Gaussian-process residual models refine regional predictions and quantify uncertainty. Directional local search and genetic variation generate complementary candidates, and lower-confidence-bound screening selects promising evaluations by balancing predicted improvement, uncertainty, and front coverage. Evaluation feedback further adapts the models and search strategy. The algorithm is applied to the joint optimization of on-momentum and off-momentum dynamic apertures in a 600 MeV steady-state microbunching (SSMB) storage-ring model as an example. At 19,328 submitted FE, SNP-GPEA achieves a mean archive hypervolume (HV) of 80.72, a 32.5% improvement over the neural network-based multiobjective genetic algorithm (NBMOGA), with higher HV in all six matched-seed runs. These results demonstrate that SNP-GPEA improves Pareto-front quality and coverage within a fixed evaluation budget.",
+  "authors": [
+    "Lei Hu",
+    "Zhilong Pan",
+    "Jingyuan Zhao",
+    "Chuanxiang Tang",
+    "Xiujie Deng"
+  ],
+  "published": "2026-12-09T06:34:41Z",
+  "updated": "2026-12-09T06:34:41Z",
+  "categories": [
+    "cs.NE",
+    "physics.acc-ph"
+  ],
+  "primary_category": "cs.NE"
+}

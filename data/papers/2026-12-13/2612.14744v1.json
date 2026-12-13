@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.14744v1",
+  "url": "https://arxiv.org/abs/2612.14744v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.14744v1.pdf",
+  "title": "Structure-Preserving Prediction of Plasma Turbulence via Permutation Entropy-Guided Learning",
+  "abstract": "Reconstruction and long-term prediction of plasma turbulence using reduced-order models remain challenging, particularly in accurately preserving multiscale spatial structures and temporal statistical characteristics. In this study, we develop a permutation entropy (PE)-guided autoencoder--Transformer framework that incorporates differentiable local ordinal constraints into both field reconstruction and latent-space temporal prediction. By penalizing discrepancies in local relative orderings, the proposed framework introduces structural information that complements conventional pointwise and grad-guided loss functions. We evaluate the framework using two different plasma turbulence systems: Hasegawa--Wakatani drift-wave turbulence and ion-acoustic turbulence. For field reconstruction, the PE-guided approach generally achieves better agreement with the reference power spectra than both the Baseline and Grad-guided models, particularly in the intermediate- and high-wavenumber ranges. For long-term autoregressive prediction, it more effectively preserves local ordinal statistics and temporal correlation characteristics, while mitigating deviations in the autocorrelation functions at long time lags. Furthermore, we investigate the influence of ordinal sequence length on spectral preservation across different wavenumber ranges. The results show that increasing the ordinal sequence length broadens the spatial range of the constraints, while its effectiveness in preserving different spatial scales depends on the underlying turbulence dynamics. Overall, these findings demonstrate the potential of local ordinal constraints to enhance multiscale structural fidelity and temporal statistical preservation in reduced-order modeling and long-term prediction of plasma turbulence.",
+  "authors": [
+    "Jiahong Chen",
+    "Wenhao Huang",
+    "Zhibin Wang",
+    "Jian Chen"
+  ],
+  "published": "2026-12-09T10:34:06Z",
+  "updated": "2026-12-09T10:34:06Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}
