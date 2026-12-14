@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.17550v1",
+  "url": "https://arxiv.org/abs/2612.17550v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.17550v1.pdf",
+  "title": "Exploring relativistic plasma astrophysics with the particle-in-cell code Zeltron++",
+  "abstract": "Particle-in-cell simulations have become a central tool in studying relativistic plasmas from first principles across a wide range of high-energy astrophysical phenomena. The advent of exascale computing opens new avenues for exploring the parameter space, large-scale separation effects, and the secular evolution of these systems, but it also poses significant technical challenges. To this end, numerical codes must be adapted to leverage these new computing facilities. In this work, we introduce Zeltron++, a new special and general relativistic particle-in-cell code implemented in C++. The code relies on the Kokkos libray for hardware-agnostic portability and on MPI for execution on distributed systems. Zeltron++ uses standard explicit particle pushers, the finite-difference time-domain field solver, and the zigzag charge-conserving current deposition scheme, both in curvilinear coordinates and in general relativity. Zeltron++ achieves near-ideal parallel efficiency on both CPU and GPU architectures. The code also delivers excellent performance, down to a fraction of a nanosecond per particle pushed per time step on the most recent GPUs. Sorting the particle array in memory is also shown to improve performance by up to a factor of two. The code is validated against a series of astrophysically relevant benchmark tests. Zeltron++ is ready to contribute to the exploration of the rapidly expanding field of relativistic plasma astrophysics in the exascale era.",
+  "authors": [
+    "Benoît Cerutti"
+  ],
+  "published": "2026-12-10T19:00:12Z",
+  "updated": "2026-12-10T19:00:12Z",
+  "categories": [
+    "astro-ph.HE",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "astro-ph.HE"
+}

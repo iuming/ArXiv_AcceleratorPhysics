@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.17558v1",
+  "url": "https://arxiv.org/abs/2612.17558v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.17558v1.pdf",
+  "title": "A Performance-Portable, GPU-Accelerated Release of the GIZMO Code for Multi-Physics Astrophysical Simulations",
+  "abstract": "We present a major new GIZMO code release, rewritten in C++ for performance-portability across CPU+GPU exascale architectures preserving GIZMO's flexibility in numerics+physics. The code is parallelized at all levels using KOKKOS to dispatch to different backends, and optimized for extreme dynamic-range massively multiphysics problems. We redesigned gravity trees, domain decomposition, neighbor searches, and every physics operation around new data structures and multiple-dispatch models that select on-the-fly between schemes, thread/team structures, CPU/GPU, and other options based on workload+loop structure, to flexibly accommodate simulations with deep timestep hierarchies. We describe algorithmic accelerations designed for these problems giving speedup factors up to $\\sim 10^{9}$. We demonstrate strong+weak scaling to thousands of GPUs, with large speedups relative to legacy GIZMO even on the same hardware in extremely imbalanced multi-physics problems with timestep ranges exceeding $10^{8}$. The new code is fully public and open-source, including every physics module. We describe User Interface improvements, a new one-click python test-problem and analysis suite with $\\sim100$ multiphysics tests and initial-condition builders. The port is physics-complete including: MHD+plasma physics, general relativity, multi-fluid/temperature systems, cosmic rays, particle-in-cell, dust/particulate dynamics, turbulent transport, non-equilibrium thermochemistry, radiation+neutrino transport, arbitrary (including Helmholtz/ANEOS/multi-material) equations-of-state, nuclear reaction networks, solid-body/elastic/plastic dynamics with damage/porosity/fracture models, galactic/star formation/stellar feedback (including FIRE), resolved sink-particle star formation (including STARFORGE), black hole growth/feedback, particle dark-matter, different cosmologies, and more.",
+  "authors": [
+    "Philip F. Hopkins",
+    "Michael Y. Grudic",
+    "Ulrich P. Steinwandel",
+    "Iryna S. Butsky",
+    "Jaeden Bardati"
+  ],
+  "published": "2026-12-10T19:04:27Z",
+  "updated": "2026-12-10T19:04:27Z",
+  "categories": [
+    "astro-ph.IM",
+    "astro-ph.CO",
+    "astro-ph.GA",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "astro-ph.IM"
+}

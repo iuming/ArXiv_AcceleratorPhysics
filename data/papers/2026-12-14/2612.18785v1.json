@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.18785v1",
+  "url": "https://arxiv.org/abs/2612.18785v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.18785v1.pdf",
+  "title": "Correction of List-Mode Pulse Heights from Unoptimized Trapezoidal Filtering",
+  "abstract": "Industry-standard digitizers apply trapezoidal filters at the firmware level and record only pulse heights and timestamps for each event. This approach enables high throughput at the cost of not recording waveforms. If the pole-zero setting of the trapezoidal filter does not match the preamplifier decay time, every pulse contains an exponential tail that can affect the recorded pulse heights of subsequent pulses. However, the linearity of the trapezoidal filter implies that the pulse height shift is a sum over the earlier pulses of the waveform, weighted by a kernel that depends on the time since each preceding pulse. We show that this kernel can be determined solely from list-mode data as long as an in situ calibration peak is present, and that the kernel can absorb the unknown behavior of the digitizer baseline restorer. We build simulated waveform datasets at 10 kHz and 50 kHz, and show that the resolution approaches that of a properly matched channel. Finally, we apply the technique to data from the Multi-Sampling Ionization Chamber (MUSIC) at the ATLAS accelerator and show that the affected channels have their peak shape and resolution sufficiently restored for discriminating reaction events from unreacted beam events.",
+  "authors": [
+    "Ethan Todd",
+    "Melina Avila",
+    "Igor Jovanovic",
+    "Daniel Santiago-Gonzalez"
+  ],
+  "published": "2026-12-11T16:27:08Z",
+  "updated": "2026-12-11T16:27:08Z",
+  "categories": [
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.ins-det"
+}

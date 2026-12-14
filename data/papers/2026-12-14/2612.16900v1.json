@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2612.16900v1",
+  "url": "https://arxiv.org/abs/2612.16900v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.16900v1.pdf",
+  "title": "From experiment-native collider data to tokens: an experiment-agnostic pipeline for event-level tokenization at the LHC",
+  "abstract": "Foundation models built on discrete tokens require collider data in the form of token sequences, yet existing tokenization studies have focused mostly on the constituents of individual jets. A collision event, by contrast, contains several types of objects, each described by its own set of features. We describe an end-to-end, experiment-agnostic pipeline that converts Large Hadron Collider (LHC) data from experiment-native formats into tokenized datasets, built around a two-layer schema that separates quantities defined identically across experiments from experiment-specific ones. Each object is encoded by its type-specific residual vector-quantized variational autoencoder (RVQ-VAE) into four discrete codes, which together occupy one position in the event sequence. We demonstrate the pipeline on ATLAS and CMS Open Data. An event transformer pre-trained on approximately 200~million ATLAS collision events and fine-tuned to separate $H \\to ZZ^{*} \\to 4\\ell$ signal from continuum $ZZ^{*}$ background in simulation reaches an AUC of 0.980, compared with 0.863 when trained from scratch and 0.992 for a continuous-input reference. In CMS simulation, with CMS-specific tokenizers, initializing from the ATLAS encoder raises the AUC from 0.889 to 0.905, compared with 0.915 for a continuous-feature MLP. These results indicate that the tokenized event representation supports pre-training and encoder transfer between experiments, a first step toward cross-experiment foundation models in collider physics.",
+  "authors": [
+    "Merve Nazlim Agaras",
+    "Viviana Cavaliere",
+    "Haider Abidi",
+    "Paolo Calafiura",
+    "Gabriele D'Amen",
+    "Binbin Dong",
+    "Julien Esseiva",
+    "Walter Hopkins",
+    "Michael Kagan",
+    "Samuel Klein",
+    "Jeffrey Krupa",
+    "Zachary Marshall",
+    "Polina Moskvitina",
+    "Ganesh Parida",
+    "Rongqian Qian",
+    "Reinhard Schwienhorst",
+    "Andrea Sciandra",
+    "Punit Sharma",
+    "Beojan Stanislaus",
+    "Zhaoyu Yang"
+  ],
+  "published": "2026-12-10T15:10:40Z",
+  "updated": "2026-12-10T15:10:40Z",
+  "categories": [
+    "physics.ins-det",
+    "hep-ex"
+  ],
+  "primary_category": "physics.ins-det"
+}

@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.18736v1",
+  "url": "https://arxiv.org/abs/2612.18736v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.18736v1.pdf",
+  "title": "PKURF All Domain FD-FEM-FD Coupling Method of ICRH",
+  "abstract": "Full wave simulation in the ion cyclotron range of frequencies (ICRF) must represent a hot plasma whose dielectric tensor contains kinetic and nonlocal effects. It must also represent the edge plasma and the geometrically complex RF antenna and first wall so that the excitation, propagation, mode conversion and power absorption of the ICRF wave are captured over the computational domain. To meet this all domain requirement of ICRF full wave simulation, we propose a two-dimensional all domain finite difference-finite element-finite difference (FD-FEM-FD) domain decomposition method on the poloidal cross section. The domain is divided into the core and the region outside the plasma edge; the core is discretized by finite differences and coupled to the outside region discretized by finite elements. The two computational domains assemble their matrices independently, and a global matrix equation containing the electric field unknowns of the entire computational domain is formed by imposing continuity of the tangential electric field at the coupling interface. Rectangular and circular cross section benchmarks are used to verify the feasibility of the method, and an EAST experimental device configuration is used to examine the method's validity. The results indicate that the coupled method reproduces the all domain wave field extending from the antenna and first wall through the edge plasma into the core, and resolves, at the resonance layer, the field structure of mode conversion from the ion cyclotron wave (ICW) to the ion Bernstein wave (IBW). The framework combines the efficiency and accuracy of finite differences on the regular core grid with the adaptability of finite elements to the first wall and antenna. This method provides a new all domain coupling algorithm for the core region and the region outside the plasma edge in a tokamak.",
+  "authors": [
+    "Pizhao Qin",
+    "Ziyu Wang",
+    "Yiting Yin",
+    "Changkun Shao",
+    "Xiheng Jin",
+    "Chang Liu",
+    "Tieshuan Fan",
+    "Baonian Wan"
+  ],
+  "published": "2026-12-11T15:59:31Z",
+  "updated": "2026-12-11T15:59:31Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2605.29195v2",
+  "url": "https://arxiv.org/abs/2605.29195v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.29195v2.pdf",
+  "title": "Multi-Kernel TOF-PET Image Reconstruction Using ADMM",
+  "abstract": "Time-of-flight positron emission tomography (TOF-PET) detectors exhibiting multiple coincidence time resolution (CTR) components, such as those induced by the mixing of Cherenkov and scintillation photons, have attracted increasing attention. However, to fully exploit the latent potential of multi-kernel TOF-PET, new iterative image reconstruction methods are required. In this study, assuming that the events are labeled with the appropriate kernels, we propose an alternating direction method of multipliers (ADMM)-based approach for multi-kernel TOF-PET reconstruction, termed TOF-decomp ADMM. As the convergence speed of the TOF-PET log-likelihood depends on the CTR, the proposed method splits the fast- and slow-CTR log-likelihood terms and optimizes them separately under a consensus constraint. This strategy stabilizes the relative progress of the fast- and slow-CTR components and provides favorable contrast-noise trade-offs compared with conventional methods beyond the very early iterations. We validated the proposed method using brain and image quality (IQ) phantom simulations. The proposed method demonstrated favorable contrast-noise characteristics for the brain phantom, whereas its benefit for the IQ phantom at a low fast-CTR event fraction depended on the image-quality aspect prioritized in the evaluation. By focusing on the convergence imbalance inherent in multi-kernel TOF-PET, this work provides new insights into how the timing information available from emerging detector technologies can be exploited in iterative image reconstruction.",
+  "authors": [
+    "Kibo Ote",
+    "Fumio Hashimoto",
+    "Yuya Onishi",
+    "Ryosuke Ota",
+    "Maxime Toussaint",
+    "Francis Loignon-Houle"
+  ],
+  "published": "2026-05-28T00:10:48Z",
+  "updated": "2026-12-11T06:45:05Z",
+  "categories": [
+    "physics.med-ph",
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.med-ph",
+  "doi": "10.1109/TRPMS.2026.3762533"
+}

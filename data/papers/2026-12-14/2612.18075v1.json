@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.18075v1",
+  "url": "https://arxiv.org/abs/2612.18075v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.18075v1.pdf",
+  "title": "A Species-Space Parallel Algorithm for Multi-Species Plasma Fluid Simulations",
+  "abstract": "Plasma simulations are essential for understanding discharge behavior and optimizing semiconductor manufacturing processes. Fast simulations enable efficient exploration of operating conditions and process optimization. However, sequential species equations limit further acceleration of multi-species fluid simulations when spatial scaling saturates. We propose a species-space Message Passing Interface (MPI) algorithm that combines spatial decomposition with concurrent species transport. The algorithm preserves the original discrete update, with theoretical equivalence established under identical numerical conditions and exact equation solutions in exact arithmetic. Workload, critical-path and communication models are developed to analyze parallel performance. An 11-species, 38-reaction Ar/O$_2$ model shows relative differences of order $10^{-9}$ in electron density, potential and electron temperature. Passive neutrals are added to isolate transport workload from reactive chemistry. For the 267-species workload, median paired speedups reach 5.05 and 4.79 with successive over-relaxation (SOR) and incomplete LU (ILU) preconditioning, relative to their respective fastest tested spatial-only configurations. The corresponding rank-seconds ratios are 0.923 and 2.922. Shorter equation chains reduce maximum cumulative neutral service time by a factor of 7.39 despite higher per-equation cost. At fixed rank count, group redistribution reduces wall-clock time by 14.5%. Species-space parallelism thus provides an additional parallel dimension beyond spatial scaling limits.",
+  "authors": [
+    "Zhenyu Zou",
+    "Yufeng Wei",
+    "Chun Chen"
+  ],
+  "published": "2026-12-11T07:15:23Z",
+  "updated": "2026-12-11T07:15:23Z",
+  "categories": [
+    "physics.plasm-ph",
+    "physics.comp-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}
