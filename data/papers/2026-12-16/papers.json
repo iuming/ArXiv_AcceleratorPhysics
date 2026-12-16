@@ -1,0 +1,1075 @@
+[
+  {
+    "arxiv_id": "2612.24849v1",
+    "url": "https://arxiv.org/abs/2612.24849v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.24849v1.pdf",
+    "title": "Numerical Convergence of Beam-Beam Simulations in the High-Disruption Regime",
+    "abstract": "Reliable beam-beam simulations are essential for predicting luminosity and beam-induced backgrounds at future colliders. Lowering the vertical emittance increases the disruption, which leads to complicated beam dynamics at small transverse scales. We study centered, head-on Cool Copper Collider collisions at 250 GeV using the particle-in-cell simulators GUINEA-PIG++ and WarpX. Over normalized vertical emittances of 2-20 nm, a semi-analytic pinch model predicts that the required vertical grid resolution scales as $D_y^{0.47}$, while convergence scans show a much steeper macroparticle requirement, approximately $D_y^{3.5}$ to $D_y^{3.7}$. With the recommended numerical configurations, the luminosity predictions of the two simulators agree with each other within 2% over vertical emittances of 8-20 nm and within 1.5% over 40-100 nm. At lower emittance, the comparison remains limited by extrapolation of the GUINEA-PIG++ requirements and by the unresolved longitudinal and time-step convergence of WarpX. GUINEA-PIG++ further predicts that reducing the emittance from 20 to 2 nm increases the incoherent-pair yield less rapidly than the luminosity, while the number reaching the detector grows approximately in proportion to it.",
+    "authors": [
+      "Laith Gordon",
+      "Arianna Formenti",
+      "Spencer Gessner",
+      "Lindsey Gray",
+      "Peter Kicsiny",
+      "Emilio Nanni",
+      "Dimitris Ntounis",
+      "Caterina Vernieri"
+    ],
+    "published": "2026-12-15T16:42:29Z",
+    "updated": "2026-12-15T16:42:29Z",
+    "categories": [
+      "physics.acc-ph",
+      "hep-ex"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.24795v1",
+    "url": "https://arxiv.org/abs/2612.24795v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.24795v1.pdf",
+    "title": "Higher-order explicit symplectic integrators for weak-strong beam-beam simulations",
+    "abstract": "The beam-beam interaction is a significant dynamical effect in colliders and its modeling and simulation are therefore of great interest. While strong-strong models are more accurate, weak-strong models are often good enough and they significantly reduce the computer time required for many-turn tracking simulations. In this Letter, we construct explicit symplectic integrators for weak-strong beam-beam simulations which rely on a change of independent variable to simplify the Hamiltonian. These methods can be used with higher-order integration schemes and extended to include radiation and semiclassical spin motion. We use the connection between our methods and traditional symplectic approximations to explain some interesting features of the latter.",
+    "authors": [
+      "Joseph P. Devlin",
+      "Georg H. Hoffstaetter"
+    ],
+    "published": "2026-12-15T16:20:05Z",
+    "updated": "2026-12-15T16:20:05Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2611.38836v2",
+    "url": "https://arxiv.org/abs/2611.38836v2",
+    "pdf_url": "https://arxiv.org/pdf/2611.38836v2.pdf",
+    "title": "DIAL-ST proposal: Dedicated International Accelerator Laboratory for Space Travel-related radiation research",
+    "abstract": "The 21st century is expected to mark the era of human colonization of the Solar System, beginning with permanent settlements on the Moon and subsequently on Mars. Within this context, understanding the biological and technological effects of cosmic radiation has become a critical challenge for the long-term sustainability of space habitats. Current accelerator-based studies have significantly contributed to space radiobiology; however, existing facilities remain limited in their ability to simulate the space radiation environment. To overcome these scientific challenges and current experimental limitations, we propose the Dedicated International Accelerator Laboratory for Space Travel-related radiation research (DIAL-ST) as a multi-branch accelerator complex capable of generating simultaneous and tuneable particle beams that can replicate galactic cosmic rays and solar particle events under controlled laboratory conditions. The aim of DIAL-ST is to provide an accurate simulation of mixed-field cosmic radiation, while also contributing to multidisciplinary research in space environments across biology, medicine, physics and technological sciences.",
+    "authors": [
+      "Dilara Akturk",
+      "Arda Goroglu",
+      "Beril Kantar",
+      "Saleh Sultansoy",
+      "Zahida Sultanova"
+    ],
+    "published": "2026-11-28T14:03:59Z",
+    "updated": "2026-12-15T15:41:34Z",
+    "categories": [
+      "physics.acc-ph",
+      "physics.bio-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.24432v1",
+    "url": "https://arxiv.org/abs/2612.24432v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.24432v1.pdf",
+    "title": "Persistent failure of learned Hamiltonian surrogates at Krein resonances",
+    "abstract": "Near a sum resonance, estimation noise in a learned symplectic map reduces Krein stability to a three-dimensional cone, giving $P(δ)=2^{-1/2}\\exp(-π^2δ^2/2σ_\\varphi^2)$. Adding data narrows the band in detuning $δ$, yet the peak $1/\\sqrt{2}$ persists regardless of sample size or noise level, while the difference resonance stays protected. Separable symplectic networks drop one collision direction and certify unstable systems as stable; estimating within the symplectic group lowers the peak for anisotropic states, and CERN SPS data confirm the isotropic error law.",
+    "authors": [
+      "Qing Luo"
+    ],
+    "published": "2026-12-15T13:06:53Z",
+    "updated": "2026-12-15T13:06:53Z",
+    "categories": [
+      "physics.acc-ph",
+      "nlin.CD"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.23844v1",
+    "url": "https://arxiv.org/abs/2612.23844v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.23844v1.pdf",
+    "title": "FMA-guided uncertainty-aware Bayesian optimization for nonlinear dynamics optimization",
+    "abstract": "Nonlinear beam dynamics is a major challenge in low-emittance storage rings, where sextupole fields required for chromaticity correction can limit transverse stability. This study presents an FMA-guided, uncertainty-aware Bayesian optimization (BO) framework for refining an existing storage-ring lattice designed for high-power coherent extreme-ultraviolet (EUV) radiation. Of the 11 sextupole families, two are reserved for chromaticity correction, while the remaining nine serve as optimization variables. The optimization objectives include DA area, the FMA-derived 95.45th-percentile diffusion indicator (D95), and the stable-particle fraction (STABLE), enabling both the extent and dynamical quality of stable motion to be considered. Independent Gaussian-process (GP) models predict the objectives and their uncertainties, which are combined through an upper-confidence-bound acquisition function optimized using warm-start differential evolution. After 50 BO iterations, initial training datasets of 1,025 and 257 points achieve comparable improvements over the baseline. A subsequent extension incorporating the positive-x DA boundary (DA_X) further identifies solutions with substantially enlarged DA_X while maintaining improvements in the other objectives. These results demonstrate the effectiveness of FMA-guided, uncertainty-aware BO in improving the nonlinear beam dynamics of storage ring lattices.",
+    "authors": [
+      "Ruichun Li",
+      "Qinglei Zhang",
+      "Chao Feng"
+    ],
+    "published": "2026-12-15T06:30:09Z",
+    "updated": "2026-12-15T06:30:09Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.23436v1",
+    "url": "https://arxiv.org/abs/2612.23436v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.23436v1.pdf",
+    "title": "Wake potentials and impedance of a sawtooth-corrugated round beam pipe",
+    "abstract": "The longitudinal and transverse dipole wake potentials and impedances of a sawtooth-corrugated round beam pipe are investigated analytically and numerically. A closed-form approximation for the effective inductive depth of a periodic sawtooth profile is compared with the independent triangular-mask approximation. Numerical calculations are performed using the time-domain electromagnetic codes ECHOz1 and ECHOz2 for a beam pipe with a radius of $b=40\\,\\mathrm{mm}$, a corrugation depth of $h=50\\,μ\\mathrm{m}$, and a period of $g=500\\,μ\\mathrm{m}$. The longitudinal and transverse dipole wake potentials calculated for a Gaussian bunch with an rms length of $7\\,\\mathrm{mm}$ are compared with the corresponding analytical expressions. The frequency dependence of the real and imaginary parts of the longitudinal and transverse dipole impedances is examined, and the applicability of the inductive approximation is assessed. The longitudinal loss factor, which vanishes in the purely inductive regime, and the transverse dipole kick factor are evaluated analytically and numerically. The dependence of the wake potentials on the corrugated length is investigated by varying the number of corrugation periods.",
+    "authors": [
+      "X. Gu",
+      "A. Blednykh",
+      "G. Wang",
+      "M. Blaskiewicz",
+      "M. W. Rahman"
+    ],
+    "published": "2026-12-14T23:17:27Z",
+    "updated": "2026-12-14T23:17:27Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.23405v1",
+    "url": "https://arxiv.org/abs/2612.23405v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.23405v1.pdf",
+    "title": "High-Voltage Endurance Tests for PCB-Based Capacitor Burn-Through Monitors",
+    "abstract": "Safe containment of X-ray and particle beams that have sufficient power density to bore holes through their enclosures can be a challenge. The X-Ray Flux Capacitor burn-through monitor is designed to rapidly detect such events, facilitating automatic shutoff of the beam before it can escape. The device is a parallel plate capacitor implemented as a 10-layer printed circuit board operating continuously at a nominal 1000 V operating voltage. We report accelerated life tests of 32 units made by four different manufacturers to determine the expected lifespan of the device under normal operating conditions. Two populations were observed. A small population consisting of 3 early failures (i.e., spontaneous shorts) was analyzed using a standard Weibull analysis and shown to be an early-mortality population of units with localized dielectric weak spots (such as voids or inclusions permissible under standard non-HV commercial PCB specifications). All three failures occurred before 1 year of equivalent time of operation. Burn-in screening of around 8 equivalent years would eliminate such weak units and is recommended. The remaining population of 29 units had 1 late failure, and 28 units survived all tests. A 1-parameter Weibull (Weibayes) analysis was used for each test with conservative assumptions. Life expectancies (B_{0.1} and B_{1} life) of 30.5 years for 0.1% and 54 years for 1% of units to fail were determined, provided that early-mortality units are screened out by a burn-in test.",
+    "authors": [
+      "Willem Langeveld",
+      "Alyssa Prinz",
+      "Rebecca Armenta",
+      "John Dusatko",
+      "Eliazar Ortiz"
+    ],
+    "published": "2026-12-14T22:41:22Z",
+    "updated": "2026-12-14T22:41:22Z",
+    "categories": [
+      "physics.ins-det",
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.ins-det"
+  },
+  {
+    "arxiv_id": "2612.22589v1",
+    "url": "https://arxiv.org/abs/2612.22589v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.22589v1.pdf",
+    "title": "Faraday-Effect Magnetometers for Precision Field Measurements in the Fermilab Muon $g-2$ Storage Ring",
+    "abstract": "The Muon $g-2$ Experiment (E989) at Fermilab requires a precise determination of the storage ring's magnetic field to measure the muon anomalous magnetic moment, $a_μ$, with a precision of 127 ppb. A kicker system provides short $\\sim$120 ns magnetic pulses to steer the muon beam into the nominal orbit right after injection. These pulses induce long lasting eddy currents in the vacuum chamber and kicker plates, producing magnetic field perturbations. These transients, approximately 20 mG in magnitude, decay over tens of microseconds and persist into the critical 30-700 $μ$s muon precession measurement window. This article describes the design and operation of two specialized Faraday magnetometers - a free-space laser system and a fiber-coupled system - developed to characterize these transient fields. Both systems utilize the rotation of polarized laser light in Terbium-Gallium-Garnet (TGG) crystals to achieve a sensitivity of $10^{-7}$ T (1 mG) with MHz-range bandwidth. These instruments together successfully quantified the effect of the kicker transient on the determination of $a_μ$, yielding a correction of 37 $\\pm$ 22 ppb to the measured value.",
+    "authors": [
+      "M. Bressler",
+      "G. Cantatore",
+      "S. Chang",
+      "S. Charity",
+      "A. Driutti",
+      "A. Fioretti",
+      "C. Gabbanini",
+      "A. Gioiosa",
+      "P. Girotti",
+      "M. Incagli",
+      "J. Kaspar",
+      "D. Kawall",
+      "A. Keshavarzi",
+      "D. Kessler",
+      "A. Lusiani",
+      "R. Madrak",
+      "H. Nguyen",
+      "S. Park",
+      "Y. K. Semertzidis",
+      "M. Sorbara",
+      "C. Stoughton"
+    ],
+    "published": "2026-12-14T16:12:34Z",
+    "updated": "2026-12-14T16:12:34Z",
+    "categories": [
+      "physics.ins-det",
+      "hep-ex",
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.ins-det"
+  },
+  {
+    "arxiv_id": "2606.04805v3",
+    "url": "https://arxiv.org/abs/2606.04805v3",
+    "pdf_url": "https://arxiv.org/pdf/2606.04805v3.pdf",
+    "title": "Probing Nucleon Spin Structure with a Polarized Gamma Beam from Compton Backscattering at FCC-ee",
+    "abstract": "We present the kinematic and optical design of a high-energy polarized gamma-ray facility based on Compton backscattering off the FCC-ee electron beams in the $Z$, $WW$, $ZH$ and $t\\bar{t}$ modes, with the conversion point in the full-energy booster to avoid dedicated interaction-point optics. Saturating the safe kinematic parameter $κ=4.35$ in each mode fixes the laser wavelength and yields photons up to $ω_{\\max}=148$ GeV. Two modes are considered: parasitic running on the 0.1 s top-up flat-tops ($f_{\\rm CBS}=10^{-8}$ per bunch crossing, cumulative electron loss $3\\times10^{-6}$ per cycle) and, as the baseline, dedicated extended-flat-top fills in the idle windows between top-up cycles ($f_{\\rm CBS}=10^{-7}$, limited by one hadronic interaction per bunch crossing). The collider luminosity is unaffected in both, with microjoule-level pulse energies. The Compton-edge band is selected event by event from the photon energy reconstructed from the hadronic final state, $E_γ=\\sum p_z$, in a hermetic target detector; for the unpolarized booster beam the polarization transfer limits the band-averaged circular polarization to $|\\langle S_2\\rangle|=0.90$. We project the sensitivity to the polarized gluon distribution $Δg(x)$ via open-charm photoproduction $γp \\to c\\bar{c}X$ on a polarized NH$_3$ target, including next-to-leading-order QCD corrections via $K$-factors and propagating polarized-PDF uncertainties through 100 NNPDFpol2.0 replicas. The projected total precision is $δ(Δg/g)_{\\rm tot}\\simeq 1.8$--$3.0\\times 10^{-2}$, a factor of 4-7 below the total uncertainty of the most precise existing direct measurement (HERMES), at four $\\langle x\\rangle$ values in the medium-$x$ region $0.07\\leq x\\leq 0.19$. The facility would set the dominant constraint on $Δg$ in this region, complementary to the low-$x$ reach of the Electron-Ion Collider.",
+    "authors": [
+      "A. C. Canbay",
+      "S. Sultansoy",
+      "F. Zimmermann"
+    ],
+    "published": "2026-06-03T12:30:05Z",
+    "updated": "2026-12-14T15:38:40Z",
+    "categories": [
+      "hep-ex",
+      "hep-ph",
+      "physics.acc-ph",
+      "physics.ins-det"
+    ],
+    "primary_category": "hep-ex"
+  },
+  {
+    "arxiv_id": "2608.09671v3",
+    "url": "https://arxiv.org/abs/2608.09671v3",
+    "pdf_url": "https://arxiv.org/pdf/2608.09671v3.pdf",
+    "title": "Thermal Design and Experimental Validation of a Water-Cooled Bimetallic Minichannel Beam Dump for High-Power Heavy-Ion Accelerators",
+    "abstract": "Efficient thermal management of beam-intercepting devices is essential for high-power heavy-ion accelerators,where intense and localized energy deposition can limit primary beam power and operational reliability. This work presents the thermal design and experimental validation of a water-cooled bimetallic minichannel beam dump developed for the Facility for Rare Isotope Beams (FRIB), a leading experimental nuclear physics facility. The design integrates three key thermal features: a tilted absorber geometry to reduce local heat flux, a CuCrZr/Al2219 bimetallic structure to enhance heat spreading while maintaining water-side compatibility, and 2-mm-wide minichannels to achieve high convective heat removal. A conjugate thermal model was developed to predict surface temperature, internal temperature gradients, bimetallic-interface temperature, coolant temperature rise,   and thermal margin under representative beam-loading conditions. The prototype was validated in vacuum ($\\approx$5$\\times 10^{-4}$ torr) using a 17-keV electron beam.   Surface temperatures were measured by infrared thermography, and internal temperatures were measured using embedded thermocouples.   The calculated surface temperature distributions were generally consistent with the measurements within the experimental uncertainty of 4$\\%$ in absolute temperature for central beam irradiation, while internal temperature measurements showed reasonable agreement within 15$\\%$, mainly due to uncertainties in thermocouple placement and beam-position calibration.   The validated model confirms that the minichannel beam dump can maintain absorber temperatures within the design limit under intermediate-power FRIB operating conditions.   These results demonstrate the effectiveness of bimetallic minichannel cooling for compact, high-heat-flux beam dump systems in heavy-ion accelerator facilities.",
+    "authors": [
+      "J. Song",
+      "N. Bultmann",
+      "M. Reaume",
+      "M. Patil",
+      "R. Quispe-Abad",
+      "W. Franklin",
+      "S. I. Eom",
+      "E. Wakai",
+      "M. Vargas Vallejo"
+    ],
+    "published": "2026-08-10T14:45:00Z",
+    "updated": "2026-12-14T14:19:15Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2605.07871v2",
+    "url": "https://arxiv.org/abs/2605.07871v2",
+    "pdf_url": "https://arxiv.org/pdf/2605.07871v2.pdf",
+    "title": "Coherent γ-ray Generation By Partially Stripped Ion Beams",
+    "abstract": "We describe a scheme for generation of coherent $γ$-rays by backscattering intense visible laser light from a beam of partially stripped ions. The scheme is similar in principle to the proposed Gamma Factory at CERN, with the important difference that the scattering becomes coherent as a result of a collective instability which microbunches the ions. This instability is analogous to that which occurs in high-gain free electron lasers (FELs). The scheme potentially offers a route to a source of tuneable, coherent $γ$-rays, opening up a wide range of possible new applications and opportunities. We find that the parameter requirements for realization of coherent $γ$-ray generation regime are considerably more stringent than those proposed for the Gamma Factory, requiring significant increases in the pump laser intensity and possibly the ion beam current.",
+    "authors": [
+      "Nicola Piovella",
+      "Gordon R. M Robb"
+    ],
+    "published": "2026-05-08T15:28:38Z",
+    "updated": "2026-12-14T13:09:42Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph",
+    "doi": "10.1103/yt2z-hkjq"
+  },
+  {
+    "arxiv_id": "2612.21987v1",
+    "url": "https://arxiv.org/abs/2612.21987v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.21987v1.pdf",
+    "title": "Polarization recovery and emittance exchange in ultraslow muon beams",
+    "abstract": "This study applies beam manipulation techniques demonstrated with electron beams to achieve both high polarization and low transverse emittance in ultraslow muons produced by laser ionization of muonium. A solenoidal field of 0.175~T applied during muonium formation and ionization increased the retained muon polarization from 50\\% to 77.5\\%. However, the field introduced angular momentum and transverse coupling, increasing the projected vertical emittance by two orders of magnitude. Skew quadrupoles were used to suppress the transverse coupling and place the larger transverse eigenemittance in the horizontal plane. Two doglegs and a pulsed electrostatic kicker were then used to exchange the horizontal and longitudinal emittances. Particle tracking simulations yielded normalized rms emittances of 0.81 and $0.23~π\\,\\mathrm{mm\\,mrad}$ in the horizontal and vertical planes, respectively, comparable to the characteristic transverse emittance of ultraslow muons produced in zero field. After accounting for beam losses and muon decay, the projected gain in the statistical figure of merit for spin-dependent measurements is approximately 2.0.",
+    "authors": [
+      "Masashi Otani"
+    ],
+    "published": "2026-12-14T11:05:36Z",
+    "updated": "2026-12-14T11:05:36Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.07377v2",
+    "url": "https://arxiv.org/abs/2612.07377v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.07377v2.pdf",
+    "title": "Impedance bunch lengthening and microwave instability simulations in the SRF \"SKIF\" storage ring vacuum chamber",
+    "abstract": "We analyzed bunch lengthening in the SRF \"SKIF\" (Siberian Circular Photon Source) storage ring caused by the longitudinal impedance of the vacuum chamber. A numerical model of the longitudinal impedance was used for the simulations. To account for high frequencies lying beyond the maximum frequency of the numerical model, we applied a broadband resonator model with an equivalent inductance. Numerical modeling of the longitudinal dynamics was performed using the elegant code in single-bunch mode, with the simulated bunch containing one million macroparticles. The study yielded the dependence of the bunch length and energy spread on the bunch current, as well as the microwave instability threshold current, determined solely by the longitudinal impedance.",
+    "authors": [
+      "M. A. Baistrukov",
+      "M. A. Skamarokha"
+    ],
+    "published": "2026-12-04T12:22:40Z",
+    "updated": "2026-12-14T06:09:46Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2604.25348v2",
+    "url": "https://arxiv.org/abs/2604.25348v2",
+    "pdf_url": "https://arxiv.org/pdf/2604.25348v2.pdf",
+    "title": "Theoretical Analysis and PIC Simulations of Electromagnetic Wakefields Excited by Relativistic Beams in Magnetized Plasmas",
+    "abstract": "This study presents a theoretical and numerical investigation of the coupled longitudinal and radial wakefields excited by ultrarelativistic electron beams propagating through a cold plasma channel under an external axial magnetic field. A fully causal three-dimensional Green function formalism is developed directly from the linearized Maxwell fluid equations using the complete magnetized plasma dielectric tensor. The formulation captures the coupled electromagnetic response of the plasma, including the hybridization of longitudinal charge-separation dynamics with cyclotron driven transverse electron motion. The analysis shows that magnetization modifies the effective restoring forces, enhances the wakefield amplitude, and reshapes the radial focusing structure. To validate the theoretical predictions, extensive three-dimensional particle in cell simulations using the EPOCH code are performed over wide ranges of plasma density, magnetic field strength, beam Lorentz factor, beam radius, and longitudinal current profiles. Excellent quantitative agreement is obtained between the analytical solutions and PIC simulations. The results show that increasing plasma density amplifies the initial wakefield while accelerating the damping of higher order oscillations, whereas the external magnetic field induces coherent high frequency radial oscillations, strengthens transverse focusing, and produces hybrid electromagnetic wake modes absent in unmagnetized plasmas. Variations in the beam Lorentz factor lead to rapid convergence toward the ultrarelativistic wakefield limit, while the transverse beam size controls the balance between accelerating and focusing forces. The proposed analytical numerical framework provides a rigorous predictive tool for investigating and optimizing beam-driven wakefields in magnetized plasmas.",
+    "authors": [
+      "Ali Asghar Molavi Choobini",
+      "Mehran Shahmansouri"
+    ],
+    "published": "2026-04-28T08:03:35Z",
+    "updated": "2026-12-13T16:39:05Z",
+    "categories": [
+      "physics.plasm-ph",
+      "physics.acc-ph",
+      "physics.comp-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2612.19673v1",
+    "url": "https://arxiv.org/abs/2612.19673v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.19673v1.pdf",
+    "title": "First demonstration of booster-based beam recycling for swap-out injection for ultralow-emittance light sources",
+    "abstract": "The dynamic-aperture requirements of conventional off-axis accumulation can constrain further emittance reduction in fourth-generation synchrotron light sources. On-axis swap-out injection relaxes these constraints but transfers the challenge of preparing high-charge replacement bunches to the injector complex. We report the first experimental demonstration of booster-based beam recycling for swap-out injection, in which the full-energy booster serves both as an accelerator and as a high-energy accumulator. A stored bunch is extracted from the storage ring, recaptured in the booster, merged with newly accelerated charge, damped by synchrotron radiation at high energy, and reinjected into its original storage-ring bucket. This closes the beam-recycling cycle and enables progressive charge buildup through repeated recovery and replenishment. Repeated operation increased the charge of a single storage-ring bunch from 2.17 nC to 11.47 nC in 13 recycling cycles and enabled 63-bunch operation reaching a storage-ring beam current of 128 mA. These results establish booster-based beam recycling as a viable route to high-charge swap-out injection without a dedicated accumulator ring, supporting the development of ultralow-emittance, high-brightness synchrotron light sources.",
+    "authors": [
+      "Zhe Duan",
+      "Jinhui Chen",
+      "Yaoyao Du",
+      "Yuanyuan Guo",
+      "Jun He",
+      "Xiyang Huang",
+      "Daheng Ji",
+      "Jingyi Li",
+      "Fang Liu",
+      "Peng Liu",
+      "Zhi Liu",
+      "Xiaohan Lu",
+      "Yanhua Lu",
+      "Cai Meng",
+      "Yuemei Peng",
+      "Saike Tian",
+      "Guanwen Wang",
+      "Jiuqing Wang",
+      "Na Wang",
+      "Yuanyuan Wei",
+      "Gang Xu",
+      "Haisheng Xu",
+      "Yaliang Zhao",
+      "Ying Zhao",
+      "Yi Jiao",
+      "Weimin Pan"
+    ],
+    "published": "2026-12-12T05:50:07Z",
+    "updated": "2026-12-12T05:50:07Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph",
+    "doi": "10.1103/d9ds-9pr1"
+  },
+  {
+    "arxiv_id": "2612.19486v1",
+    "url": "https://arxiv.org/abs/2612.19486v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.19486v1.pdf",
+    "title": "A Semi-Empirical Model for Ion-Induced Sputtering and Erosion",
+    "abstract": "Recent observations of beam-induced material loss in accelerator components at the Facility for Rare Isotope Beams (FRIB), with increasing accumulated beam time, require reliable predictions of material erosion rates and component lifetimes to prevent potential operational failures, such as cooling water leaks and vacuum leaks. A semi-empirical computational model incorporating both nuclear and electronic sputtering contributions has been developed. The model calculates nuclear and electronic stopping powers based on projectile species, energy, charge state, and target properties, and subsequently predicts total sputtering yields as a function of the incidence angle. Comparisons with published experimental sputtering yields in both low- and intermediate-energy regimes show mean absolute relative deviations of less than 30%. The model is implemented in a standalone computational tool, IonSputter.html, providing a practical means of estimating ion-induced sputtering yields and material erosion depths in accelerator components.",
+    "authors": [
+      "J. Song",
+      "Y. Choi",
+      "W. Hartung",
+      "S. Kim",
+      "T. Xu"
+    ],
+    "published": "2026-12-11T23:35:54Z",
+    "updated": "2026-12-11T23:35:54Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.19288v1",
+    "url": "https://arxiv.org/abs/2612.19288v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.19288v1.pdf",
+    "title": "Fast cooling of the transverse emittance in Compton storage rings",
+    "abstract": "Compton sources can produce intense X- and gamma-ray beams at high photon energies in compact facilities. We previously proposed an asymmetric fast-cooling method to mitigate the energy spread in Compton storage rings. In the present paper, we introduce a method for rapid transverse-emittance cooling of circulating electron bunches. The method employs a dispersive interaction point (IP) and a suitably displaced laser pulse, enabling selective interaction with particles at appropriate betatron phases. Our analytical results demonstrate a substantial reduction in the transverse-emittance cooling time. The feasibility of applying the proposed fast-cooling techniques to damping rings for future lepton and muon colliders is also discussed.",
+    "authors": [
+      "Eugene Bulyak"
+    ],
+    "published": "2026-12-11T19:17:15Z",
+    "updated": "2026-12-11T19:17:15Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.18934v1",
+    "url": "https://arxiv.org/abs/2612.18934v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.18934v1.pdf",
+    "title": "On the self-polarization of positrons accompanying their channeling radiation in bent crystals",
+    "abstract": "An experiment is proposed to observe the occurrence of polarization of high-energy positrons during radiation under channeling conditions in bent crystals. This effect is an example of \"strong field effects\" that manifest themselves when the strength of the electric field in the particle rest frame reaches the Schwinger's value of $1.32\\times10^{16}$ volts/cm. The probability of positron emission, taking into account the recoil effect, the spin dependence and both incoherent scattering and radiation processes was calculated using the previously developed method based on the Bayer-Katkov formula. It is demonstrated numerically that the main mechanism for the occurrence of polarization in a strong crystal field is not the spin flip process, which plays a key role in storage rings, but the dependence of the emission probability on the spin projection onto the magnetic field direction in the particle rest frame. The most statistically favored value of positron polarization is 15 \\% for 120 GeV energy and 293 K Ge crystal temperature and 30 \\% for 287 GeV and 100 K. The same radiation spin dependence can also be used to measure the transverse polarization of positrons. The study of the spin effects in crystals is included in the program of Future Circular Colliders non-collider studies.",
+    "authors": [
+      "V. G. Baryshevsky",
+      "L. Bandiera",
+      "V. Guidi",
+      "V. V. Haurylavets",
+      "A. S. Lobko",
+      "A. Mazzolari",
+      "G. Paternò",
+      "M. Romagnoni",
+      "A. Sytov",
+      "V. V. Tikhomirov"
+    ],
+    "published": "2026-12-11T18:05:46Z",
+    "updated": "2026-12-11T18:05:46Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.18921v1",
+    "url": "https://arxiv.org/abs/2612.18921v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.18921v1.pdf",
+    "title": "Combined Function Double Aperture HTS Magnet for Persistent Current Operation",
+    "abstract": "Fermilab has designed and tested single aperture HTS dipole magnets that work in persistent current mode at liquid nitrogen temperature. These iron-dominated magnets generate very stable fields without power supplies; they are energized by an external electrical or mechanical source, which is then disconnected. Future lepton colliders need double aperture, low-field, iron dominated magnets, and HTS magnets can replace room temperature ones and save megawatts of power. This paper proposes an HTS double aperture combined function magnet (DCFM) for the FCC-ee arcs: 24 m long, with a 57 mT dipole field and a 1.29 T/m gradient in 84 mm apertures. It cuts the iron mass by 42% and substantially reduces the 35.9 MW maximum resistive power. After refrigeration and run plan weighting, the net electricity saving is 16.1 MW. An inner copper coil or a removable Magnetizer can energize the magnets one by one.",
+    "authors": [
+      "Vladimir Kashikhin"
+    ],
+    "published": "2026-12-11T17:57:53Z",
+    "updated": "2026-12-11T17:57:53Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.18806v1",
+    "url": "https://arxiv.org/abs/2612.18806v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.18806v1.pdf",
+    "title": "Design of a Beam Spreader for a Multi-User High-Power X-Ray Free-Electron Laser with Flexible Time Structure",
+    "abstract": "Beam spreaders in high-power X-ray free-electron lasers are key systems for facility operation and performance: they must deliver high-energy electron bunches from the linac to several undulator lines with variable distribution and timing patterns, without degradation of beam quality. Careful design is required to ensure that beam dynamics effects such as chromaticity, nonlinear dispersion and coherent synchrotron radiation do not dilute transverse or longitudinal emittance to an extent that impacts FEL performance. Technical and practical constraints on individual components and overall layout also need to be respected. We present the design of a beam spreader for a proposed UK X-ray FEL, and discuss the strategies and techniques that have been developed to ensure that the system will satisfy a range of challenging performance specifications. The design incorporates a novel capability to provide two colour mode operation with user defined timing delay.",
+    "authors": [
+      "Andrew T. Potter",
+      "Alexander D. Brynes",
+      "David J. Dunning",
+      "Frank Jackson",
+      "Peter H. Williams",
+      "Andrzej Wolski"
+    ],
+    "published": "2026-12-11T16:40:06Z",
+    "updated": "2026-12-11T16:40:06Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.18475v1",
+    "url": "https://arxiv.org/abs/2612.18475v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.18475v1.pdf",
+    "title": "Production of C6+ ions with a Supernanogan ion source at moderate RF power",
+    "abstract": "Intense beams of fully stripped carbon ions are of interest for ion--atom and ion--ion collision studies as well as for carbon-ion accelerators. The direct production of C\\textsuperscript{6+} ions using the 14.5 GHz Supernanogan ECR ion source SIMPA at moderate RF power was investigated using three carbon-containing precursors (C\\textsubscript{2}H\\textsubscript{2}, \\textsuperscript{13}CH\\textsubscript{4} and \\textsuperscript{13}CO\\textsubscript{2}), with and without support gases (O\\textsubscript{2} and He). Isotopically enriched precursors enabled the unambiguous identification of \\textsuperscript{13}C\\textsuperscript{6+} ions. Beam currents of 2.3 $μ$A at 106 W with \\textsuperscript{13}CH\\textsubscript{4} and 2.7 $μ$A at 150 W with \\textsuperscript{13}CO\\textsubscript{2} + He were obtained. Short-term current variations of approximately 1\\% were measured over 15 minutes. Carbon contamination, however, resulted in long recovery times when switching to other ion species.",
+    "authors": [
+      "M. Jolly",
+      "E. Lamour",
+      "C. Prigent",
+      "S. Macé",
+      "M. Trassinelli",
+      "S. Steydli",
+      "P. Velten",
+      "O. Cosson",
+      "X. Donzel",
+      "P. Cailliau",
+      "L. Maunoury"
+    ],
+    "published": "2026-12-11T13:16:50Z",
+    "updated": "2026-12-11T13:16:50Z",
+    "categories": [
+      "physics.atom-ph",
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.atom-ph"
+  },
+  {
+    "arxiv_id": "2612.17892v1",
+    "url": "https://arxiv.org/abs/2612.17892v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17892v1.pdf",
+    "title": "Symplectic neural network surrogate modeling of nonlinear magnetic elements for particle tracking",
+    "abstract": "Particle tracking is a fundamental technique for accelerator beam dynamics studies. Conventional approaches to particle tracking in complex nonlinear magnetic fields face a trade-off between symplecticity and computational efficiency: some methods do not guarantee exact symplecticity, while those designed to preserve it may incur substantial computational costs. To address these challenges, this study develops a surrogate model based on symplectic neural networks (SympNets) to directly learn the phase-space transfer maps of magnetic elements. Unlike conventional neural-network-based surrogate models, the proposed model preserves the symplectic structure of the learned maps, enabling symplectic particle tracking over long-term iterations. The LA-SympNets architecture is composed of alternating linear and nonlinear symplectic maps, each of which satisfies the symplectic condition. The proposed method is first validated using a simple nonlinear magnetic lattice. It is then applied to a superconducting wiggler with a complex three-dimensional magnetic field in a storage ring coherent light source. A surrogate model is constructed to learn the wiggler's phase-space transfer map and is subsequently employed for long-term particle tracking. The results demonstrate that the SympNets model accurately reproduces the particle phase-space evolution. Furthermore, multi-particle tracking tests demonstrate that the surrogate model offers promising computational efficiency in the long-term tracking of large particle ensembles. Overall, this study demonstrates the feasibility of applying symplectic neural networks to particle tracking through complex nonlinear magnets and provides an efficient approach to long-term beam-dynamics simulations involving large particle ensembles while preserving the symplectic structure.",
+    "authors": [
+      "Ruichun Li",
+      "Ji Li",
+      "Qinglei Zhang",
+      "Weijie Fan",
+      "Yujie Lu",
+      "Chao Feng"
+    ],
+    "published": "2026-12-11T02:46:22Z",
+    "updated": "2026-12-11T02:46:22Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.17796v1",
+    "url": "https://arxiv.org/abs/2612.17796v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17796v1.pdf",
+    "title": "Multiobjective Optimizations of a Rectilinear 6D Ionization Cooling Channel for a Muon Collider",
+    "abstract": "Sufficiently high beam luminosity in a muon collider requires the 6D emittance of muon bunches produced at the target to be reduced by at least five orders of magnitude. Ionization cooling is a promising approach to address this problem. However, there exist inherent tradeoffs among competing performance objectives, which pose an important challenge in the design of an effective cooling system. This problem is well suited to multiobjective optimization. In this work, we use a genetic algorithm paired with full-physics simulations to investigate and optimize a previously proposed multistage rectilinear 6D ionization cooling channel. Using realistic ranges for the system parameters, we simultaneously optimize the final 6D emittance and total channel length across all cooling stages. We present a set of resulting solutions featuring those that reduce the total channel length by up to 39.1% while maintaining final emittances comparable to previously reported values, as well as those that achieve up to a 23.6% further reduction in final 6D emittance. We also optimize the final transverse and longitudinal emittances simultaneously, revealing a fundamental tradeoff well described by emittance exchange theory. Through theory-informed analyses and ablation studies on these optimized solutions, we show that the results in this work can provide guidance for future design choices and that they demonstrate the potential for more compact, efficient, and cost-effective ionization cooling channel designs for a future muon collider.",
+    "authors": [
+      "Aubrey Zhang",
+      "Young-Kee Kim",
+      "Christopher M. Pierce"
+    ],
+    "published": "2026-12-11T00:15:33Z",
+    "updated": "2026-12-11T00:15:33Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2005.06203v2",
+    "url": "https://arxiv.org/abs/2005.06203v2",
+    "pdf_url": "https://arxiv.org/pdf/2005.06203v2.pdf",
+    "title": "Analog-to-digital conversion in beam instrumentation systems",
+    "abstract": "Analog-to-digital conversion is a crucial part of nearly all beam instrumentation systems. Ideally, in a well-engineered system, the used analog-to-digital converter (ADC) should not be the factor that limits overall performance. However, despite continuous advancements in ADC technology, this ideal is often not possible and the choice of ADC significantly influences or even restricts the final system performance. Consequently, it is essential to estimate the requirements for analog-to-digital conversion at an early stage of system design and determine if an adequate ADC exists to meet the system specification. For beam instrumentation systems demanding both high temporal and amplitude resolution, available converters often cannot meet the necessary specifications without specialised analog signal processing prior to digitisation. In such cases the ADC requirements may even determine the entire system architecture. This paper aims to assist designers of beam instrumentation systems in the often iterative process of selecting an adequate ADC, offering an optimal trade-off between system performance, complexity and cost. As analog-to-digital conversion is extensively covered in existing literature, this paper focusses primarily on aspects related to beam instrumentation systems. The ADC fundamentals are limited to the introductory content presented during the CAS one-hour lecture linked to this paper.",
+    "authors": [
+      "Marek Gasior"
+    ],
+    "published": "2020-05-13T08:39:58Z",
+    "updated": "2026-12-10T19:04:57Z",
+    "categories": [
+      "physics.ins-det",
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.ins-det"
+  },
+  {
+    "arxiv_id": "2612.17314v1",
+    "url": "https://arxiv.org/abs/2612.17314v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17314v1.pdf",
+    "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+    "abstract": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerators. Today's implementations store all intermediate simulation states on a so-called tape, whose memory grows linearly with the number of tracking steps and limits the length and fidelity of simulated beamlines. This work introduces a tape-free adjoint method for particle tracking. With reversible maps, the backward pass recovers each simulation state from the next one by tracking each element in reverse, and the required memory stays constant in the number of tracking steps. Maps that are also symplectic bound the round-off error that each backward step adds. The method extends the beam dynamics code ImpactX, with element-wise vector-Jacobian products derived symbolically from its existing high-performance implementation, which supports distributed-memory parallelism on many CPUs and GPUs. The additional memory does not depend on the lattice length and amounts to six adjoint values per particle, plus temporary values for the parameters of the current element. In a test on a FODO lattice, the memory stays constant beyond the lattice length at which a tape-based code runs out of memory, and with 200 parameters, the forward and backward pass together take only 3.6 times as long as a gradient-free simulation. Benchmarked on the Integrable Optics Test Accelerator ring, the implementation tunes 39 quadrupoles for the conservation of both invariants of the nonlinear insert over 1,000 turns with 1M particles in 6.7s per gradient evaluation on four GPUs, where a tape would need about 37TiB of memory. This work also describes how to extend the method to collective effects with well-known particle-in-cell primitives.",
+    "authors": [
+      "Axel Huebl",
+      "Chad E. Mitchell"
+    ],
+    "published": "2026-12-10T18:56:30Z",
+    "updated": "2026-12-10T18:56:30Z",
+    "categories": [
+      "physics.acc-ph",
+      "cs.LG",
+      "physics.comp-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2605.07929v4",
+    "url": "https://arxiv.org/abs/2605.07929v4",
+    "pdf_url": "https://arxiv.org/pdf/2605.07929v4.pdf",
+    "title": "An electron injector for the Electron-Ion Collider based on proton-driven plasma wakefield acceleration",
+    "abstract": "We describe an electron bunch injector scheme based on proton-driven plasma wakefield acceleration for the Electron-Ion Collider. The 275 GeV proton drive bunches are assumed to be accelerated in a second proton ring similar to the EIC Hadron Storage Ring, and the polarized electron source is that used in the current EIC design. We describe the different elements making up the injection scheme and give an estimate for the performance. Using a novel top-up injection scheme for electrons, the charge in the ring is accumulated over many injection events, avoiding deleterious beamloading in the proton-driven wakefield stage and allowing the polarization in the ring to be maintained. Our initial study indicates that for electron bunches at 10 GeV, 1160 bunches can be stored in the ring over a 10-hour period with an average bunch charge of 19.3 nC and an average polarization of 75.8 %, representing 69 % of the EIC design specification for charge and exceeding the specification for polarization. Operation at 18 GeV is achieved by shortening the electron beam lifetime to increase the average polarization. Paths to improve upon these results are identified.",
+    "authors": [
+      "J. P. Farmer",
+      "H. Jaworska",
+      "A. Caldwell",
+      "N. Lopes",
+      "A. Pukhov",
+      "L. Reichwein",
+      "F. Willeke",
+      "M. Wing"
+    ],
+    "published": "2026-05-08T16:02:13Z",
+    "updated": "2026-12-10T16:11:50Z",
+    "categories": [
+      "physics.acc-ph",
+      "hep-ex",
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.16906v1",
+    "url": "https://arxiv.org/abs/2612.16906v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.16906v1.pdf",
+    "title": "Development of an S-band parallel-coupled polarizable transverse deflecting cavity",
+    "abstract": "Transverse deflecting cavities (TDCs) are important tools for beam manipulation and diagnostics, as they imprint a time-dependent transverse kick on a charged bunch via radio-frequency (RF) electromagnetic fields in transverse modes. The polarization, defined by the orientation of the electric field, is a key figure of merit of a TDC, as it determines the deflection direction. In conventional TDCs, the polarization is fixed by separating the orthogonally degenerate modes using asymmetric cell geometries and by employing mode launchers that couple the input RF power to the desired mode. Recently, the requirements of multi-dimensional phase space reconstruction for advanced beam diagnostics and high-speed pencil beam scanning in proton therapy have driven the development of novel TDCs with variable polarization. We therefore propose an S-band parallel-coupled TDC, in which two chains of asymmetric cells providing horizontal and vertical deflections are independently fed by waveguides, allowing the polarization to be controlled by adjusting their relative amplitude and phase. This design offers several advantages, including high fabrication feasibility, single-frequency operation, compactness, and high shunt impedance. Two prototype structures are currently under development to demonstrate the key technologies and to perform proof-of-principle experiments in a free-electron-laser facility. This manuscript presents the detailed design of the polarizable TDC system.",
+    "authors": [
+      "Qizhang Huang",
+      "Linlin Wei",
+      "Jiahang Shao",
+      "Zongbin Li",
+      "Yong Yu",
+      "Jitao Sun",
+      "Wei Wei",
+      "Wei Wang",
+      "Jiayue Yang",
+      "Weiqing Zhang",
+      "Xueming Yang",
+      "Hao Zha",
+      "Jiaru Shi",
+      "Huaibi Chen"
+    ],
+    "published": "2026-12-10T15:15:13Z",
+    "updated": "2026-12-10T15:15:13Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.16347v1",
+    "url": "https://arxiv.org/abs/2612.16347v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.16347v1.pdf",
+    "title": "Human-AI co-design of a few-picometer-emittance synchrotron light source",
+    "abstract": "Ultralow-emittance synchrotron light sources can deliver diffraction-limited hard x-rays, yet intrabeam scattering and chromatic nonlinearity constrain emittance, dynamic aperture, and lifetime. Through human-AI co-design with Brilliance, an accelerator-physics agent, we diagnosed and bypassed these bottlenecks using horizontal-field wigglers, harmonic RF, and a high-\\b{eta}straight. The resulting 1.45 km, 3.5 GeV ring reaches the 10 keV diffraction limit at 1 nC across 40 user straights, with multi-millimeter local dynamic aperture and hour-level beam lifetime.",
+    "authors": [
+      "Jinyu Wan",
+      "Yu Zhao",
+      "Yi Jiao"
+    ],
+    "published": "2026-12-10T08:36:28Z",
+    "updated": "2026-12-10T08:36:28Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.16142v1",
+    "url": "https://arxiv.org/abs/2612.16142v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.16142v1.pdf",
+    "title": "Radiofrequency quadrupole vane design with a coding agent",
+    "abstract": "Radiofrequency quadrupole (RFQ) vane design has long rested on legacy codes and on the experience of the people who use them. This study asks whether a general-purpose coding agent, conducted by an accelerator physicist, can design RFQ vanes by the published Los Alamos procedure, and what must be checked before the result can be trusted. The test case is a compact RFQ that Los Alamos built with Grumman to accelerate 30 mA of H- ions from 30 keV to 1 MeV. No published per-cell vane design for it was found. The agent replaced the cell-by-cell construction with a search over smooth vane profiles, run with existing physics codes; the physicist set the goal, chose the checks and judged which results were sound. One intermediate design failed when tracked in the computed field of its own vanes: its peak-field estimate had assumed a different vane tip from the one tracked. The final design keeps the peak surface field below the published limit on every cell of the vane body. In simulation it accelerates 89% of a continuous 30 mA beam with an assumed waterbag distribution, in the two-term field approximation, with three space-charge codes agreeing. This is comparable to the published design. Each error that mattered was found only when a result was checked another way: with a second code, a computed field or a finer grid.",
+    "authors": [
+      "Olivier Shelbaya"
+    ],
+    "published": "2026-12-10T05:18:31Z",
+    "updated": "2026-12-10T05:18:31Z",
+    "categories": [
+      "physics.acc-ph",
+      "physics.comp-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.15923v1",
+    "url": "https://arxiv.org/abs/2612.15923v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.15923v1.pdf",
+    "title": "A Farewell to Beams",
+    "abstract": "This paper is my farewell to the field in which I have spent most of my scientific career--beam physics. It begins with a brief outline of ideas in hadron beam dynamics that seem to merit particular attention and further development. I then switch sharply from a frog-eye to a bird-eye view, reflecting on physics and its relationship with philosophy, what each gives to the other. The paper closes with a tribute to some of those to whom I owe my life in science.",
+    "authors": [
+      "Alexey Burov"
+    ],
+    "published": "2026-12-10T00:06:35Z",
+    "updated": "2026-12-10T00:06:35Z",
+    "categories": [
+      "physics.acc-ph",
+      "hep-ph",
+      "physics.hist-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2610.22453v2",
+    "url": "https://arxiv.org/abs/2610.22453v2",
+    "pdf_url": "https://arxiv.org/pdf/2610.22453v2.pdf",
+    "title": "Comment on \"Beam blow up due to beamstrahlung in circular e+e- colliders\"",
+    "abstract": "The authors of the original article, Valdivia Garcia and Zimmermann (2021), state that they \"derive analytical formulae for the equilibrium beam parameters, considering the varying electromagnetic field during the collision\". However, to calculate the bending radius in the field of the counter-propagating bunch, they employed an approximation that is hardly justifiable. Consequently, some of the formulae derived in the article have a rather dubious relationship to reality. For practical purposes, we propose a different solution - one that is far simpler and more accurate.",
+    "authors": [
+      "Dmitry Shatilov"
+    ],
+    "published": "2026-10-15T16:17:31Z",
+    "updated": "2026-12-09T23:42:29Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2511.17141v3",
+    "url": "https://arxiv.org/abs/2511.17141v3",
+    "pdf_url": "https://arxiv.org/pdf/2511.17141v3.pdf",
+    "title": "Distributed Acoustic Fiber Sensing aids Research Campuses and Large Scientific Infrastructures as exemplified by the Hamburg WAVE proto-network",
+    "abstract": "Here, we demonstrate and investigate how Distributed Acoustic Sensing (DAS) can be utilized on research campuses and in large scientific infrastructures to study environmental vibrations and reduce their impact on high-precision experiments. We first discuss the potential of DAS in the context of particle accelerators, gravitational wave detection experiments and research campuses. Next, we present the results of our seismic measurement campaign conducted with our proto-network, which involved the probing of over 12 km of fiber, in May 2021. This campaign was conducted by the Hamburg WAVE initiative in Science City Hamburg Bahrenfeld and included DESY, the European XFEL, PETRA III and the University of Hamburg. Our proto-network confirms the ability to observe natural, anthropogenic, and infrastructural vibrations and how and where these couple into different parts of the heterogeneously set up fiber network. We also present results on a study of noise and motion coupling aspects of DAS probing double-redundant fiber loops in a unique environment, the European XFEL. Our results show that DAS can greatly benefit research campuses and large scientific infrastructures and they highlight the opportunities and challenges of implementing and operating such seismic networks.",
+    "authors": [
+      "Oliver Bölt",
+      "Luigia Cristiano",
+      "Sandy Croatto",
+      "Dirk Gajewski",
+      "Erik Genthe",
+      "Oliver Gerberding",
+      "Céline Hadziioannou",
+      "Conny Hammer",
+      "Markus Hoffmann",
+      "Katharina-Sophie Isleif",
+      "Antonia Kiel",
+      "Charlotte M. Krawczyk",
+      "Regina Maass",
+      "Ingra Barbosa",
+      "Norbert Meyners",
+      "Reinhardt Rading",
+      "Holger Schlarb",
+      "Roman Schnabel",
+      "Wanda Vossius",
+      "Christopher Wollin"
+    ],
+    "published": "2025-11-21T11:04:48Z",
+    "updated": "2026-12-09T20:05:05Z",
+    "categories": [
+      "physics.ins-det",
+      "astro-ph.IM",
+      "physics.acc-ph",
+      "physics.geo-ph"
+    ],
+    "primary_category": "physics.ins-det"
+  },
+  {
+    "arxiv_id": "2612.15614v1",
+    "url": "https://arxiv.org/abs/2612.15614v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.15614v1.pdf",
+    "title": "Grazing-incidence parametric x-ray radiation from a continuous-wave electron beam: Absorption- and evanescence-limited regimes",
+    "abstract": "Parametric x-ray radiation (PXR), emitted when relativistic charged particles traverse a crystal, is a tunable source complementary to synchrotron and undulator radiation. We study PXR from a continuous-wave (CW) electron beam (CW-PXR) in grazing-incidence geometry, where electrons move parallel and close to a crystal surface. We cover all accessible lattice-plane cutting angles up to grazing diffraction (GD), including extremely asymmetric diffraction (EAD). Using dynamical diffraction theory and averaging over the CW-beam phase space, we identify absorption-limited and evanescence-limited regimes, distinguished by whether radiation exits above or below the critical angle of total external reflection. Since the PXR emission direction is fixed by the lattice, the critical cutting angle separating both regimes is set by the crystal and Bragg reflection and, away from absorption edges, is independent of photon energy. In the absorption-limited regime, CW-PXR is generated tens of micrometers below the surface, achieving photon rates comparable to or exceeding EAD for the same angular acceptance across broad cutting angles and photon energies. In the evanescence-limited regime, emission originates from a nanometer-thin surface layer, dropping photon rates by orders of magnitude. The photon rate peaks at the lowest accessible cutting angle for a beam centered a few micrometers inside the crystal, while the single-electron GD peak averages out. These features reflect the interplay between generation depth and CW-beam length scales, differing qualitatively from microbunched XFEL beams. Near an absorption edge, both regimes leave distinct imprints on the Bragg-energy dependence, broadband suppression above the edge versus a localized dip, enabling experimental identification and applications like K-edge subtraction imaging.",
+    "authors": [
+      "Jyotirmoy De",
+      "Ze-an Peng"
+    ],
+    "published": "2026-12-09T10:03:47Z",
+    "updated": "2026-12-09T10:03:47Z",
+    "categories": [
+      "physics.optics",
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.optics"
+  },
+  {
+    "arxiv_id": "2612.14663v1",
+    "url": "https://arxiv.org/abs/2612.14663v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.14663v1.pdf",
+    "title": "RF Feedback",
+    "abstract": "Feedback systems are commonly applied to stabilize charged particle beams in accelerators. In the longitudinal plane, the beam induced voltage in a radio-frequency (RF) system can drive the beam unstable. Local feedback then decreases the beam-coupling impedance of the cavity. When the origin of a beam instability causing beam quality degradation and loss of particles has not been identified or cannot be removed, global feedback is applied to mitigate it. A general stability criterion for bandwidth-limited RF feedback is derived. It shows that the maximum feedback gain is limited by the loop delay. It will be explained that this gain limitation can be overcome with a 1-turn delay or narrow-band multi-harmonic feedback by taking advantage of the periodic passage of bunches through an RF system in a circular accelerator. For a multi-bunch beam in a synchrotron, global feedback systems can either stabilize the beam bunch-by-bunch in the time domain, or mode-by-mode in the frequency domain. Examples for RF feedback implementations are compared, and criteria to choose the appropriate architecture for a given application are established.",
+    "authors": [
+      "Heiko Damerau"
+    ],
+    "published": "2026-12-09T09:48:08Z",
+    "updated": "2026-12-09T09:48:08Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.14643v1",
+    "url": "https://arxiv.org/abs/2612.14643v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.14643v1.pdf",
+    "title": "Beam Loading",
+    "abstract": "Radio-frequency (RF) systems in particle accelerators are usually designed to transfer energy to the beam or to define its longitudinal structure. However, charged particles passing through an RF cavity induce a voltage which acts back on themselves and on subsequent particles. The additional contribution of the beam to the cavity voltage moreover changes the effective properties of the RF system and is generally referred to as beam loading. The fundamental theorem of beam loading is introduced to derive the effect of a single bunch passage through an RF cavity. The choice of the cavity parameters, notably shunt impedance divided by quality factor, plays an important role to reduce the beam induced voltage. Extending the single bunch case to the periodic passage of bunches allows calculating the steady state cavity detuning due to beam loading for a continuous bunch pattern. Special emphasis is given to the partially filled ring, with gaps in the filling pattern, which is the most common case of transient beam loading in electron and hadron synchrotrons.",
+    "authors": [
+      "Heiko Damerau"
+    ],
+    "published": "2026-12-09T09:32:08Z",
+    "updated": "2026-12-09T09:32:08Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.13384v2",
+    "url": "https://arxiv.org/abs/2612.13384v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.13384v2.pdf",
+    "title": "A vapor source for on-axis external injection of an electron bunch in the AWAKE accelerator",
+    "abstract": "Plasma wakefield accelerators have demonstrated the ability to accelerate charged particles with high accelerating gradients. The Advanced Wakefield Experiment (AWAKE) exploits this concept and uses high-energy proton bunches to drive plasma wakefields. AWAKE has successfully demonstrated that a proton bunch can be self-modulated into a train of microbunches that resonantly excite large-amplitude wakefields in a single laser-ionized rubidium plasma. The next experimental objective is to explore the acceleration of a 150 MeV electron bunch injected on-axis into a separate accelerator plasma (ACP) after the self-modulation plasma (SMP). In this paper, we describe how a dual plasma configuration can be used to realize the objectives using a combination of the existing AWAKE plasma source structures and a custom central three port injection-piece region. We outline a design that supports on- axis electron injection, identify the challenges involved, and how these can be resolved. We also show that essential diagnostics can be integrated into the updated experimental layout to allow successful operation of the experiment. The experimental design outlined here allows on-axis injection of the electron bunch that can be accelerated to GeV energy levels over 10 m whilst maintaining beam quality. We show that the design satisfies the main requirements for the next experiments. These represent an essential second step towards producing a longer accelerator structure capable of producing electron beams with energies greater than 100 GeV.",
+    "authors": [
+      "Patric Muggli",
+      "Daniel Easton",
+      "Justin Pisani",
+      "Jim Uncles",
+      "Michele Bergamaschi",
+      "Marlene Turner"
+    ],
+    "published": "2026-12-08T15:41:09Z",
+    "updated": "2026-12-09T08:11:18Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.14435v1",
+    "url": "https://arxiv.org/abs/2612.14435v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.14435v1.pdf",
+    "title": "Dynamic-aperture optimization of a steady-state microbunching ring model using neural priors and local Gaussian processes",
+    "abstract": "Expensive multiobjective optimization aims to obtain a high-quality, well-distributed Pareto front under a limited budget of function evaluations (FE). In accelerator design, optimizing dynamic aperture (DA) and momentum acceptance (MA) typically requires multi-turn tracking of numerous particles through the accelerator lattice, making function evaluations computationally expensive. Achieving this goal is challenging because costly evaluations must be allocated effectively among competing objectives while balancing convergence, exploration, and Pareto-front coverage. Surrogate-assisted methods can improve evaluation efficiency, but capturing both global objective trends and local response variations while maintaining search diversity remains difficult. To address these challenges, we propose the Shared Neural Prior Gaussian Process-assisted Evolutionary Algorithm (SNP-GPEA). A shared neural-network prior captures global objective trends, while local Gaussian-process residual models refine regional predictions and quantify uncertainty. Directional local search and genetic variation generate complementary candidates, and lower-confidence-bound screening selects promising evaluations by balancing predicted improvement, uncertainty, and front coverage. Evaluation feedback further adapts the models and search strategy. The algorithm is applied to the joint optimization of on-momentum and off-momentum dynamic apertures in a 600 MeV steady-state microbunching (SSMB) storage-ring model as an example. At 19,328 submitted FE, SNP-GPEA achieves a mean archive hypervolume (HV) of 80.72, a 32.5% improvement over the neural network-based multiobjective genetic algorithm (NBMOGA), with higher HV in all six matched-seed runs. These results demonstrate that SNP-GPEA improves Pareto-front quality and coverage within a fixed evaluation budget.",
+    "authors": [
+      "Lei Hu",
+      "Zhilong Pan",
+      "Jingyuan Zhao",
+      "Chuanxiang Tang",
+      "Xiujie Deng"
+    ],
+    "published": "2026-12-09T06:34:41Z",
+    "updated": "2026-12-09T06:34:41Z",
+    "categories": [
+      "cs.NE",
+      "physics.acc-ph"
+    ],
+    "primary_category": "cs.NE"
+  },
+  {
+    "arxiv_id": "2603.11731v2",
+    "url": "https://arxiv.org/abs/2603.11731v2",
+    "pdf_url": "https://arxiv.org/pdf/2603.11731v2.pdf",
+    "title": "A Scattered-Field Formulation for Coupled Geometric Wakefield and Space Charge Field Simulations in Particle Accelerators",
+    "abstract": "We propose a self-consistent simulation model for particle beams in accelerators, which includes the impact of electromagnetic wakefields caused by the geometry of the accelerator chamber. The method is based on a scattered-field formulation for the beam-driven Maxwell's equations. The total electromagnetic field seen by the particles is obtained as the solution of two coupled problems: a purely wakefield problem and a space charge field problem, where for each of these problems, specialized and numerically efficient approaches can be used. To assess the accuracy of the method, we compare simulation results with the analytical solution for a relativistic beam in a uniform accelerator pipe. The numerical efficiency of the method is, furthermore, demonstrated in the beam dynamics study of the multi-cell RF photo-gun installed at the SuperKEKB collider facility. We show that electromagnetic wakefields have a non-negligible impact on the quality of the generated beam and, therefore, should be taken into account in the design of high-brilliance electron sources.",
+    "authors": [
+      "J. Christ",
+      "E. Gjonaj",
+      "H. De Gersem"
+    ],
+    "published": "2026-03-12T09:37:32Z",
+    "updated": "2026-12-08T17:06:26Z",
+    "categories": [
+      "physics.comp-ph",
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.comp-ph",
+    "doi": "10.1016/j.cpc.2026.110420"
+  },
+  {
+    "arxiv_id": "2608.10998v2",
+    "url": "https://arxiv.org/abs/2608.10998v2",
+    "pdf_url": "https://arxiv.org/pdf/2608.10998v2.pdf",
+    "title": "Non-resonant laser-driven narrowing of particle velocity distributions",
+    "abstract": "Stark acceleration and deceleration based techniques for generating particle ensembles with low velocity spread are useful in many experimental applications. For a given velocity distribution of a particle ensemble, these techniques accelerate or decelerate a small subset of the total population, with a low velocity uncertainty. However, narrowing the original velocity distribution by accelerating or decelerating the ensemble particles near the mean velocity is fundamentally limited and not yet explored. We present a numerical study of particle dynamics using neutral cesium atoms as an example. We investigate different interaction regimes, identify key limitations, and propose an interaction regime in which optical Stark deceleration can be used to narrow the velocity distribution of a propagating ensemble about its mean velocity. These findings have potential implications for optical manipulation and control, controlled collisions, and matter interferometry.",
+    "authors": [
+      "Ashwini Vaishnav",
+      "Matthias Rupp",
+      "Olivier De Castro",
+      "Mikhail N. Shneider",
+      "Alexandros Gerakis"
+    ],
+    "published": "2026-08-11T14:48:47Z",
+    "updated": "2026-12-08T13:04:30Z",
+    "categories": [
+      "physics.optics",
+      "physics.acc-ph",
+      "physics.comp-ph"
+    ],
+    "primary_category": "physics.optics"
+  },
+  {
+    "arxiv_id": "2612.12510v1",
+    "url": "https://arxiv.org/abs/2612.12510v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.12510v1.pdf",
+    "title": "LWFA-fed Compton X-ray Source Based on a Dual-Energy Accumulator Ring with Cryocooled Twin-Axis Cavities",
+    "abstract": "We present a conceptual design for a compact Compton X-ray source whose primary target is the water-window range (2.3--4.4~nm, 280--540~eV), with a natural upgrade path to hard X-rays. The source combines three technologies: laser-wakefield acceleration~(LWFA) for top-up injection of sub-MeV electrons, a dual-energy accumulator ring with energy recovery, and cryocooled twin-axis superconducting RF~(SRF) cavities operating at 4~K. LWFA is operated deliberately in the high-density, weakly relativistic regime ($n_e\\sim10^{19}$--$10^{20}$~cm$^{-3}$, $a_0\\sim1$) to deliver electrons of $\\sim$0.2~MeV (2D PIC simulations are presented), maximizing the energy-recovery ratio $R=E_\\mathrm{top}/E_\\mathrm{inject}\\approx15$. After acceleration to 3~MeV, the electrons collide with 600~nm photons stored in a high-finesse optical cavity, producing 386~eV (3.2~nm) photons by exact inverse-Compton kinematics. We estimate a flux of $10^{13}$--$2\\times10^{16}$~ph/s (0.6~mW--1.2~W), identify the dominant uncertainties --- ring current, residual-gas lifetime, and collimation of non-captured electrons --- and discuss an upgrade to 20--100~keV photons by adding SRF cells (40--56~MeV), compared with ThomX, MuCLS and commercial compact sources. We suggest a staged development plan, starting from a demonstrator based on the existing single-cell dual-axis cavity with 1--1.5~MeV electrons, and present 2D particle-in-cell simulations of the low-energy injector.",
+    "authors": [
+      "Andrei Seryi"
+    ],
+    "published": "2026-12-08T05:38:43Z",
+    "updated": "2026-12-08T05:38:43Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.12438v1",
+    "url": "https://arxiv.org/abs/2612.12438v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.12438v1.pdf",
+    "title": "Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities",
+    "abstract": "Autonomous AI agents built on large language models have begun to carry out scientific work, but they are not generally trusted to control large experimental facilities, such as particle accelerators. At accelerators, online optimizers are available in many control rooms and have been demonstrated on well-defined tuning problems. But the work around each run is still manual. An operator judges the machine state, chooses the task, sets variables, constraints, algorithm and hyperparameters, and decides what to do with the result. So these tools are used less than they could be. We call this the \"orchestration gap.\" We close it by giving these decisions to an agent built with the Osprey framework, in which a large language model calls tools. The agent drives optimizers, and an operator approves each plan first. We tested the same software stack on a different task at each of three facilities. At LCLS, the agent chose algorithms and hyperparameters and extended the tuning step by step to quadrupoles along the linac, increasing the FEL pulse intensity. At FACET-II, it ran the injector start-up tasks in sequence and decided after each one whether to repeat it, completing start-up faster than operators typically do. At the ALS, it assessed whether the injector needed tuning, then planned and carried out a refinement of the RF phases that increased the transfer-line charge. In each case, beam quality and tuning speed were comparable to or better than operator-level performance.",
+    "authors": [
+      "Gianluca Martino",
+      "Zhe Zhang",
+      "Zihan Zhu",
+      "Ryan Roussel",
+      "Zack Buschmann",
+      "Sean Gasiorowski",
+      "Juan Pablo Gonzalez-Aguilera",
+      "Kirk Iliev",
+      "Dylan Kennedy",
+      "Samuel Klein",
+      "Simon C. Leemann",
+      "Ryan Loney",
+      "Aaron Reed",
+      "Thorsten Hellert",
+      "Daniel Ratner",
+      "Auralee L. Edelen"
+    ],
+    "published": "2026-12-08T04:00:49Z",
+    "updated": "2026-12-08T04:00:49Z",
+    "categories": [
+      "physics.acc-ph",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2412.06125v2",
+    "url": "https://arxiv.org/abs/2412.06125v2",
+    "pdf_url": "https://arxiv.org/pdf/2412.06125v2.pdf",
+    "title": "Development, RF characterization, and reproducible nanometer-scale beam characterization of compact aluminum low-Q cavity beam position monitors for the ATF2 interaction point",
+    "abstract": "We report the electromagnetic design, fabrication, bench RF characterization, beam-based calibration, and reproducible nanometer-scale beam characterization of compact aluminum low-$Q$ cavity beam position monitors (IPBPMs) developed for the ATF2 interaction point (IP) at KEK. A thin rectangular C-band cavity combines frequency-separated dipole modes (5.715 and 6.427 GHz in simulation), waveguide monopole rejection, and strong external loading to achieve nanometer vertical sensitivity with short decay times for multi-bunch operation. Transitioning from a copper prototype to aluminum reduced the transverse envelope from 140 to 110 mm, enabling a three-cavity assembly (A/B double block and C single block) on precision piezo movers inside the IP vacuum chamber. Bench RF tests across fabrication revisions show that omitting chemical polishing and adding indium body-cover sealing suppress seam losses and raise the vertical loaded quality factor of cavity C from $Q_L = 267$ to $781$ ($τ_V = 38.7$ ns; installed triplet $Q_{L,y} = 488.6$, $453.8$, and $781.2$). Independent offline reconstruction of the ATF2 single-bunch waveforms using beam-based calibration and uniform ten-predictor three-BPM SVD regression yields vertical differential resolution estimates of 9.51, 11.58, and 9.78 nm for cavities A, B, and C at $0.870 \\times 10^{10}$ electrons/bunch (mean 10.29 nm), giving a nominal-charge expectation of 8.95 nm at $10^{10}$ electrons/bunch under inverse-charge scaling. Sensitivity audits across binning, sample SD, five-block held-out cross-validation, moving-block bootstrap, and neighboring runs provide a transparent hardware benchmark.",
+    "authors": [
+      "S. W. Jang",
+      "E. -S. Kim"
+    ],
+    "published": "2024-12-09T01:12:19Z",
+    "updated": "2026-12-07T17:01:22Z",
+    "categories": [
+      "physics.acc-ph",
+      "hep-ex"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.06830v2",
+    "url": "https://arxiv.org/abs/2612.06830v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.06830v2.pdf",
+    "title": "Separating model error from measurement error in storage-ring diagnostics before the machine is built",
+    "abstract": "A next-generation electron storage ring runs at high current, small bunch size and strong nonlinearity, so intrabeam scattering and impedance couple strongly to the nonlinear dynamics, and a collider must add the beam-beam interaction. Therefore, on the design side, separately optimized workflows may converge to a jointly infeasible solution; on the measurement side, a converged fit can absorb physics the model does not contain, leaving a residual commensurate with that of a correct model, so it is neither caught by the residual nor removed by more or more accurate data. We claim that, for a given channel set, whether a fit can be fooled this way is decidable before construction. Writing the loop as $\\mathcal{G}=\\mathcal{M}\\circ\\mathcal{S}\\circ\\mathcal{D}$, we prove three results under stated conditions. First, the rank of a measurement set is fixed by the multipole content of its field patterns, its margin by the smallest projected singular value. Second, parametric and structural error are separable only if the residual retains a component outside the parameter span; otherwise the loop settles into false closure, testable as a chi-squared statistic, and on a controlled model an injected coupling error that moves the size readings by 20 standard deviations leaves the sizes-only test at 6.5% power, while two 2xy pickups raise it to 24.5% and reduce the error bar on the coupling by a factor of five. Third, identifiability and convergence are governed by one scalar, the Friedrichs angle. The three answers make a diagnostic design method completable before construction, and the same accounting fixes the sensor budget of a digital twin and the precondition of a phase-space reconstruction.",
+    "authors": [
+      "Jiaju Hu",
+      "Qian Wang",
+      "Tao Liu",
+      "Wenshu Liang",
+      "Qi Chen",
+      "Qing Luo"
+    ],
+    "published": "2026-12-04T04:04:51Z",
+    "updated": "2026-12-07T10:17:13Z",
+    "categories": [
+      "physics.acc-ph",
+      "physics.data-an",
+      "physics.ins-det"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.10669v1",
+    "url": "https://arxiv.org/abs/2612.10669v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.10669v1.pdf",
+    "title": "Simulation Study of Reducing the Energy Spread of the Low-Energy Slow-Extracted Beam in the XiPAF-Upgrading Synchrotron by the Longitudinal Localized Excitation Slow Extraction Method",
+    "abstract": "With the development of application scenarios such as ultrahigh dose rate (FLASH) radiotherapy and space radiation environment simulation, increasingly stringent requirements are being placed on slow-extracted beam parameters such as energy spread, intensity, and ripple. A longitudinal localized excitation slow extraction method is proposed, in which transverse excitation is applied only to the edge phase interval of the bunch longitudinal phase space. Since the particles in this region possess a low energy spread, the method can effectively reduce the extracted beam energy spread. In addition, due to the low line density in this region, the method is theoretically expected to suppress the strong space-charge effects in low-energy slow extraction. Based on the parameters of the XiPAF-Upgrading Synchrotron, simulations including space charge effects were performed with the Xsuite to study the reduction of extracted beam energy spread in 10 MeV proton slow extraction by longitudinal localized excitation. Under the operating conditions considered in this work, the results show that the energy spread standard deviation of the localized excitation extracted beam was only about 21\\% and 34\\% of those of the circulating beam and the radio-frequency knock-out (RF-KO) extracted beam, respectively. The physical origins of two non-ideal phenomena, extraction outside the excitation interval and the non-ideal extraction arm, are analyzed, and suppression methods are proposed. The method is applicable to slow-extraction scenarios requiring a small energy spread, and is of great significance for improving the extracted beam quality and broadening the applications of slow extraction.",
+    "authors": [
+      "C. H. Li",
+      "H. J. Yao",
+      "W. B. Ye",
+      "Y. Xiong",
+      "S. X. Zheng"
+    ],
+    "published": "2026-12-07T09:18:21Z",
+    "updated": "2026-12-07T09:18:21Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2608.11934v3",
+    "url": "https://arxiv.org/abs/2608.11934v3",
+    "pdf_url": "https://arxiv.org/pdf/2608.11934v3.pdf",
+    "title": "State-resolved quantum transport of vortex electrons in accelerators",
+    "abstract": "Vortex electrons carry a quantized orbital angular momentum (OAM) degree of freedom, but whether this internal structure can survive repeated transport through an accelerator lattice remains unclear. Here we formulate a density-matrix theory for periodic round lattices and show that the symmetry-protected quantity is a Lewis-Floquet OAM invariant, rather than the instantaneous kinetic OAM. The classical transfer map lifts to unitary state evolution and Gaussian white-noise field errors generate a Lindblad channel. This framework exposes a sharp separation between visibility and state survival. Dipole jitter displaces the wavepacket, rapidly smearing a vortex signature measured about a fixed origin without altering its recentered internal OAM distribution. Quadrupole fluctuations drive intrinsic OAM leakage, with $Δ\\ell=\\pm2$ at leading order in locally circular optics. For a matched $n=0$ mode initially prepared with $\\ell=+1$ or $\\ell=-1$, illustrative white-noise estimates using IOTA and PETRA~III machine scales give inverse initial fixed-frame fidelity-loss scales of $4.9\\times10^2$ and $3.3$ turns, respectively. The corresponding scales for quadrupole leakage out of the prepared OAM sector are $2.1\\times10^5$ and $2.2\\times10^6$ turns. These estimates quantify the sensitivity of the fixed-frame mode overlap to centroid jitter and of the intrinsic OAM populations to gradient fluctuations.",
+    "authors": [
+      "S. S. Baturin"
+    ],
+    "published": "2026-08-12T11:21:28Z",
+    "updated": "2026-12-07T04:03:09Z",
+    "categories": [
+      "physics.acc-ph",
+      "physics.optics",
+      "quant-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2109.14273v4",
+    "url": "https://arxiv.org/abs/2109.14273v4",
+    "pdf_url": "https://arxiv.org/pdf/2109.14273v4.pdf",
+    "title": "Scale invariance of electrodynamics in radio-frequency linear accelerators",
+    "abstract": "This study discusses the scale transformation of electromagnetic fields and trajectories of ions in radio-frequency linear accelerators. We will obtain a condition for mechanical similarity, where Maxwell equations with source terms and the equation of motion under Lorentz force remain invariant, including space charge fields, while the trajectories of ions are accordingly scaled.",
+    "authors": [
+      "Osamu Kamigaito"
+    ],
+    "published": "2021-09-29T08:38:14Z",
+    "updated": "2026-12-07T01:54:45Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.09827v1",
+    "url": "https://arxiv.org/abs/2612.09827v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.09827v1.pdf",
+    "title": "Spectral-shape detection limits in full-spectrum and region-of-interest Rutherford backscattering channeling analysis",
+    "abstract": "We establish a count-matched framework for conditional spectral-shape detection in Rutherford backscattering spectrometry in channeling geometry (RBS/C), using 15 archival GaAsSb/GaAs scans. After Holm adjustment, 103 of 105 pairwise comparisons reject the shared-shape plug-in multinomial null. A diagnostic fixed-margin comparison yields raw p-values of 0.476 for full-spectrum Jensen-Shannon divergence (JS) and 0.000275 for three regions of interest (ROIs) plus their complement. A synthetic benchmark generates 3,000 power curves and 27,600 rejection-rate estimates; 939 and 910 of 2,400 non-affine curves attain 80% and 90% power, respectively. Directional filters enhance matched-signal detection, whereas full-spectrum omnibus tests detect unseen redistribution and instrument-like deformation. Mixture weighting increases single-ROI detection from 10.2% to 100% in a severely count-imbalanced synthetic case. These results establish signal-dependent sampled detection boundaries, guiding statistical method selection and count-budget planning.",
+    "authors": [
+      "ChienHsu Chen",
+      "Yue-Min Lin",
+      "ChienPing Lee"
+    ],
+    "published": "2026-12-06T15:41:32Z",
+    "updated": "2026-12-06T15:41:32Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.09769v1",
+    "url": "https://arxiv.org/abs/2612.09769v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.09769v1.pdf",
+    "title": "Kaon physics at a next-generation XFEL facility",
+    "abstract": "High intensity, ultrashort pulses of X-rays create a range of new possibilities in physics and applications across the sciences. While the first X-ray free electron laser (XFEL) became operational in 2009, next-generation XFELs offer unique beam properties, for instance ultrashort pulses and ultra-high brightness. A concept for a non-invasive, synergistic, and relatively compact kaon experiment at a next-generation XFEL facility is presented in this paper, potentially offering a groundbreaking new opportunity in particle physics.",
+    "authors": [
+      "Cristina Lazzeroni",
+      "Karim Massri",
+      "Ceyhan Sam",
+      "Jack Sanders"
+    ],
+    "published": "2026-12-06T14:39:50Z",
+    "updated": "2026-12-06T14:39:50Z",
+    "categories": [
+      "hep-ex",
+      "physics.acc-ph"
+    ],
+    "primary_category": "hep-ex"
+  },
+  {
+    "arxiv_id": "2612.08521v1",
+    "url": "https://arxiv.org/abs/2612.08521v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.08521v1.pdf",
+    "title": "$μ$CATALYST 2026 Report: Summer Accelerator Physics Traineeship for Muon Collider Challenges",
+    "abstract": "To address some of the technical challenges behind building a future 10-TeV-scale muon collider, the US Muon Collider Collaboration ran a summer traineeship, sending students from across the US to five DOE national labs for up to 3 months. During these residencies, nine students were funded to work on key parts of the accelerator design, in close collaboration with local lab supervisors, working with lab supervisors on proton bunch compression, pion capture, ionization cooling lattices, RF cavity powering and breakdown, fast-timing beam instrumentation, and beam-beam effects. This report summarizes each project and its results.",
+    "authors": [
+      "Ruaa Alharthy",
+      "Rosalyn Beckwith",
+      "Shek Hong Perseus Chan",
+      "Olivia Clark",
+      "Cici Hanna",
+      "Hannah Isaac",
+      "Sophia Morton",
+      "Prateek Rao",
+      "Caroline Riggall",
+      "Peyton Robertson",
+      "Sridhara Dasu",
+      "Lawrence Lee",
+      "Artur Apresyan",
+      "Niels Bidault",
+      "Stephen Brooks",
+      "Sridhara Dasu",
+      "Ankur Dhar",
+      "Spencer Gessner",
+      "Mike Hedges",
+      "Lawrence Lee",
+      "Tianhuan Luo",
+      "Vasiliy Morozov",
+      "Emilio Nanni",
+      "Dave Neuffer",
+      "Toyoko Orimoto",
+      "Emma Snively",
+      "Christopher Tully",
+      "Katsuya Yonehara"
+    ],
+    "published": "2026-12-05T03:33:38Z",
+    "updated": "2026-12-05T03:33:38Z",
+    "categories": [
+      "physics.acc-ph",
+      "hep-ex"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.08395v1",
+    "url": "https://arxiv.org/abs/2612.08395v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.08395v1.pdf",
+    "title": "Conformal Prediction for Generative Surrogates of Particle Accelerator Beams at FACET-II",
+    "abstract": "Machine learning surrogates for accelerator beams can be useful for beam optimization, virtual diagnostics, and control in situations where full simulation is too slow. A machine learning surrogate may also produce realistic but inaccurate beams, so operators and controllers need uncertainty bounds with guaranteed coverage. We study two conditional normalizing flow surrogates for the FACET-II high-peak-current, two-bunch beam for plasma wakefield acceleration and find that quantiles of the surrogate samples, reflecting fluctuations in the accelerator simulations, cover the simulations only 8 to 42% of the time where they should cover 90%. We apply split conformal prediction, a nonparametric method providing finite-sample coverage guarantees for any model, to estimate calibrated scalar and multivariate prediction bounds for the surrogate samples. For scalar beam parameters and for a ball in the Gaussian base space of the flow that maps to a region covering 95% of the electrons in 6D phase space, the bounds cover 90% of new settings from the calibration distribution. Because the flow molds the ball to the beam, its median volume is 5 (drive) and 2 (witness) times smaller than the volume of a Gaussian ellipsoid with equivalent coverage. We find the bounds identify surrogate failure in strongly compressed bunches, whose slice peak current the surrogate underestimates. When we calibrate bounds separately for each compression regime, the minimum coverage across all regimes increases to 90% from 61%. The bounds can be applied to longitudinal phase-space plots as well, and we demonstrate that 100 to 200 calibration points are sufficient to obtain a coverage within 5 percentage points of the nominal coverage. The method provides a way to estimate calibrated prediction bounds for a trained surrogate model without retraining, giving operators and controllers prediction intervals they can rely on.",
+    "authors": [
+      "Jessie Dong",
+      "Ryan Wu",
+      "Auralee Edelen",
+      "Mykel Kochenderfer"
+    ],
+    "published": "2026-12-04T22:55:33Z",
+    "updated": "2026-12-04T22:55:33Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.08395v1",
+  "url": "https://arxiv.org/abs/2612.08395v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.08395v1.pdf",
+  "title": "Conformal Prediction for Generative Surrogates of Particle Accelerator Beams at FACET-II",
+  "abstract": "Machine learning surrogates for accelerator beams can be useful for beam optimization, virtual diagnostics, and control in situations where full simulation is too slow. A machine learning surrogate may also produce realistic but inaccurate beams, so operators and controllers need uncertainty bounds with guaranteed coverage. We study two conditional normalizing flow surrogates for the FACET-II high-peak-current, two-bunch beam for plasma wakefield acceleration and find that quantiles of the surrogate samples, reflecting fluctuations in the accelerator simulations, cover the simulations only 8 to 42% of the time where they should cover 90%. We apply split conformal prediction, a nonparametric method providing finite-sample coverage guarantees for any model, to estimate calibrated scalar and multivariate prediction bounds for the surrogate samples. For scalar beam parameters and for a ball in the Gaussian base space of the flow that maps to a region covering 95% of the electrons in 6D phase space, the bounds cover 90% of new settings from the calibration distribution. Because the flow molds the ball to the beam, its median volume is 5 (drive) and 2 (witness) times smaller than the volume of a Gaussian ellipsoid with equivalent coverage. We find the bounds identify surrogate failure in strongly compressed bunches, whose slice peak current the surrogate underestimates. When we calibrate bounds separately for each compression regime, the minimum coverage across all regimes increases to 90% from 61%. The bounds can be applied to longitudinal phase-space plots as well, and we demonstrate that 100 to 200 calibration points are sufficient to obtain a coverage within 5 percentage points of the nominal coverage. The method provides a way to estimate calibrated prediction bounds for a trained surrogate model without retraining, giving operators and controllers prediction intervals they can rely on.",
+  "authors": [
+    "Jessie Dong",
+    "Ryan Wu",
+    "Auralee Edelen",
+    "Mykel Kochenderfer"
+  ],
+  "published": "2026-12-04T22:55:33Z",
+  "updated": "2026-12-04T22:55:33Z",
+  "categories": [
+    "physics.acc-ph"
+  ],
+  "primary_category": "physics.acc-ph"
+}
