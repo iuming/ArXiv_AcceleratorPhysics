@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.23844v1",
+  "url": "https://arxiv.org/abs/2612.23844v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.23844v1.pdf",
+  "title": "FMA-guided uncertainty-aware Bayesian optimization for nonlinear dynamics optimization",
+  "abstract": "Nonlinear beam dynamics is a major challenge in low-emittance storage rings, where sextupole fields required for chromaticity correction can limit transverse stability. This study presents an FMA-guided, uncertainty-aware Bayesian optimization (BO) framework for refining an existing storage-ring lattice designed for high-power coherent extreme-ultraviolet (EUV) radiation. Of the 11 sextupole families, two are reserved for chromaticity correction, while the remaining nine serve as optimization variables. The optimization objectives include DA area, the FMA-derived 95.45th-percentile diffusion indicator (D95), and the stable-particle fraction (STABLE), enabling both the extent and dynamical quality of stable motion to be considered. Independent Gaussian-process (GP) models predict the objectives and their uncertainties, which are combined through an upper-confidence-bound acquisition function optimized using warm-start differential evolution. After 50 BO iterations, initial training datasets of 1,025 and 257 points achieve comparable improvements over the baseline. A subsequent extension incorporating the positive-x DA boundary (DA_X) further identifies solutions with substantially enlarged DA_X while maintaining improvements in the other objectives. These results demonstrate the effectiveness of FMA-guided, uncertainty-aware BO in improving the nonlinear beam dynamics of storage ring lattices.",
+  "authors": [
+    "Ruichun Li",
+    "Qinglei Zhang",
+    "Chao Feng"
+  ],
+  "published": "2026-12-15T06:30:09Z",
+  "updated": "2026-12-15T06:30:09Z",
+  "categories": [
+    "physics.acc-ph"
+  ],
+  "primary_category": "physics.acc-ph"
+}
