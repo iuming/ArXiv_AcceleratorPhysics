@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2611.40181v3",
+  "url": "https://arxiv.org/abs/2611.40181v3",
+  "pdf_url": "https://arxiv.org/pdf/2611.40181v3.pdf",
+  "title": "Scalable Solvers for Implicit Eulerian Models of Magnetized Plasmas",
+  "abstract": "This paper describes GPU solvers for the stiff terms of an implicit Eulerian model of magnetized plasmas, the advection along the magnetic field, the field equation and the collisions, in a Kokkos discontinuous Galerkin code for gyrokinetic ions and drift-kinetic electrons in tokamaks. Its mesh extrudes flux-aligned triangles into field-aligned wedges, joined by a mortar that conserves mass exactly; energy is conserved to the integrator's $O(Δt^4)$ per step on circular meshes with a velocity node at $v_\\parallel = 0$. GMRES solves each implicit stage of the advection, preconditioned by a sweep, block Gauss-Seidel in the drift's upwind order. With kinetic electrons at the physical mass ratio, Newton's method solves each stage with the potential, its linear solves preconditioned by the sweep, by a fluid-electron block solved by toroidal modes, and by an inflow transfer across the toroidal subdomains. The solvers are PETSc objects and a batched GPU solver for the Landau collisions, published as verified examples with porting prompts for an LLM code assistant. A closed collision step conserves mass, momentum and energy to rounding and makes the shaped collisional model's step 1.75 times as fast on A100s as its Newton stage. With gyrokinetic ions at $ρ^* = 1/100$, the Cyclone base case's linear growth rate is 1.02 to 1.10 times GYSELA's at $ρ^* = 1/180$ on our canonical equilibrium, and 0.80 to 0.90 times on GYSELA's profiles; the shaped geodesic acoustic mode's frequency and damping agree with our axisymmetric solver's to 0.3%. Weak scaling to 256 NVIDIA A100s and 256 AMD MI250X graphics compute dies (GCDs), a $ρ^*$ ladder of the shaped model to 1,728 GCDs, and strong scaling to 192 GCDs measure the 4D decomposition of the 5D phase space. With fusion alphas born at 3.5 MeV by a charge-neutral source, the stage solves take at most 21 GMRES and 3 Newton iterations.",
+  "authors": [
+    "Mark F. Adams"
+  ],
+  "published": "2026-11-30T00:03:52Z",
+  "updated": "2026-12-16T02:55:26Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

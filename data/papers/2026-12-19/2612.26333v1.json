@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.26333v1",
+  "url": "https://arxiv.org/abs/2612.26333v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.26333v1.pdf",
+  "title": "BO-IVP: A linear initial-value solver for wave dispersion in magnetized plasmas with arbitrary gyrotropic velocity distributions",
+  "abstract": "Determining plasma wave dispersion relations for arbitrary gyrotropic velocity distribution functions (VDFs) without fitting or numerical differentiation remains challenging. To address this issue, we develop BO-IVP, a time-domain solver based on a Lagrangian initial-value formulation of the linearized Vlasov-Maxwell system. At a fixed wavevector, BO-IVP evolves particle displacement and velocity perturbations self-consistently with the electromagnetic fields. The VDFs enter only as weights in velocity-space integrals, so neither VDF fitting nor numerical differentiation is required. Instead of solving the dispersion equation, BO-IVP computes the temporal evolution of electromagnetic fields and plasma moments using an efficient implicit scheme based on a Fourier representation of the gyrophase dependence. Multi-channel Hankel dynamic mode decomposition then extracts the complex frequencies and polarizations of coexisting modes, followed by time-step error correction and numerical and physical consistency checks. To assess the accuracy and applicability of BO-IVP, we perform seven benchmarks covering electrostatic and electromagnetic waves, electron and ion scales, propagation angles from parallel to quasi-perpendicular, and analytic, numerically tabulated, and spacecraft-measured VDFs. BO-IVP identifies both growing and damped modes, and its results agree well with those of existing dispersion solvers. BO-IVP therefore complements existing solvers, particularly for VDFs that are difficult to represent analytically.",
+  "authors": [
+    "Xudong Guo",
+    "Huasheng Xie",
+    "Jinsong Zhao"
+  ],
+  "published": "2026-12-16T10:44:18Z",
+  "updated": "2026-12-16T10:44:18Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.25797v2",
+  "url": "https://arxiv.org/abs/2612.25797v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.25797v2.pdf",
+  "title": "A Physics-Based Reduced-Order Framework for Actuator-Driven Edge-Plasma Response: Particle-Inventory Dynamics and Slow-Manifold Reconstruction",
+  "abstract": "Two-dimensional edge-plasma transport models can couple tens of thousands of variables, making actuator-driven dynamics difficult to interpret and expensive to predict. Building on the identification of an inventory-organized attracting slow manifold, we develop a physics-based predictive reduced-order framework from Jacobian analysis of the complete nonlinear plasma--neutral transport model. UEDGE simulations show how the plasma responds to two experimental controls, gas puffing and heating power. Gas puffing primarily excites one slow mode whose coordinate is the total particle inventory and whose timescale is set by global particle balance. We find nearly the same spatial response per added particle when we vary the prescribed core particle flux or either of two model parameters, the recycling coefficient and pump albedo. Changes in heating power also excite faster modes transverse to this inventory direction, as do changes in the prescribed particle and thermal diffusivities. Time-dependent simulations with sinusoidal actuator modulation, actuator step changes, and switches between steady states confirm the need for transverse corrections. The reduced model is assembled entirely from quantities evaluated at steady states. Jacobian eigenvalues set the modal relaxation rates, the corresponding right eigenvectors specify the full-state response directions, and steady-state sensitivities or neighboring steady states supply the actuator gains. The model therefore predicts full-state dynamics without fitting a library of time-dependent trajectories. We test nonlinear manifold reconstruction, full-state prediction and inverse targeting in the reference configuration. A second configuration with drifts and evolving carbon charge states supports the particle-balance interpretation of the slow mode.",
+  "authors": [
+    "Menglong Zhao",
+    "Xueqiao Xu",
+    "Thomas Rognlien",
+    "Benjamin Dudson",
+    "KyuBeen Kwon",
+    "Ben Zhu",
+    "David Eldon",
+    "Johannes van de Wetering",
+    "Hyungho Lee",
+    "Junghoo Hwang"
+  ],
+  "published": "2026-12-16T03:01:09Z",
+  "updated": "2026-12-17T07:48:19Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}
