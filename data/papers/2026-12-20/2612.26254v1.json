@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.26254v1",
+  "url": "https://arxiv.org/abs/2612.26254v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.26254v1.pdf",
+  "title": "Raytrax: A Python Package for ECRH Ray Tracing Based on JAX",
+  "abstract": "Raytrax is an open-source Python package for simulating electron cyclotron resonance heating (ECRH) of magnetic confinement fusion plasmas in the geometric optics approximation. It solves the ray tracing equations for a cold plasma Hamiltonian that follows a specified launch mode from vacuum through a cutoff or a fold of the dispersion surface, and computes the absorption coefficient along the ray using the fully relativistic dielectric tensor. Raytrax is based on JAX, so the entire calculation, from the interpolation of the magnetic equilibrium to the radial power deposition profile, can be JIT-compiled and differentiated automatically. This makes it possible to compute gradients of the deposition with respect to beam parameters, e.g. for gradient-based optimization of launch positions and angles in stellarator or tokamak design studies. Magnetic configurations can be loaded from VMEC equilibria. We describe the approach and the interface of the code and present a statistical validation against the established ray tracing code Travis for the Wendelstein 7-X (W7-X) stellarator, based on 2000 randomly sampled scenarios, covering ray trajectories as well as absorption at the fundamental and second harmonic in O and X mode.",
+  "authors": [
+    "David M. Straub",
+    "Pavel Aleynikov",
+    "Nikolai Marushchenko",
+    "Philipp Jurašić"
+  ],
+  "published": "2026-12-16T09:54:08Z",
+  "updated": "2026-12-16T09:54:08Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}
