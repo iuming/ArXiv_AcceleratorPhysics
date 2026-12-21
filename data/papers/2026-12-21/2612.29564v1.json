@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.29564v1",
+  "url": "https://arxiv.org/abs/2612.29564v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.29564v1.pdf",
+  "title": "Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector",
+  "abstract": "Soft internal short circuits in lithium-ion cells drain charge slowly and produce little heat, and can stay undetected while the defect grows. In large packs of LiFePO4 4680 cells, a flat open-circuit voltage, nine cells in parallel and few temperature sensors make detection harder. This work uses only standard battery management signals: the 23 group voltages, the current and two temperature sensors of a 207-cell module. A three-dimensional multi-timescale thermal Doyle-Fuller-Newman model of the BYD FC4680 cell resolves the electrode sheet and its tabs and gives the voltage fingerprint and the hotspot of a short at any position; a module twin built on it generates training data for shorts of 0.3 Ohm to 3 kOhm. The detector combines a reference to the module median, a physics-based observer per group and a small two-rate gated recurrent unit. On 512 held-out two-hour scenarios it found all permanent shorts below 3 Ohm (median delay 1.6-4.8 min) and 61% at 3-10 Ohm, with 0.014 false alarms per module-hour; shorts above 10 Ohm were missed, although some produce hotspots of tens of kelvin. On an NXP S32K5 microcontroller with a neural processing unit it takes 0.48 ms per second and found 33 of 69 shorts of 1-10 Ohm on a simulated module, none in a wrong group. With external resistors on a real cell, the response at rest was two to four times larger than in training, and equivalent group shorts of 0.1-11 Ohm at rest and 0.3-1.1 Ohm under load were all found.",
+  "authors": [
+    "Remus Teodorescu",
+    "Nicolai A. Weinreich",
+    "Muhittin Berke Bilgin",
+    "Wenzel Prochazka",
+    "Gergely Simon"
+  ],
+  "published": "2026-12-17T19:19:33Z",
+  "updated": "2026-12-17T19:19:33Z",
+  "categories": [
+    "physics.ins-det",
+    "eess.SY"
+  ],
+  "primary_category": "physics.ins-det"
+}

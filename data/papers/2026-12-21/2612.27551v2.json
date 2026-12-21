@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.27551v2",
+  "url": "https://arxiv.org/abs/2612.27551v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.27551v2.pdf",
+  "title": "A pulsed electron paramagnetic resonance and dynamic nuclear polarization spectrometer with shaped microwave and radiofrequency pulses",
+  "abstract": "We present the open design and implementation of an X-/Q-band pulse EPR/ENDOR/DNP spectrometer based on arbitrary waveform generators (AWGs) for both microwave (MW) and radiofrequency (RF) pulse generation. The dual-AWG architecture enables optimal control of electron and nuclear spins through shaped pulses in arbitrary pulse sequences, method development and state-of-the-art pulse electron paramagnetic resonance (EPR), electron-nuclear double resonance (ENDOR) and dynamic nuclear polarization (DNP) experiments. MW frequency up and downconversion is achieved through sequential single-sideband mixing, from pulse generation and detection at an intermediate-frequency (IF) stage to X band (8.8 - 10.4 GHz) and subsequently to Q band (32.6 - 35.0 GHz). The filtering scheme ensures high signal fidelity (> 50 dB dynamic range) and sensitivity while maintaining >1 GHz instantaneous bandwidth, sufficient for broadband pulse generation and echo detection. Spectrometer performance is characterized through MW frequency-response measurements, spurious-signal analysis, and sensitivity benchmarking against other pulse EPR instruments. The MATLAB-based control software enables automated 2D hyperfine sub-level correlation (HYSCORE) experiments, from initial echo search to HYSCORE acquisition, including automated $τ$ value selection based on 3-pulse electron spin echo envelope modulation (ESEEM) analysis. The non-blocking asynchronous acquisition architecture enables broadband transient detection over time windows of up to 50 $μ$s without data-transfer bottlenecks for single shots down to sub-millisecond repetition times, facilitating efficient echo-train acquisition with up to circa threefold sensitivity enhancement. These demanding experiments are used to study current limitations, as well as to highlight pathways for further performance improvements within this modern spectrometer architecture.",
+  "authors": [
+    "Julian Stropp",
+    "Nino Wili",
+    "Hugo Karas",
+    "Philipp Pestlin",
+    "Andrin Doll",
+    "Niels Chr. Nielsen",
+    "Gunnar Jeschke",
+    "Daniel Klose"
+  ],
+  "published": "2026-12-16T21:31:20Z",
+  "updated": "2026-12-18T10:32:11Z",
+  "categories": [
+    "physics.ins-det",
+    "physics.chem-ph"
+  ],
+  "primary_category": "physics.ins-det"
+}
