@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.31861v1",
+  "url": "https://arxiv.org/abs/2612.31861v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.31861v1.pdf",
+  "title": "The Effect of Numerical Discretization on Dissipation Scales in Ideal Magnetohydrodynamic Turbulence Simulations",
+  "abstract": "Magnetized turbulence is ubiquitous throughout astrophysical and terrestrial plasmas, and yet our understanding of its most basic form, ideal magnetohydrodynamic (MHD) turbulence, remains far from complete. A central challenge lies in characterizing energy transport both within and between kinetic and magnetic reservoirs and across a wide range of physical scales. Large-scale numerical simulations provide an important means of investigating these processes, but the numerical dissipation associated with lower-order methods can limit their ability to resolve the turbulent energy cascade. In this work, we introduce Spartha, an arbitrarily high-order weighted essentially non-oscillatory code for modeling ideal MHD turbulence. We verify the code using standard one-, two-, and three-dimensional hydrodynamic and MHD test problems, demonstrating its accuracy, robustness, and ability to capture complex flow structures. We then study forced, nearly isothermal MHD turbulence in subsonic and nearly incompressible regimes, comparing the high-order Spartha code with AthenaPK, a second-order finite-volume code. Using energy spectra, shell-to-shell transfer functions, and scale-wise energy budgets, we examine how numerical formulation and reconstruction order shape the turbulent energy cascade. We find that higher-order reconstruction extends the energy spectra to smaller spatial scales, shifting the onset of numerical dissipation toward higher wavenumbers and producing a sharper dissipation profile. These results highlight how numerical formulation governs the onset and structure of numerical dissipation, with direct implications for resolving the turbulent energy cascade.",
+  "authors": [
+    "Carolyn Wendeln",
+    "Andrew Christlieb",
+    "Brian W. O'Shea",
+    "Philipp Grete"
+  ],
+  "published": "2026-12-19T02:47:44Z",
+  "updated": "2026-12-19T02:47:44Z",
+  "categories": [
+    "astro-ph.GA",
+    "astro-ph.HE",
+    "astro-ph.SR",
+    "physics.flu-dyn",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "astro-ph.GA"
+}

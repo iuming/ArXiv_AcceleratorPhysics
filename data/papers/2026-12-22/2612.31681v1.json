@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.31681v1",
+  "url": "https://arxiv.org/abs/2612.31681v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.31681v1.pdf",
+  "title": "An STM32-based device to control and process optical and acoustic signals: application to photoacoustic spectroscopy",
+  "abstract": "We describe a photoacoustic instrument in which a single STM32 microcontroller board modulates a diode laser, digitises an optical reference (OPT101 photodiode, 200 kS/s) and reads a digital MEMS microphone (INMP441, I2S, 48 kHz) with a common time base, so that no external lock-in amplifier, function generator or chopper controller is needed. Demodulation, frequency sweeps with an adaptive time constant, calibration and model fitting run in an open-source desktop application. The response of the microphone and cell is calibrated with two thermally thick metals, whose ratio is flat within 0.9 dB and 3 degrees rms from 2 Hz to 3.8 kHz. The normalised signal is stable to 0.025% and its phase to 0.01-0.03 degrees in 1 s at 10-100 Hz, and the signal-to-noise ratio is 50-60 dB between 5 and 300 Hz. Because the same board also drives a mechanical chopper, the instrument can check its own light modulation: the microphone confirms the OPT101 within 1.5% and 1.4 degrees, and the laser driver is flat within 5% up to 1.4 kHz. Thick metals not used in the calibration follow $f^{-n}$ with $n = 0.98-1.03$, thin foils show the thermally thin-thick transition near $α/(πl^2)$, a Pt foil in an open cell shows the change from diffusion to thermoelastic bending in a single sweep, and films of a few minutes of deposition are ordered by their phase.",
+  "authors": [
+    "Lucas Arruda Silva",
+    "Leoncio de Mello",
+    "Gustavo Vinicius Bassi Lukasievicz",
+    "Leandro Silva Herculano",
+    "Luis Carlos Malacarne",
+    "Mauro Luciano Baesso",
+    "Marcio Nakaura",
+    "Marcelo Sandrini",
+    "Marcos Paulo Belançon"
+  ],
+  "published": "2026-12-18T21:38:45Z",
+  "updated": "2026-12-18T21:38:45Z",
+  "categories": [
+    "physics.app-ph",
+    "physics.ins-det",
+    "physics.optics"
+  ],
+  "primary_category": "physics.app-ph"
+}

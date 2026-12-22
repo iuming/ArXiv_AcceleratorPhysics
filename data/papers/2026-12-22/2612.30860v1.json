@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2612.30860v1",
+  "url": "https://arxiv.org/abs/2612.30860v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.30860v1.pdf",
+  "title": "4D cine Fourier ptycho-tomography recovers gigavoxel volumes at camera framerates",
+  "abstract": "Volumetric imaging typically assembles a volume from sequential measurements, and the specimen has to hold still throughout the scan. Here we present cine Fourier ptycho-tomography (cFPT), which recovers gigavoxel refractive-index volumes of living specimens at camera framerates. In cFPT, angle-varied illumination yields one intensity image per angle, and each image records the dynamic at one time point. We model the evolving volumes as dynamic 3D primitives whose positions and shapes vary over time. This representation replaces billions of unknown voxel values by millions of primitive parameters, turning an underdetermined problem into a well-constrained one. It also restores low-spatial-frequency components that conventional voxel-based reconstruction misses. Our exact-phase scattering model gives each slice its exact phase delay at every angle, instead of the usual Born or Rytov approximation. The joint fit over all frames exploits the temporal correlation of specimen dynamics, so each snapshot yields a full volume. We demonstrate cFPT on freely-moving nematodes, bacteriophage-host interactions, dividing embryos, lipid metabolism in yeast, and bacterial biofilms. With cFPT, living specimens no longer have to hold still for volumetric imaging. Each camera frame yields a gigavoxel volume, and the sequence forms a 4D movie.",
+  "authors": [
+    "Qianhao Zhao",
+    "Zhixuan Hong",
+    "Zhongtian Zheng",
+    "Qiong Ma",
+    "Zikun Ma",
+    "Zhenyu Dong",
+    "Nadia Upah",
+    "Daniel Gage",
+    "Ruihai Wang",
+    "Bin Feng",
+    "Maria G. Gervasi",
+    "Qian Wu",
+    "Mary Lipton",
+    "Christopher Anderton",
+    "Arunima Bhattacharjee",
+    "David Brady",
+    "Changhuei Yang",
+    "Guoan Zheng"
+  ],
+  "published": "2026-12-18T14:32:50Z",
+  "updated": "2026-12-18T14:32:50Z",
+  "categories": [
+    "physics.optics",
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.optics"
+}

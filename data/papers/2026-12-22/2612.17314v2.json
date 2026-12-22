@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.17314v2",
+  "url": "https://arxiv.org/abs/2612.17314v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.17314v2.pdf",
+  "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+  "abstract": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerators. Today's implementations store all intermediate simulation states on a so-called tape, whose memory grows linearly with the number of tracking steps, which limits the length and fidelity of simulated beamlines. This work introduces a tape-free adjoint method for particle tracking. With reversible maps, the backward pass recovers each simulation state from the next one by tracking through each element in reverse, and the required memory stays constant in the number of tracking steps. Maps that are also symplectic bound the floating-point round-off error that each backward step adds. The method extends the beam dynamics code ImpactX, with element-wise vector-Jacobian products derived symbolically from its existing high-performance implementation, which supports distributed-memory parallelism on many CPUs and GPUs. For 10M particles and the longest lattice that a tape-based code can compute on one GPU before running out of memory, its memory overhead is already more than 80 times the constant overhead of this method. The forward and backward pass together take only 3.6 times as long as a gradient-free simulation, tested with 200 parameters and independent of their number. In a model of the Integrable Optics Test Accelerator (IOTA) storage ring, the implementation was used to adjust 39 quadrupoles with synthetic errors for integrable motion over 1,000 turns with 1M particles in about 1.5 minutes on four GPUs, where a tape would need multiple TiB of memory. This work also describes how to extend the method to include collective effects with well-known particle-in-cell primitives.",
+  "authors": [
+    "Axel Huebl",
+    "Chad E. Mitchell"
+  ],
+  "published": "2026-12-10T18:56:30Z",
+  "updated": "2026-12-18T19:15:22Z",
+  "categories": [
+    "physics.acc-ph",
+    "cs.LG",
+    "physics.comp-ph"
+  ],
+  "primary_category": "physics.acc-ph"
+}

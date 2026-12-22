@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.33858v1",
+  "url": "https://arxiv.org/abs/2612.33858v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.33858v1.pdf",
+  "title": "Radiographic Material Reconstruction via Geometric Inference and Bayesian Uncertainty Quantification",
+  "abstract": "Interrogating an opaque object with more than one radiographic beam makes it possible to identify the materials inside, not only their shape. This inversion is ill-posed, and the solution often does not carry quantification of uncertainties. We pose this inverse problem as Bayesian inference over a geometric description of the object rather than a dense per-pixel density field. The forward model is polychromatic and corrected for scatter and blur. Adaptive Markov chain Monte Carlo samples the posterior and helps the deterministic optimization find the optimum a blind multistart often misses. We apply the method to a stainless-steel and a polyethylene annulus, each imaged with two X-ray beams and one neutron beam. The study varies the detector resolution, the residual weighting and the beam combination. The Bayesian posterior distribution reveals several features of the problem that the deterministic optimization cannot. For the steel annulus, the data fixes its inner radius but not how air and polyethylene divide the space inside. Neither finer pixels nor more beams break this degeneracy, which follows the material layout and largely disappears for the polyethylene annulus. The neutron adds little to the steel radii but roughly halves the uncertainty on the polyethylene outer radius, while inflating both heights through an unmodeled pedestal. Credible intervals narrow with resolution while the model-data disagreement does not, so model error rather than data amount sets the floor, and further gains likely require a better forward model or improved modeling of model-error uncertainties rather than more measurements.",
+  "authors": [
+    "Joy Mueller",
+    "Peter Lalor",
+    "Logan Somoza",
+    "Curtis Michels",
+    "Benjamin S. McDonald",
+    "Chengkun Huang",
+    "Andrew J. Gilbert",
+    "Khachik Sargsyan"
+  ],
+  "published": "2026-12-21T02:23:58Z",
+  "updated": "2026-12-21T02:23:58Z",
+  "categories": [
+    "physics.ins-det",
+    "physics.data-an",
+    "stat.AP"
+  ],
+  "primary_category": "physics.ins-det"
+}
