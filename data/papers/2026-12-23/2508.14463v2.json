@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2508.14463v2",
+  "url": "https://arxiv.org/abs/2508.14463v2",
+  "pdf_url": "https://arxiv.org/pdf/2508.14463v2.pdf",
+  "title": "Energy-Dependent Response Modelling for Bubble Detectors at Laser-Driven Neutron Sources",
+  "abstract": "Bubble detectors are widely used for integral neutron-yield measurements at laser-driven neutron sources because they are robust against prompt electromagnetic and photon backgrounds. Their response is energy-dependent and use of a fixed response coefficient can bias the yield inferred from bubble counts. We reconstruct the energy-dependent bubble-detector response using a Gaussian-process surrogate and weight it by simulated neutron spectra to obtain an effective response coefficient, $c_\\text{eff}$. Together with corrections for detector sensitivity and measurement temperature, this coefficient is used to infer the neutron yield per unit solid angle from time-integrated bubble counts.   We apply the method to bubble-detector measurements acquired at the DRACO petawatt laser using Cu and LiF converters. Relative to commonly used response approximations, the spectrum-weighted analysis reduces the inferred yield by up to 31%. For the two investigated configurations, the central values obtained with the proposed response model are closer to predictions from a related full-geometry PHITS calculation than values obtained using the selected comparison prescriptions. This agreement constitutes a simulation-based consistency check and not an independent experimental validation of absolute accuracy. We further examine the influence of scattering and secondary neutron production in the DRACO geometry, which can contribute substantially to detector-entering neutron populations. The response model and analysis workflow are provided as open-source code to enable recalculation for other detector types, spectra, and experimental configurations.",
+  "authors": [
+    "Jonas Kohl",
+    "Stefan Scheuren",
+    "Maria Angeles Millán-Callado",
+    "Tim T. Jäger",
+    "Markus Roth",
+    "Christian Rödel",
+    "Aaron Alejo",
+    "Florian Kroll",
+    "Karl Zeil",
+    "Arnd Junghans",
+    "Carlos Guerrero",
+    "Benedikt Schmitz"
+  ],
+  "published": "2025-08-20T06:35:34Z",
+  "updated": "2026-12-21T14:11:31Z",
+  "categories": [
+    "physics.ins-det",
+    "nucl-ex"
+  ],
+  "primary_category": "physics.ins-det"
+}

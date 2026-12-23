@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.35742v1",
+  "url": "https://arxiv.org/abs/2612.35742v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.35742v1.pdf",
+  "title": "Sparse-grid sensitivity analysis and reduced modeling of the GEMX/CST gyrokinetic model for power handling",
+  "abstract": "Predicting the divertor heat-flux falloff length, $λ_q$, is central to assessing power handling in tokamaks. We investigate how uncertainties in blob dynamics and background fields affect predictions of $λ_q$ using GEMX/CST, a computationally efficient gyrokinetic particle model of scrape-off-layer transport that combines an analytical blob model with equilibrium electric fields and temperature profiles from SOLPS-ITER. We employ sensitivity-driven dimension-adaptive sparse grids to perform forward uncertainty quantification and global sensitivity analysis with respect to five uncertain inputs: blob amplitude, blob width, blob propagation distance, magnetic-field strength, and radial electric-field strength. Our results reveal that blob amplitude, blob propagation distance, and magnetic-field strength dominate the variability of $λ_q$, whereas the background radial electric field has little influence. Both the propagated uncertainty and the sensitivity structure are largely preserved across the ion sourcing methods considered. We further reuse the sparse grid evaluations to construct compact, interpretable regression models for $λ_q$. Among these, a log-quadratic model provides accurate predictions both within and beyond the training domain, even when all three blob parameters simultaneously exceed their upper training bounds. To assess the potential for further improvements in predictive accuracy, we construct bi-fidelity models by augmenting each regression model with a multiplicative Gaussian process correction. Overall, our results demonstrate that adaptive sparse grids can simultaneously support uncertainty quantification and global sensitivity analysis while providing the training data for predictive reduced models.",
+  "authors": [
+    "Calder Haubrich",
+    "Ionuţ-Gabriel Farcaş",
+    "Zhichen Feng",
+    "James Myra",
+    "Yang Chen",
+    "Scott Parker"
+  ],
+  "published": "2026-12-21T19:48:22Z",
+  "updated": "2026-12-21T19:48:22Z",
+  "categories": [
+    "physics.plasm-ph",
+    "math.NA"
+  ],
+  "primary_category": "physics.plasm-ph"
+}

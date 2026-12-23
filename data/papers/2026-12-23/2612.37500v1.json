@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.37500v1",
+  "url": "https://arxiv.org/abs/2612.37500v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.37500v1.pdf",
+  "title": "Numerical accuracy and GPU acceleration in multi-slice strong-strong beam-beam simulations",
+  "abstract": "Beam-beam interactions are a major factor limiting luminosity in circular colliders. Strong-strong simulations capture the self-consistent evolution of both beams, but reliable long-term simulations require control of numerical errors and computational cost. We present Octopus, a GPU-accelerated framework for six-dimensional, multi-slice beam-beam tracking. Its AI-assisted development combined field-error analysis, independent physics checks, and iterative GPU optimization. Four complementary transverse field solvers--soft-Gaussian, particle-in-cell (PIC), Gaussian-subtracted PIC, and spectral -- enable systematic comparisons of field accuracy within a common tracking framework. Numerical checks reveal a mesh-induced discontinuity in the beam-beam kick at slice boundaries, which a shared transverse mesh removes. A wavefront collision schedule executes independent slice interactions concurrently while preserving each slice's encounter order. Benchmarks of the production PIC solver agree with analytical predictions and an established beam-beam simulation code (BeamBeam3D) when Green-function caching disabled. For an Electron-Ion Collider production workload on one NVIDIA A100 GPU, the wavefront schedule runs 3.6 times faster than sequential slice-pair execution and 3.5 times faster than BeamBeam3D on a 128-core CPU node. This significant improvement in computational speed makes systematic parameter design studies for next-generation colliders, such as the EIC, far more accessible.",
+  "authors": [
+    "Derong Xu",
+    "Yi-Kai Kan",
+    "Demin Zhou",
+    "Ji Qiang"
+  ],
+  "published": "2026-12-22T17:13:09Z",
+  "updated": "2026-12-22T17:13:09Z",
+  "categories": [
+    "physics.acc-ph"
+  ],
+  "primary_category": "physics.acc-ph"
+}

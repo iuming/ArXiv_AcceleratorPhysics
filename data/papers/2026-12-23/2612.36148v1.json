@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.36148v1",
+  "url": "https://arxiv.org/abs/2612.36148v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.36148v1.pdf",
+  "title": "Conservative Time Dependent Bases for Legendre representation of the Vlasov-Poisson system",
+  "abstract": "Numerical solutions of plasma kinetic equations, such as the six-dimensional Vlasov--Maxwell system, are fundamentally limited by the high dimensionality of phase space and the large separation of dynamically active scales characteristic of most systems of interest. Reduced-order models (ROMs) built on time-dependent low-rank bases offer a viable path, but standard low-rank integrators do not conserve mass, momentum, and energy. Here, we develop a conservative low-rank ROM for the Vlasov--Poisson system discretized with a Legendre spectral method in velocity and a Fourier spectral method in space. Following the Conservative Time Dependent Bases (CTDB) framework, the first three Legendre coefficients, which carry density, momentum, and energy, are split from the expansion and evolved exactly, while the remaining kinetic modes are approximated by a low-rank factorization whose spatial and velocity bases adapt to the dynamics without an offline training step. We show that the conserved quantities are independent of how the higher modes are approximated, so that particle number and momentum are conserved to machine precision and energy to the accuracy of the time integrator, and that the ROM inherits the $L^2$ balance of the full-order Legendre method. Model verification on several test problems is presented.",
+  "authors": [
+    "Yi Han Toh",
+    "Matthew Golden",
+    "Andrew Kitterman",
+    "Vadim Roytershteyn",
+    "Gian Luca Delzanno"
+  ],
+  "published": "2026-12-22T02:33:50Z",
+  "updated": "2026-12-22T02:33:50Z",
+  "categories": [
+    "math.NA",
+    "physics.comp-ph",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "math.NA"
+}

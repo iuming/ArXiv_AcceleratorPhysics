@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.36842v1",
+  "url": "https://arxiv.org/abs/2612.36842v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.36842v1.pdf",
+  "title": "Dynamical Low-Rank Approximation of the Non-Linear Vlasov-Poisson-Fokker-Planck Equation for Weakly Collisional Plasmas",
+  "abstract": "High-dimensional problems have system sizes that increase exponentially with increasing resolution, such that resolutions in practical applications give rise to systems with exorbitant storage costs. An example of such a system is that of a collisional plasma described by the kinetic, non-linear Vlasov-Poisson-Fokker-Planck (VPFP) equation in the Rosenbluth form, where the phase space consists of position and velocity. Given $N_x$ and $N_v$ degrees of freedom along each of the $d_{\\mathbf{x}}$ and $d_{\\mathbf{v}}$ dimensions in position and velocity, respectively, the highest computational cost in solving the VPFP equation is due to evaluating the collision term, which is expressed as a convolution in velocity space, growing as $\\mathcal{O}(N_x^{d_{\\mathbf{x}}}N_v^{2d_{\\mathbf{v}}})$ for a naive evaluation. We solve the 3D3V VPFP equation ($d_{\\mathbf{x}} = d_{\\mathbf{v}} = 3$) using dynamical low-rank approximation (DLRA), where the starting high-dimensional problem is projected into several lower-dimensional problems, the size of each of which is subject to the system rank $r$. These lower-dimensional problems can then be solved using standard methods. Several aspects are addressed to ensure the scalability of our method. For example, the Rosenbluth form of the collision term admits efficient evaluation via solving auxiliary Poisson equations in velocity space. Moreover, local basis functions are employed in velocity space, allowing for sparse tensor calculations, where the number of non-zero elements is a function of the parameter $k$. Our scheme reduces the computational bottleneck to $\\mathcal{O}(N_v^{d_{\\mathbf{v}}}(r^3 + k^{d_{\\mathbf{v}}} r^2) + N_x^{d_{\\mathbf{x}}} r^3)$, where $k,r \\ll \\min\\{N_x^{d_{\\mathbf{x}}},N_v^{d_{\\mathbf{v}}}\\}$, and can be applied to problems with general boundary conditions. We conclude with numerical experiments for benchmarks in plasma physics.",
+  "authors": [
+    "Omar Malik",
+    "Katharina Kormann"
+  ],
+  "published": "2026-12-22T11:39:18Z",
+  "updated": "2026-12-22T11:39:18Z",
+  "categories": [
+    "math.NA",
+    "physics.plasm-ph"
+  ],
+  "primary_category": "math.NA"
+}

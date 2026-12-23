@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.35024v1",
+  "url": "https://arxiv.org/abs/2612.35024v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.35024v1.pdf",
+  "title": "Bootstrap Neural PDE Solvers for Efficient Simulation of Magnetically Confined Plasmas",
+  "abstract": "In magnetic-confinement fusion, predicting turbulent, high-dimensional kinetic behavior of plasma is central to both device operation and physics research. Yet, traditional numerical simulation is prohibitively costly here. Neural surrogates could have accelerated these predictions, but that cost leaves them data-starved. Physics-informed neural operators offer a data-free alternative, with the governing equation providing the training signal. However, equation supervision alone does not yield physically consistent input fields, forcing a trade-off between capacity and distribution shift in long-horizon evolution. To make neural operators practical for plasma simulation, we introduce a bootstrap training framework. It combines a flow-based generative model with a self-evolving mechanism to generate training fields, with the equation residual providing supervision. This eliminates the need for costly paired data while still controlling distribution shift by training on diverse, physically consistent fields. Across four plasma-modeling problems spanning different neural architectures, bootstrap training achieves a better trade-off between training cost and prediction error. Notably, it is the first to train a neural surrogate without data for a five-dimensional gyrokinetic simulation, opening new opportunities for fusion-plasma simulation and beyond.",
+  "authors": [
+    "Ruiqi Feng",
+    "Xinan Dai",
+    "Tao Zhang",
+    "Hanxiao Zhang",
+    "Zhengxiong Wang",
+    "Feng Xu",
+    "Tailin Wu"
+  ],
+  "published": "2026-12-21T15:31:33Z",
+  "updated": "2026-12-21T15:31:33Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}
