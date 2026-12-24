@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2612.34827v1",
+  "url": "https://arxiv.org/abs/2612.34827v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.34827v1.pdf",
+  "title": "Joint calibration of a dual-chain FPGA TDC for the BESIII fast luminosity monitor",
+  "abstract": "The proposed BESIII fast luminosity monitor uses pulse width to correct for time walk in the readout of LYSO crystals coupled to silicon photomultipliers. The time-to-digital converter (TDC) in the back-end FPGA measures each pulse edge with two delay lines. Switching between the lines near a clock-region boundary can skip a time code even when both lines cover all 128 codes. We derive a lower bound on the code width for circular midpoint readout at fixed alignment and jointly calibrate the two lines to account for midpoint rounding. For uniform input phase and zero relative delay, the static RMS error reconstructed from code-density measurements is 11.243 ps with the deployed algorithm. Midpoint readout gives 8.304 ps with independent calibration and 8.114 ps with joint calibration. In a double-pulse test, joint calibration changed only 1.7% of the timestamps and reduced the standard deviation of single-edge residuals against a fitted reference by 0.026 ps. A 24.4 ps offset between even and odd coarse counts accounted for a third of the residual variance. In a separate run, offline calibration of the raw address sum by coarse-count parity reduced the residual standard deviation from 24.983 to 21.010 ps for timestamps stored in 50 ps steps.",
+  "authors": [
+    "Sheng Dong"
+  ],
+  "published": "2026-12-21T13:58:56Z",
+  "updated": "2026-12-21T13:58:56Z",
+  "categories": [
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.ins-det"
+}

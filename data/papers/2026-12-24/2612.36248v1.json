@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.36248v1",
+  "url": "https://arxiv.org/abs/2612.36248v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.36248v1.pdf",
+  "title": "Rapid Detector Characterization Using a Sparsely Connected Neural Network Based on Full-Energy Peak Efficiency Responses",
+  "abstract": "Full-energy peak efficiency (FEPE) is a key quantity in gamma-ray spectrometry. Simulation offers a convenient way to determine FEPE in different measurement scenarios, and requires a geometrical model that reproduces the actual detector response. Experimental calibration results can be used to establish or refine it. However, operators must repeatedly adjust parameters manually and use these values in particle transport simulations until agreement with the measurements.To simplify this computationally intensive and time-consuming process, we developed a sparsely connected neural network based on physical priors. The network takes the fixed geometrical parameters and experimental FEPE values of a single-ended coaxial high-purity germanium (HPGe) detector as inputs and determines its crystal length, crystal radius, and dead-layer thickness. To generate the training set, we sampled parameter values around those of 20 in-service detectors and obtained the corresponding FEPE values through Monte Carlo simulations. We designed problem-specific penalty terms and used them to train the network.For 13 detectors with experimental calibration data, the FEPE values simulated using the key parameters predicted by the trained network agreed with the measurements. The absolute relative difference between simulated and experimental FEPE values exceeded 10% for only 2 of the 130 detector-energy pairs. This indicates that the network can accurately predict the key geometrical parameters from experimental data.This framework can be extended to detectors of various types and geometries. It provides a simple and accurate way to apply experimental calibration results to particle transport simulations and to characterize key geometrical parameters with high precision from those results.",
+  "authors": [
+    "Kainan Zhang",
+    "Zhen Wu",
+    "Pengwen Su",
+    "Hui Zhang",
+    "Rui Qiu",
+    "Junli Li"
+  ],
+  "published": "2026-12-22T04:20:28Z",
+  "updated": "2026-12-22T04:20:28Z",
+  "categories": [
+    "physics.ins-det"
+  ],
+  "primary_category": "physics.ins-det"
+}
