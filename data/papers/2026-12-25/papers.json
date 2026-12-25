@@ -1,0 +1,1019 @@
+[
+  {
+    "arxiv_id": "2612.41377v1",
+    "url": "https://arxiv.org/abs/2612.41377v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41377v1.pdf",
+    "title": "GUINEA-PIG X: GPU-Accelerated Beam-Beam Simulation for Future Colliders",
+    "abstract": "Accurate beam-beam simulations are essential for predicting the luminosity and beam-induced backgrounds of future lepton colliders, yet they are often accompanied by long runtimes, which limit the ability to obtain high-statistics simulations. In this work, we present GUINEA-PIG X (GPX), a GPU implementation of the GUINEA-PIG Particle-In-Cell (PIC) program. GPX maintains the same physics model as GUINEA-PIG, while porting most simulation processes to the GPU. We validate GPX against GUINEA-PIG for a variety of collider scenarios and find that it reproduces the physics results of GUINEA-PIG with the same accuracy, while reducing simulation time by two orders of magnitude.",
+    "authors": [
+      "Dimitrios Ntounis",
+      "Caterina Vernieri",
+      "Daniel Schulte"
+    ],
+    "published": "2026-12-24T18:26:59Z",
+    "updated": "2026-12-24T18:26:59Z",
+    "categories": [
+      "physics.acc-ph",
+      "hep-ex"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.40844v1",
+    "url": "https://arxiv.org/abs/2612.40844v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.40844v1.pdf",
+    "title": "Reverse-mode gradients of particle simulations with discrete random events and a shared field: beam-beam collisions and an agent-based epidemic",
+    "abstract": "Particle simulations combine continuous dynamics, discrete random events and a field made by the particles. Automatic differentiation holds each event at its sampled outcome; replacing events by expectations changes the model. In the proposed first-order reverse-mode estimator each particle carries a phantom with one event inverted, and a coupling term, a zero-valued density added before the field computation, carries the events' effect on other particles; the estimator's cost does not grow with the number of parameters. In a beam--beam simulation at seven published linear-collider designs its gradient of the conditioned peak luminosity agrees with central differences to 0.31\\% of the norm, where automatic differentiation and the expected-value program are up to 35\\% and 58\\% off and the smoothed derivative of stochastic automatic differentiation and straight-through, applied to each emission of the unmodified program, are biased. In an agent-based epidemic, where the coupling term is 86--93\\% of the gradient, it agrees with central differences on the attack rate at $10^4$ and $10^5$ agents except near the threshold at $10^4$ (2.06\\% off). On the peak luminosity its error at equal time is 55\\% (95\\% interval 40--74\\%) of that of central differences with 22 parameters and 38\\% (27--53\\%) with 64, and on the epidemic's attack rate 10\\% with 64, reaching equal accuracy in a fraction of the time. On the epidemic the smoothed derivative, not found biased there, is cheaper still.",
+    "authors": [
+      "Yiğitali Karaca"
+    ],
+    "published": "2026-12-24T11:52:12Z",
+    "updated": "2026-12-24T11:52:12Z",
+    "categories": [
+      "physics.comp-ph",
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.comp-ph"
+  },
+  {
+    "arxiv_id": "2612.40777v1",
+    "url": "https://arxiv.org/abs/2612.40777v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.40777v1.pdf",
+    "title": "Returning European XFEL to user operation after the 2025 long shutdown",
+    "abstract": "Following the long installation and maintenance period in the second half of 2025, the European XFEL accelerator complex was successfully recommissioned and returned to user operation. During the shutdown, numerous modifications and upgrades were implemented across the accelerator and associated infrastructure, including improvements to the cryogenic system, the injector and the undulator beamlines, to name just a few. The restart phase required coordinated recommissioning and optimization efforts to restore stable operation of the new electron source, the superconducting linac and the FEL beamlines. Despite the large number of hardware and software changes introduced during the shutdown, the facility successfully recovered its previous performance. In several operational aspects, FEL performance already exceeded the levels achieved before the shutdown. This contribution summarizes the major facility modifications performed during shutdown, the recommissioning strategy, the challenges encountered during startup, and the operational performance achieved during the first months after restart.",
+    "authors": [
+      "Matthias Scholz",
+      "Winfried Decking"
+    ],
+    "published": "2026-12-24T11:06:58Z",
+    "updated": "2026-12-24T11:06:58Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2607.24214v2",
+    "url": "https://arxiv.org/abs/2607.24214v2",
+    "pdf_url": "https://arxiv.org/pdf/2607.24214v2.pdf",
+    "title": "Modeling ultrarelativistic streaming plasma instabilities under the quasistatic approximation",
+    "abstract": "Plasma streaming instabilities excited by relativistic charged particle beams play a pivotal role in astrophysical and laboratory environments. Their numerical study, however, is challenged by the disparity in spatiotemporal scales between the background plasma and beam particles, which can differ by several orders of magnitude for tenuous, ultrarelativistic beams. Here, we exploit the quasistatic approximation (QSA) to develop a new theoretical framework capable of capturing the full unstable spectrum in the spatiotemporal regime relevant for beams that continuously encounter unperturbed plasma at their leading edge. Within this linear, fully electromagnetic model, we uncover a previously unreported spatiotemporal evolution of the current filamentation instability and elucidate its interplay with the oblique two-stream instability, predicting the dominance of filamentation in the vicinity of the beam front. The good agreement between theory, kinetic particle-in-cell (PIC) simulations, and QSA-based PIC simulations validates the robustness of the approach. By pushing QSA-based PIC simulations to extremely dilute electron-positron beams, such as those found in blazar jets, we demonstrate their unique ability to capture the rich nonlinear dynamics of streaming instabilities in parameter regimes previously inaccessible to kinetic simulations.",
+    "authors": [
+      "P. San Miguel Claveria",
+      "Q. Labro",
+      "X. Davoine",
+      "A. Matheron",
+      "M. Tamburini",
+      "S. Corde",
+      "L. Gremillet",
+      "F. Fiuza"
+    ],
+    "published": "2026-07-27T09:47:06Z",
+    "updated": "2026-12-24T10:10:35Z",
+    "categories": [
+      "physics.plasm-ph",
+      "astro-ph.HE"
+    ],
+    "primary_category": "physics.plasm-ph",
+    "doi": "10.1103/6v3g-18gz"
+  },
+  {
+    "arxiv_id": "2607.24234v2",
+    "url": "https://arxiv.org/abs/2607.24234v2",
+    "pdf_url": "https://arxiv.org/pdf/2607.24234v2.pdf",
+    "title": "Quasistatic modeling of ultrarelativistic beam-plasma instabilities",
+    "abstract": "Relativistic particle beams propagating through dense plasmas are susceptible to streaming instabilities governing the system dynamics in astrophysical and laboratory settings. For an unmagnetized, collisionless plasma pervaded by a dilute, cold relativistic beam, the dominant instabilities are the quasielectrostatic oblique two-stream (OTSI) and the magnetic current filamentation instability (CFI). While their properties have been studied for decades, most treatments assume unbounded, uniform systems, predicting purely temporal instability growth independent of position along the beam. This is questionable for realistic configurations where a bounded beam continuously encounters fresh plasma, causing instabilities to grow spatiotemporally and, for short beams, at a much slower rate. Although spatiotemporal treatments date to the 1960s, the spatiotemporal regimes of OTSI and CFI have only recently been addressed, and existing models are restricted to a single instability class, precluding description of their interplay. Here we present a unified, fully electromagnetic model for the spatiotemporal evolution of these modes in a bounded beam, leveraging the quasistatic approximation to decouple the slow beam dynamics from the fast plasma response. Without invoking the slowly varying envelope approximation (SVEA), our model tracks dominant modes across all spatial scales including the beam front. Where standard theory predicts temporal OTSI dominance, we find that a previously unreported spatiotemporal CFI prevails near the front---where the SVEA fails---superseded by OTSI further back. We further show that the model captures the self-modulation and hosing instabilities in long, narrow beams, highlighting the fundamental connection between longitudinal and transverse modes. Comparisons with particle-in-cell simulations confirm the validity of the quasistatic approach.",
+    "authors": [
+      "P. San Miguel Claveria",
+      "L. Gremillet",
+      "X. Davoine",
+      "Q. Labro",
+      "A. Matheron",
+      "M. Tamburini",
+      "F. Fiuza",
+      "S. Corde"
+    ],
+    "published": "2026-07-27T10:12:22Z",
+    "updated": "2026-12-24T10:05:28Z",
+    "categories": [
+      "physics.plasm-ph",
+      "astro-ph.HE",
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.plasm-ph",
+    "doi": "10.1103/yp1k-gjh9"
+  },
+  {
+    "arxiv_id": "2612.34603v2",
+    "url": "https://arxiv.org/abs/2612.34603v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.34603v2.pdf",
+    "title": "Simulations of ICRF fast-wave propagation in GTC using fully kinetic ion and reduced two-fluid models",
+    "abstract": "Ion cyclotron resonance heating (ICRF) requires an accurate description of wave propagation, mode conversion, and resonant wave-particle interactions. Here, we develop an antenna-driven, time-domain module in the GTC, based on a reduced GeFi formulation with massless cold-fluid electrons and either fully kinetic ions (FKIs) or cold-fluid ions. The module is benchmarked against analytical fast-wave dispersion relations in a cylindrical configuration. The reported deviations are generally within 5% for perpendicular propagation and within 10% for the finite-parallel-wavenumber cases examined. The module also reproduces an inward-propagating wave pattern in an EAST equilibrium. A preliminary W7-X calculation reveals limitations associated with the available propagation domain and numerical boundary treatment. These results establish a basis for future investigations of ICRF mode conversion and nonlinear ion dynamics.",
+    "authors": [
+      "Beining Chen",
+      "Ziyu Wang",
+      "Jian Bao",
+      "Kseniia Kubareva",
+      "Yangyang Yu",
+      "Haotian Chen",
+      "Meng Chit Ho",
+      "Junzhe Liu",
+      "Luoxi Zeng",
+      "Andong Xu",
+      "Wei Zhang",
+      "Xinjun Zhang",
+      "Tieshuan Fan",
+      "Baonian Wan",
+      "Zhihong Lin",
+      "Chang Liu"
+    ],
+    "published": "2026-12-21T11:52:10Z",
+    "updated": "2026-12-24T09:34:20Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2605.25580v2",
+    "url": "https://arxiv.org/abs/2605.25580v2",
+    "pdf_url": "https://arxiv.org/pdf/2605.25580v2.pdf",
+    "title": "Quantitative Evaluation of a Hybrid Target for Ultraslow-Muon Production in $μ$TRISTAN",
+    "abstract": "We present the first quantitative evaluation of the hybrid target concept proposed in $μ$TRISTAN. The $μ$TRISTAN project is a positive-muon collider concept based on the ultraslow-muon production technique, in which thermal muonium emitted from a material surface is subsequently laser-ionized. The hybrid target consists of a pion production target and a surrounding pion- and muon-stopping target that also serves as a muonium-production target. In this paper, Monte Carlo simulations of the hybrid target are performed to evaluate the yield of positive muons stopped near the tungsten surface, where they can contribute to muonium emission. The ultraslow-muon yield at the hybrid target before extraction is estimated to reach the 10$^{-3}$ level per p--Li nuclear collision, assuming unit muon-to-muonium conversion efficiency, for a characteristic target size of approximately $10~\\mathrm{m}\\times3~\\mathrm{m}\\times5~\\mathrm{m}$. This study provides a quantitative benchmark for hybrid-target design toward an intense ultraslow-muon source.",
+    "authors": [
+      "Yasuhito Sakaki",
+      "Shusei Kamioka",
+      "Mitsuhiro Yoshida"
+    ],
+    "published": "2026-05-25T08:32:06Z",
+    "updated": "2026-12-24T07:50:12Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph",
+    "doi": "10.1103/xvmj-bbkr"
+  },
+  {
+    "arxiv_id": "2612.40378v1",
+    "url": "https://arxiv.org/abs/2612.40378v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.40378v1.pdf",
+    "title": "Particle Accelerator Scattering Calculations Through a Location-of-Loss Surrogate Model",
+    "abstract": "Calculation of scattering losses, particularly Touschek scattering and Coulomb and Bremsstrahlung residual gas scattering, is important to the design of particle accelerators. Conventional methods tend to be expensive, however, limiting their use as a design tool or in the control room. In this work, we introduce a \"location-of-loss\" surrogate model to replace the expensive particle tracking step in scattering calculations. Taking the Linac Coherent Light Source II (LCLS-II) as a test system, we explore architecture and dataset sampling choices that produce models with <1 m accuracy for longitudinally scattered particles and <10 m accuracy for transversely scattered particles. The models were used to compute the deposition rate of scattered particles, which compared well against conventional calculations. Time spent computing location of loss per point of origination went from >10 s to 1 ms for longitudinal scattering and from >10 s to <10 ms for transverse scattering. These results unlock a new performance regime for scattering calculations, allowing them to be computed in seconds instead of hours and bringing particle loss calculations to the control room and to interactive design.",
+    "authors": [
+      "Christopher M. Pierce"
+    ],
+    "published": "2026-12-24T05:54:30Z",
+    "updated": "2026-12-24T05:54:30Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.40280v1",
+    "url": "https://arxiv.org/abs/2612.40280v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.40280v1.pdf",
+    "title": "One quantum contact law unifies lattice and plasma fusion",
+    "abstract": "Nuclear fusion rates in cold bound matter - pycnonuclear stellar crystals, diatomic molecules and muonic ions - and thermonuclear reactivities in hot plasmas have long been formulated in separate variables, leaving sub-kiloelectronvolt reaction plateaus and unloading bursts in driven metal lattices without an agreed standard quantum-mechanical baseline. Here we show that equating the $s$-wave quantum scattering cross section to the low-energy Gamow form cancels the $1/E$ de Broglie flux factor identically, isolating an invariant dimensionless short-range nuclear contact strength $P_S(0) = 2μS(0)/(π\\hbar^2)$ ($0.168$ for $d+d$) and leaving only attempt frequency $ν_{\\mathrm{att}}$ and barrier action $τ$ to vary: $Λ= ν_{\\mathrm{att}} P_S(0) \\mathrm{e}^{-τ}$. This exact partial-wave law collapses 168 orders of magnitude of barrier-suppressed rates onto one parameter-free curve, matches the exact constant-$S(0)$ Maxwellian integral within 0.14% up to 10 keV, unifies five canonical fusion fuels (1-1,000 keV) via Wigner-Eisenbud $R$-matrix unitarity, and bounds fractional-Laplacian tunnelling to $|μ_L - 2| \\le 0.02$. We show that this unified law quantitatively bounds recent metal-deuteride observations within standard quantum mechanics and resolves Schwinger's famous lattice-fusion paradox.",
+    "authors": [
+      "M. C. Levy"
+    ],
+    "published": "2026-12-24T04:13:04Z",
+    "updated": "2026-12-24T04:13:04Z",
+    "categories": [
+      "physics.plasm-ph",
+      "cond-mat.mtrl-sci",
+      "nucl-th"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2508.07500v5",
+    "url": "https://arxiv.org/abs/2508.07500v5",
+    "pdf_url": "https://arxiv.org/pdf/2508.07500v5.pdf",
+    "title": "Ionization rate vs. laser intensity determined from ion count vs. peak intensity due to neutral gas exposure to an 800 nm ultrashort pulsed laser",
+    "abstract": "The optical cycle-averaged ionization rate of Ar, O$_2$, and N$_2$ vs. local instantaneous laser intensity $I$ for linear polarized 800 nm light is determined up to approx. 300 TW/cm$^2$ by numerically inverting published time-of-flight ion spectrometer data. The published Ar$^+$ collection efficiency of the microchannel plate (MCP) at the end of the spectrometer and its $I_0$ scale are recalibrated by fitting it to its high $I_0$ solution. The relative collection efficiencies of the other species are determined by published MCP cathode data. Results for O$_2$ are consistent with a reevaluation of published data used to determine its cross section $σ_8$ in the multiphoton (low $I$) regime.",
+    "authors": [
+      "Edward L. Ruden"
+    ],
+    "published": "2025-08-10T22:26:18Z",
+    "updated": "2026-12-24T02:09:06Z",
+    "categories": [
+      "physics.atom-ph",
+      "physics.optics",
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.atom-ph"
+  },
+  {
+    "arxiv_id": "2602.15041v2",
+    "url": "https://arxiv.org/abs/2602.15041v2",
+    "pdf_url": "https://arxiv.org/pdf/2602.15041v2.pdf",
+    "title": "VR-PIC: An entropic variance-reduction method for particle-in-cell solutions of the Vlasov-Poisson equation",
+    "abstract": "We extend the recently developed entropic and conservative variance reduction framework [M. Sadr, N. G. Hadjiconstantinou, A variance-reduced direct Monte Carlo simulation method for solving the Boltzmann equation over a wide range of rarefaction, Journal of Computational Physics 472 (2023) 111677.] to the particle-in-cell (PIC) method of solving Vlasov-Poisson equation. We show that a zeroth-order approximation that freezes the importance weights during the velocity-space kick is stable at the expense of introducing bias. Then, we propose a correction for the weight distribution using maximum cross-entropy formulation to ensure conservation laws while minimizing the introduced bias. In several test cases including Sod's shock tube and Landau damping we show that the proposed method maintains the substantial speed-up of variance reduction method compared to the PIC simulations in the low signal regime with minimal changes to the simulation code.",
+    "authors": [
+      "Victor Windhab",
+      "Andreas Adelmann",
+      "Mohsen Sadr"
+    ],
+    "published": "2026-02-04T10:50:36Z",
+    "updated": "2026-12-23T21:30:46Z",
+    "categories": [
+      "physics.comp-ph",
+      "physics.plasm-ph",
+      "stat.CO"
+    ],
+    "primary_category": "physics.comp-ph"
+  },
+  {
+    "arxiv_id": "2612.39968v1",
+    "url": "https://arxiv.org/abs/2612.39968v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39968v1.pdf",
+    "title": "Sub-Grid Integration of Narrow Edge Current Profiles for Free-Boundary Tokamak Equilibrium Calculations",
+    "abstract": "Narrow current profile features in the plasma edge associated with H-mode pedestals pose a challenge for free-boundary tokamak equilibrium solvers operating on Cartesian grids. Barycentric evaluation of the toroidal current density or simple quadrature rules can lead to convergence problems and a dependence of the predicted dynamic plasma response on grid alignment. Traditionally, these cases require finer grids or adaptive refinement, often at the cost of computational speed. Exploiting the spatial smoothness of the poloidal flux, we present a sub-grid profile integration method to accurately account for sharp features in plasma profiles. We show that while cell-wise integration of the toroidal current density significantly improves solver performance and handling of non-zero edge currents, the resulting dynamic plasma response can remain sensitive to the position of the plasma relative to the computational grid. To address this, we additionally introduce a cloud-in-cell formulation that preserves the first-order spatial moments of the current distribution. Both methods are implemented in the MEQ equilibrium code suite. We demonstrate reduced grid sensitivity of vertical instability growth rate predictions for a synthetic TCV plasma and illustrate the impact of localized edge currents on the plasma boundary in ITER-like equilibria.",
+    "authors": [
+      "Cosmas Heiß",
+      "Francesco Carpanese",
+      "Antoine Merle"
+    ],
+    "published": "2026-12-23T21:03:50Z",
+    "updated": "2026-12-23T21:03:50Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2612.39495v1",
+    "url": "https://arxiv.org/abs/2612.39495v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39495v1.pdf",
+    "title": "Material parameters governing flux expulsion in niobium SRF cavities: Insights from a low RRR cavity",
+    "abstract": "Superconducting radio-frequency (SRF) cavities are critical components of particle accelerators whose performance relies, in part, on their ability to expel magnetic flux during the superconducting transition. Flux expulsion can be enhanced through high-temperature annealing, although the required temperature depends on the material. In this study, we investigate a cavity with a low residual resistance ratio (RRR), whose poor flux expulsion persists after 1000 $^{\\circ}$C annealing, a treatment shown to improve expulsion in high RRR niobium. By coupling RF measurements with materials characterization performed on samples made from the same sheet, we identify material parameters governing flux expulsion and their relevance to SRF-grade material. We find that a decrease in $Δκ$ pinning correlates with the decrease in strain and misorientation in the lattice as the crystal orientation shifts toward {111} and grain growth intensifies. Through these changes in material parameters, we find that 1200 $^{\\circ}$C annealing our low RRR cavity enables full expulsion alongside a decrease in residual resistance, while maintaining its low BCS resistance, and without compromising its mechanical strength. We use these correlations to develop a diagnostic for a material's flux expulsion efficiency by measuring the preferred crystalline orientation and dominant pinning mechanisms. These results extend beyond low RRR niobium, as the identified parameters could inform vendor specifications, enable evaluation of unfamiliar material batches, and guide heat treatments to improve flux expulsion in existing cavities.",
+    "authors": [
+      "Katrina Howard",
+      "Zuhawn Sung",
+      "Wieslawa Dziedzic-Misiewicz",
+      "Young-Kee Kim",
+      "Daniel Bafia"
+    ],
+    "published": "2026-12-23T16:53:39Z",
+    "updated": "2026-12-23T16:53:39Z",
+    "categories": [
+      "physics.acc-ph",
+      "cond-mat.mtrl-sci",
+      "cond-mat.supr-con"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.39395v1",
+    "url": "https://arxiv.org/abs/2612.39395v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39395v1.pdf",
+    "title": "Predictive approach for Energetic particle transport in burning plasmas",
+    "abstract": "Predicting energetic-particle transport on the energy confinement time scale is a fundamental challenge in burning plasma physics, owing to the self-consistent interplay between resonant wave-particle interactions, the nonlinear evolution of fluctuation spectra, and the resulting modifications of particle distribution functions. Building on the phase-space zonal structure transport theory and the concept of Zonal State as a renormalized nonlinear plasma equilibrium, we formulate a unified approach to energetic-particle transport in which the essential physics of this interplay can be retained at different levels of approximation. The resulting hierarchy encompasses fully nonlinear gyrokinetics, the Dyson-Schrödinger description of coherent mesoscopic dynamics, and reduced statistical transport models, including the quasilinear limit. Numerical diagnostics of phase-space zonal structures and the corresponding phase-space fluxes are presented for HMGC, ORB5 and GTC, while the EPCoM infrastructure provides a common representation of particle distributions for coupling different numerical descriptions. Within this theoretical framework, the ATEP transport solver enables the evolution of phase-space zonal structures using different closures for fluctuation-induced transport in the presence of sources and collisions. The present approach provides a systematic basis for assessing the applicability of reduced transport descriptions and for developing predictive models of the self-consistent evolution of burning plasmas on long time scales.",
+    "authors": [
+      "M. V. Falessi",
+      "Ph. Lauber",
+      "A. Bottino",
+      "S. Briguglio",
+      "G. Brochard",
+      "L. Chen",
+      "Z. Qiu",
+      "T. Hayward-Schneider",
+      "A. Mishchenko",
+      "X. Wang",
+      "F. Zonca"
+    ],
+    "published": "2026-12-23T15:54:15Z",
+    "updated": "2026-12-23T15:54:15Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2612.39234v1",
+    "url": "https://arxiv.org/abs/2612.39234v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39234v1.pdf",
+    "title": "Coupling currents and transient loss in stacked-tape cables: the distributed CATI method",
+    "abstract": "Stacks of high-temperature superconducting (HTS) tapes, twisted or not, are potential cables for high-field accelerator and fusion magnets. In transient conditions, their loss depends on currents that couple the tapes through the contacts and the normal conducting layers. We propose the distributed coupled axial and transverse currents (CATI) method for twisted stacked-tape cables. It couples 2D models of the axial and transverse currents along the twist pitch, over the whole conducting domain, and accounts at once for the screening currents in the HTS layers, the eddy currents in the normal conducting layers, the coupling currents and the transport current. We show that the method reproduces the limits of fully uncoupled tapes at low rates and fully coupled tapes at high rates, and computes the transition between them in agreement with a reference 3D model within about 1% on the loss, while being more than an order of magnitude faster to simulate. We then apply the method to a 40-tape cable under a wide range of discharge rates. We find that the twist pitch length, the contact resistivity and the discharge time affect the loss mainly through the ratio of a coupling time constant to the discharge time constant, which sets where each limit applies and where, in between, the coupling currents must be computed. Finally, we compare the loss of a twisted cable with that of a non-twisted one, far from the terminals and in a uniform field, as a function of the field angle and discharge rate.",
+    "authors": [
+      "Julien Dular",
+      "Carol Halvarsson",
+      "Louis Denis",
+      "Erik Schnaubelt",
+      "Mariusz Wozniak"
+    ],
+    "published": "2026-12-23T14:49:06Z",
+    "updated": "2026-12-23T14:49:06Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.39209v1",
+    "url": "https://arxiv.org/abs/2612.39209v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39209v1.pdf",
+    "title": "Design and optimization of a Faraday shield for an in-vessel helicon antenna in the APPEL linear device",
+    "abstract": "The integration of helicon antennas inside vacuum vessels enables close antenna-plasma coupling and compact source configurations, but high RF electric fields can induce parasitic discharges between the antenna and grounded vessel walls. This paper reports the design and characterization of a Faraday-shielded in-vessel half-helix ($m = 1$) antenna, developed as the first helicon source of the Applied Plasma Physics Experiments Linear (APPEL) device. The shield consists of grounded curved copper strips at $r$ = 65-95 mm and was designed from first principles and three-dimensional CST simulations of the full assembly at 13.56 MHz. The shield reduces the electric field outside it by 24 dB, below the indicative argon breakdown field everywhere at 2.5 kW, while transmitting 79% of the magnetic field per ampere. A comparison of seven configurations shows that the shield loss arises from opposite currents on the two side faces of each strip and is controlled mainly by the antenna-strip gap. This loss amounts to 1-2% of the input power before ignition and falls below 0.2% once the plasma loads the antenna. With a magnetized plasma at 0.1-0.34 T, the plasma resistance rises from about 1 to 5-7 $Ω$ and more than half of the power is carried axially along the column. At 0.2 T the shield changes the plasma resistance by only 1.3% while lowering the outside field by 27 dB. In initial argon operation the discharge remained inside the quartz tube, an E-H transition was observed at about 200 W and 2 Pa, and an axial field of 0.175 T raised the density fivefold to $4.9 \\times 10^{18}$ m$^{-3}$. The results show that a strip shield with a sufficient gap screens the antenna potential at small cost in plasma coupling.",
+    "authors": [
+      "Sachin Kumar",
+      "Shantanu Karkari",
+      "Yashashri Patil"
+    ],
+    "published": "2026-12-23T14:36:31Z",
+    "updated": "2026-12-23T14:36:31Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2605.21672v3",
+    "url": "https://arxiv.org/abs/2605.21672v3",
+    "pdf_url": "https://arxiv.org/pdf/2605.21672v3.pdf",
+    "title": "Numerical simulations of shock-driven, supersonic interstellar turbulence in colliding three-temperature laboratory plasmas",
+    "abstract": "Shock-driven turbulence is central to astrophysical plasmas in which explosions and compressive driving inject energy through shocks rather than steady stirring. We present three-dimensional, three-temperature (ion, electron, and radiation; 3T) radiation-hydrodynamic simulations of a laboratory platform in which two offset CH mesh targets are irradiated by a $30\\,\\rm ns$ X-ray pulse. Mesh ablation launches counter-streaming supersonic flows whose vorticity is seeded baroclinically at mesh-cell corners, advected into collimated channels over $\\sim15\\,\\rm ns$, and injected into the outgoing streams before collision. The flows first collide at $t\\simeq75\\,\\rm ns$, forming a shocked turbulent mixing layer that persists for at least $300\\,\\rm ns$, reaches $\\ell_0\\simeq4.5\\,\\rm mm$, and evolves toward an effectively isothermal equation of state with $γ_{\\rm eff}\\simeq1.1$. After stagnation, $u_0(t)\\propto t^{-1.1}$ while $t_0/t_{c_s}\\simeq0.2$ remains nearly fixed. Compression and stretching dominate the vorticity budget, and the velocity field relaxes toward a kinetic-energy partition of approximately $70\\%$ solenoidal and $30\\%$ compressive. The Reynolds stress is strongly anisotropic at the outer scale and remains measurably anisotropic over much of the resolved inertial interval, indicating directional memory of the collision axis and mesh geometry across many scales. The solenoidal strain spectrum implies $\\ell_{ν,\\rm s}\\simeq92\\,μ\\rm m$, $\\ell_0/\\ell_{ν,\\rm s}\\simeq49$, and an effective Reynolds number $\\mathrm{Re}\\sim2\\times10^2$. The density-gradient spectrum is directly tied to the compressive mode spectrum, which evolves independently from the incompressible cascade. Abridged.",
+    "authors": [
+      "Stefano Merlini",
+      "James R. Beattie",
+      "Vicente Valenzuela-Villaseca"
+    ],
+    "published": "2026-05-20T19:25:53Z",
+    "updated": "2026-12-23T12:51:48Z",
+    "categories": [
+      "physics.plasm-ph",
+      "astro-ph.GA",
+      "astro-ph.HE",
+      "physics.flu-dyn"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2607.09389v3",
+    "url": "https://arxiv.org/abs/2607.09389v3",
+    "pdf_url": "https://arxiv.org/pdf/2607.09389v3.pdf",
+    "title": "Reformation of Supercritical Perpendicular Shock",
+    "abstract": "Super-critical collisionless shocks are not static but evolve continuously as they reflect incoming ions upstream. The process responsible for this non-stationarity -- whether wave-like corrugation of the shock surface (rippling) or cyclic rebuilding of the shock transition (reformation) -- remains debated. We combine Magnetospheric Multiscale (MMS) observations of a nearly perpendicular ($θ_{Bn}\\approx89^\\circ$), supercritical ($M_A\\approx6$) bow shock with a high-resolution two-dimensional hybrid simulation. MMS reveals repeated ion phase-space holes and intense, localized Hall electric fields. A virtual-spacecraft analysis of the simulation reproduces these signatures and shows that they arise from a self-regulating feedback cycle: strong Hall-field ion reflection builds a reflected-ion foot, which weakens the Hall field and suppresses further reflection until the foot decays and the cycle restarts. This reformation cycle, spatially organized by the two-dimensional shock structure, can account for several principal signatures of the observed non-stationarity.",
+    "authors": [
+      "Yuri V. Khotyaintsev",
+      "Domenico Trotta",
+      "Daniel B. Graham"
+    ],
+    "published": "2026-07-10T13:13:36Z",
+    "updated": "2026-12-23T11:34:03Z",
+    "categories": [
+      "physics.space-ph",
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.space-ph"
+  },
+  {
+    "arxiv_id": "2612.38486v1",
+    "url": "https://arxiv.org/abs/2612.38486v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.38486v1.pdf",
+    "title": "On the Interpretation of Measured Dispersion for Emittance Preservation in a Beam Transport Line",
+    "abstract": "Motivated by the goal of resolving a long-standing emittance blowup that has persisted for nearly a decade in the SuperKEKB beam transport lines, we reexamine the interpretation of energy-modulation-based dispersion measurements. In general, measured dispersion cannot be separated into static lattice dispersion and beam-state-dependent effects from a dispersion measurement alone. Modeling shot-to-shot orbit, trajectory-angle, and centroid-energy jitter, we express the measured dispersion as $η_{\\mathrm{meas}} = η_{\\mathrm{lat}} + η_{\\mathrm{eff}}$, where $η_{\\mathrm{lat}}$ is the lattice dispersion and $η_{\\mathrm{eff}}$ is an effective dispersion arising from orbit-energy jitter correlations. Minimizing $η_{\\mathrm{meas}}$ can therefore leave a residual lattice dispersion ($η_{\\mathrm{lat}} \\simeq -η_{\\mathrm{eff}}$) that enlarges the downstream projected emittance in both multi-wire and quadrupole-scan measurements. To distinguish dispersive effects from other beam-state changes, we introduce a dispersion-invariant extended emittance $\\varepsilon_D = \\sqrt{\\det(Σ_D)}$ from the jitter covariance matrix $Σ_D$ and evaluate it alongside a dispersion-based indicator and the transverse correlation norm $\\|ρ_{xy}\\|_{\\mathrm{F}}$. Applied to the SuperKEKB positron and electron transport lines, this analysis shows that vertical emittance growth can persist despite a small $η_{\\mathrm{meas}}$-based vertical indicator, while combining $\\|ρ_{xy}\\|_{\\mathrm{F}}$ and $\\varepsilon_D$ separates dispersion-mediated coupling from non-dispersive jitter evolution and instrumental effects such as beam position monitor response imbalance.",
+    "authors": [
+      "Takashi Mori"
+    ],
+    "published": "2026-12-23T07:26:26Z",
+    "updated": "2026-12-23T07:26:26Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2610.38268v2",
+    "url": "https://arxiv.org/abs/2610.38268v2",
+    "pdf_url": "https://arxiv.org/pdf/2610.38268v2.pdf",
+    "title": "Intrabeam scattering of chirped electron bunches with non-Gaussian longitudinal distributions and slice mismatch",
+    "abstract": "Intrabeam scattering (IBS) can significantly increase the uncorrelated energy spread of high-brightness electron bunches in linear accelerators. For chirped bunches transported through beamlines with dispersion, however, the commonly used simulation codes elegant and RF-Track give substantially different predictions. To investigate this discrepancy, a semi-analytical slice model is developed for bunches with non-Gaussian longitudinal distributions and slice-dependent transverse mismatch. The model predicts slice energy-spread evolution in beamlines with dispersion and provides an independent reference for assessing the simulation results. Benchmarks in an achromatic arc show good agreement with RF-Track for both ideal Gaussian and realistic mismatched bunches in the tested cases. The proposed model provides a practical tool for evaluating IBS in linacs beyond the ideal-Gaussian approximation. The comparison also suggests directions for improving the accuracy and efficiency of PIC-based IBS simulations.",
+    "authors": [
+      "Xiuji Chen",
+      "Wencai Cheng",
+      "Si Chen",
+      "Duan Gu",
+      "Haixiao Deng"
+    ],
+    "published": "2026-10-28T04:34:52Z",
+    "updated": "2026-12-23T02:46:59Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2603.11856v2",
+    "url": "https://arxiv.org/abs/2603.11856v2",
+    "pdf_url": "https://arxiv.org/pdf/2603.11856v2.pdf",
+    "title": "Real-time Tomography-based Bayesian Inference from TCV Bolometry Data",
+    "abstract": "Radiated power information is crucial to diagnose and optimize the performance of fusion plasmas. Traditionally, at the TCV tokamak, radiated power analysis has only ever been possible following plasma discharge termination. However, recently, TCV bolometer data have become available in real-time. This offers the opportunity of integrating the radiated power information into the TCV plasma control system. In this work, we propose a novel real-time tomography-based Bayesian technique allowing estimation of the power radiated from user-defined regions of interest in the plasma. The real-time estimates are obtained as computationally cheap linear combinations of bolometer measurements, using pre-computed coefficients that are optimized for the specific discharge planned. This method is not, thus, trained on a set of synthetic or tomographically reconstructed emissivity profiles. We detail the derivation of the technique and show its equivalence to traditional tomographic estimates under suitable conditions. We then demonstrate that this technique enables accurate real-time estimation of the total, core, divertor and main chamber radiated power, by its application to a representative and heterogeneous set of TCV discharges. Finally, we discuss the robustness of the technique to faulty detectors, showing that simple precautions allow safe handling of many common issues. The computational routines implementing the described technique are provided as open-source code.",
+    "authors": [
+      "D. Hamm",
+      "C. Theiler",
+      "L. Simons",
+      "B. P. Duval",
+      "U. Sheikh",
+      "the TCV team"
+    ],
+    "published": "2026-03-12T12:23:51Z",
+    "updated": "2026-12-22T23:18:16Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph",
+    "doi": "10.1088/1741-4326/aea173"
+  },
+  {
+    "arxiv_id": "2612.37804v1",
+    "url": "https://arxiv.org/abs/2612.37804v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.37804v1.pdf",
+    "title": "Resonantly driven spectral splitting and hysteretic control of toroidal diocotron orbits",
+    "abstract": "Non-neutral plasmas confined in toroidal traps exhibit a ubiquitous $m\\!=\\!1$ diocotron mode, producing center-of-mass motion in the poloidal plane. Although theory predicts a quiescent equilibrium with vanishing center-of-mass motion, a practical dynamical pathway toward this state remains elusive. \\rev{Here, using axisymmetric particle-in-cell simulations, we exploit the negative-energy nature of the diocotron mode to control its orbital amplitude through a near-resonant perturbation. The driven plasma develops oscillating spiral orbits (OSOs), characterized by nonlinear spectral splitting and periodic modulation of the orbital amplitude. Interrupting the perturbation at selected phases retains the plasma in distinct, freely evolving states---hysteretically selected orbits (HSOs). Increasing the perturbation amplitude enables access to progressively higher-energy HSOs, with radial and axial orbital spans reduced by up to 61.9\\% and 52.1\\%, respectively, and correspondingly lower characteristic orbital frequencies.} Reapplication of the original perturbation restores access to the OSO manifold, enabling controlled navigation between different orbital energy states. These results establish a mechanism for hysteretic control of a nonlinear collective mode and provide a pathway toward a stationary center-of-mass plasma in toroidal confinement.",
+    "authors": [
+      "M. Sengupta",
+      "R. Ganesh"
+    ],
+    "published": "2026-12-22T19:01:06Z",
+    "updated": "2026-12-22T19:01:06Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2612.37527v1",
+    "url": "https://arxiv.org/abs/2612.37527v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.37527v1.pdf",
+    "title": "Review on advances in controlled nuclear fusion",
+    "abstract": "Nations and societies require increasingly more energy to sustain their development and welfare, making fusion energy the ultimate solution to this growing demand and offering an environmentally respectful alternative to non-renewable resources. Since the 1950s, interest in achieving controlled nuclear fusion has been on the rise but the point at which it becomes viable and commercially practical as an energy source has not been reached yet. Against this background, this work provides a complete and multidisciplinary review of controlled nuclear fusion, ranging from its fundamental physical principles and main confinement approaches to reactor concepts and future prospects. Particular attention is given to both providing a clear framework for newcomers and discussing less commonly addressed topics of interest to those familiar with fusion research, such as hybrid fusion-fission concepts and emerging technological advances. Throughout the review, the social, economic, and political context shaping the development of controlled nuclear fusion is also considered, together with the potential societal implications of its future commercialisation.",
+    "authors": [
+      "Gabriel Cancho-Pérez",
+      "Gabriel Pérez-Callejo"
+    ],
+    "published": "2026-12-22T17:23:31Z",
+    "updated": "2026-12-22T17:23:31Z",
+    "categories": [
+      "physics.plasm-ph",
+      "nucl-ex"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2612.37500v1",
+    "url": "https://arxiv.org/abs/2612.37500v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.37500v1.pdf",
+    "title": "Numerical accuracy and GPU acceleration in multi-slice strong-strong beam-beam simulations",
+    "abstract": "Beam-beam interactions are a major factor limiting luminosity in circular colliders. Strong-strong simulations capture the self-consistent evolution of both beams, but reliable long-term simulations require control of numerical errors and computational cost. We present Octopus, a GPU-accelerated framework for six-dimensional, multi-slice beam-beam tracking. Its AI-assisted development combined field-error analysis, independent physics checks, and iterative GPU optimization. Four complementary transverse field solvers--soft-Gaussian, particle-in-cell (PIC), Gaussian-subtracted PIC, and spectral -- enable systematic comparisons of field accuracy within a common tracking framework. Numerical checks reveal a mesh-induced discontinuity in the beam-beam kick at slice boundaries, which a shared transverse mesh removes. A wavefront collision schedule executes independent slice interactions concurrently while preserving each slice's encounter order. Benchmarks of the production PIC solver agree with analytical predictions and an established beam-beam simulation code (BeamBeam3D) when Green-function caching disabled. For an Electron-Ion Collider production workload on one NVIDIA A100 GPU, the wavefront schedule runs 3.6 times faster than sequential slice-pair execution and 3.5 times faster than BeamBeam3D on a 128-core CPU node. This significant improvement in computational speed makes systematic parameter design studies for next-generation colliders, such as the EIC, far more accessible.",
+    "authors": [
+      "Derong Xu",
+      "Yi-Kai Kan",
+      "Demin Zhou",
+      "Ji Qiang"
+    ],
+    "published": "2026-12-22T17:13:09Z",
+    "updated": "2026-12-22T17:13:09Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.34019v2",
+    "url": "https://arxiv.org/abs/2612.34019v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.34019v2.pdf",
+    "title": "Mode-zero instability driven by the main cavity with PI feedback in double-rf systems",
+    "abstract": "The interplay among the beam, rf cavities, and low-level rf (LLRF) feedback is critical to the longitudinal stability in diffraction-limited storage rings. In double-rf systems employing passive harmonic cavities (HCs), previous studies have focused primarily on HC-driven beam instabilities, while the influence of the main cavity (MC) and its rf feedback on mode-zero stability remains to be systematically investigated. Here, we develop a self-consistent framework for digital in-phase/quadrature (I/Q) proportional--integral (PI) LLRF systems, integrating frequency-domain rigid-bunch and Lebedev analyses with time-domain macroparticle tracking. To ensure consistency across methods, we derive the closed-loop MC impedance directly from the digital feedback model implemented in tracking. Taking the Hefei Advanced Light Facility storage ring as a case study, we perform two-dimensional PI gain scans to determine the mode-zero stability boundaries for superconducting and normal-conducting MC configurations under different bunch-lengthening conditions. The results show that the closed-loop MC impedance alone can drive mode-zero instability, with the two MC configurations differing markedly in both feedback-loop and beam stability. The superconducting MC remains feedback-stable over a much wider proportional-gain range and shows only weak sensitivity to HC detuning over most of the scanned gain plane. In contrast, the normal-conducting MCs are constrained to a much narrower feedback-stable range and, under strong bunch lengthening, exhibit a localized instability at low integral gain that is driven by dipole--quadrupole mode coupling and sensitive to HC detuning. These results clarify the influence of MC feedback on mode-zero stability and provide a basis for selecting PI gains that satisfy both beam and feedback-loop stability requirements in double-rf storage rings.",
+    "authors": [
+      "Wenshu Liang",
+      "Tianlong He",
+      "Qing Luo",
+      "Weiwei Li",
+      "Zhenghe Bai",
+      "Guangyao Feng"
+    ],
+    "published": "2026-12-21T04:50:22Z",
+    "updated": "2026-12-22T15:08:30Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.37129v1",
+    "url": "https://arxiv.org/abs/2612.37129v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.37129v1.pdf",
+    "title": "Crystal-based light sources driven by LWFA electron beams: the impact of beam energy spread",
+    "abstract": "We demonstrate that the energy spread of electron beams produced at the ELI-ELBA facility using the laser wakefield acceleration (LWFA) technique does not significantly alter the spectral distribution of the channelling radiation compared to that emitted by monoenergetic beams. The results of numerical simulations are presented to characterise the radiation emitted by electron beams with an average energy within the 1-5 GeV range, incident on a 600-micron-thick single silicon crystal along the (110) plane. The analysis is performed for the beams with a Gaussian energy distribution and for the distributions measured at ELI. We demonstrate that, for the LWFA beams with an average current of 1 nA, a photon flux of several units of $10^5$ ph/s up to several units of $10^6$ ph/s within a 1 per cent bandwidth and in the photon energy range of several tens of MeV can be achieved by varying the half-angle of the emission cone from 125 to 750 $μ$rad.",
+    "authors": [
+      "Illia Zymak",
+      "Michal Nevrkla",
+      "Leonardo V. N. Goncalves",
+      "Jiři Šišma",
+      "Filip Vitha",
+      "Andrei V. Korol",
+      "Andrey V. Solov'yov"
+    ],
+    "published": "2026-12-22T14:11:33Z",
+    "updated": "2026-12-22T14:11:33Z",
+    "categories": [
+      "physics.acc-ph",
+      "physics.app-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.37027v1",
+    "url": "https://arxiv.org/abs/2612.37027v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.37027v1.pdf",
+    "title": "Simulation of long-distance propagation of spaceborne laser filaments",
+    "abstract": "Based on the application requirements of spaceborne filament-based LIDAR, through full-link simulation design, the propagation of intense femtosecond laser beams from an Earth orbit of 400 km to the ground was achieved. By regulating parameters of the laser pulse, filaments were generated at different positions near the ground in the troposphere, and the characteristics of the filaments were analyzed in detail. The results show that, with increasing input power, the starting position of filament gradually moves away from the ground, the peak laser intensity increases monotonically, but the maximum plasma density first increases and then decreases. The modulation effect of pulse width on the starting position of the filament is more pronounced for fixed input energy than for fixed input power. However, under the conditions of fixed power, the maximum plasma density significantly increases with increasing pulse duration, and the supercontinuum spectra excited by filaments at different pulse durations cover the entire visible range. Additionally, as the beam radius increases, the starting position of the filament first approaches and then moves away from the light source, which is quantitatively explained in terms of peak intensity, peak plasma density, and energy fluence. This study provides an important theoretical foundation for space-based LIDAR monitoring of the atmospheric environment.",
+    "authors": [
+      "ZhiFang Feng",
+      "KaiTai Yang",
+      "Xun Liu",
+      "Ting Hao",
+      "Wei Li",
+      "Yuan Liu"
+    ],
+    "published": "2026-12-22T13:26:37Z",
+    "updated": "2026-12-22T13:26:37Z",
+    "categories": [
+      "physics.optics",
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.optics"
+  },
+  {
+    "arxiv_id": "2510.13482v3",
+    "url": "https://arxiv.org/abs/2510.13482v3",
+    "pdf_url": "https://arxiv.org/pdf/2510.13482v3.pdf",
+    "title": "Low-impedance stripline kicker for the transverse instability suppression system of the synchrotron radiation facility \"SKIF\" light source",
+    "abstract": "Construction of the new fourth generation synchrotron radiation facility (SRF) \"SKIF\" near Novosibirsk is nearing completion. \"SKIF\" uniqueness is ultra-low 75 pm natural emittance at 400 mA beam current and 3 GeV beam energy.   Collective effects (beam interaction with the vacuum chamber) are the main obstacles of achieving such emittance and beam current. To suppress these effects the storage ring will be equipped with a bunch-by-bunch feedback system. Important components of the feedback system are a stripline (fast) kicker and a beam position monitor.   The paper describes design of the low-impedance stripline kicker for SRF \"SKIF\" storage ring, optimized for the manufacturing and for the uniformity of the imparted transverse kick. The kicker qualities such as S-parameters, imparted transverse momentum, transfer and beam impedances are presented. The chosen length of the stripline kicker allows its use as a beam position monitor.",
+    "authors": [
+      "M. A. Baistrukov",
+      "E. A. Bekhtenev",
+      "A. A. Krasnov",
+      "D. A. Nikiforov",
+      "P. A. Piminov"
+    ],
+    "published": "2025-10-15T12:32:30Z",
+    "updated": "2026-12-22T12:39:18Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph",
+    "doi": "10.1016/j.nima.2026.171446"
+  },
+  {
+    "arxiv_id": "2612.36842v1",
+    "url": "https://arxiv.org/abs/2612.36842v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.36842v1.pdf",
+    "title": "Dynamical Low-Rank Approximation of the Non-Linear Vlasov-Poisson-Fokker-Planck Equation for Weakly Collisional Plasmas",
+    "abstract": "High-dimensional problems have system sizes that increase exponentially with increasing resolution, such that resolutions in practical applications give rise to systems with exorbitant storage costs. An example of such a system is that of a collisional plasma described by the kinetic, non-linear Vlasov-Poisson-Fokker-Planck (VPFP) equation in the Rosenbluth form, where the phase space consists of position and velocity. Given $N_x$ and $N_v$ degrees of freedom along each of the $d_{\\mathbf{x}}$ and $d_{\\mathbf{v}}$ dimensions in position and velocity, respectively, the highest computational cost in solving the VPFP equation is due to evaluating the collision term, which is expressed as a convolution in velocity space, growing as $\\mathcal{O}(N_x^{d_{\\mathbf{x}}}N_v^{2d_{\\mathbf{v}}})$ for a naive evaluation. We solve the 3D3V VPFP equation ($d_{\\mathbf{x}} = d_{\\mathbf{v}} = 3$) using dynamical low-rank approximation (DLRA), where the starting high-dimensional problem is projected into several lower-dimensional problems, the size of each of which is subject to the system rank $r$. These lower-dimensional problems can then be solved using standard methods. Several aspects are addressed to ensure the scalability of our method. For example, the Rosenbluth form of the collision term admits efficient evaluation via solving auxiliary Poisson equations in velocity space. Moreover, local basis functions are employed in velocity space, allowing for sparse tensor calculations, where the number of non-zero elements is a function of the parameter $k$. Our scheme reduces the computational bottleneck to $\\mathcal{O}(N_v^{d_{\\mathbf{v}}}(r^3 + k^{d_{\\mathbf{v}}} r^2) + N_x^{d_{\\mathbf{x}}} r^3)$, where $k,r \\ll \\min\\{N_x^{d_{\\mathbf{x}}},N_v^{d_{\\mathbf{v}}}\\}$, and can be applied to problems with general boundary conditions. We conclude with numerical experiments for benchmarks in plasma physics.",
+    "authors": [
+      "Omar Malik",
+      "Katharina Kormann"
+    ],
+    "published": "2026-12-22T11:39:18Z",
+    "updated": "2026-12-22T11:39:18Z",
+    "categories": [
+      "math.NA",
+      "physics.plasm-ph"
+    ],
+    "primary_category": "math.NA"
+  },
+  {
+    "arxiv_id": "2612.36525v1",
+    "url": "https://arxiv.org/abs/2612.36525v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.36525v1.pdf",
+    "title": "Influences of the Hall effect on small-scale dynamos: from the shell-to-shell method to the coarse-graining method",
+    "abstract": "The small-scale dynamo offers a robust explanation for strong magnetic fields in astrophysical plasmas. The classical theory assumes single-fluid magnetohydrodynamics (MHD). However, at ion-skin-depth scales, electrons and ions decouple, and the Hall effect modifies dynamo action. While the shell-to-shell method has been widely used to study the Hall effect on small-scale dynamos, it does not clearly distinguish physical mechanisms such as spatial transport and cascade, which limits the ability to investigate the Hall effect on the turbulent dynamo. The coarse-graining method is another scale-by-scale analysis tool and provides this decomposition, addressing this limitation. In this work, we first derive and illustrate the similarities and differences between these two methods, and then use the coarse-graining method to analyze direct numerical simulation results of Hall-MHD turbulent dynamos. It is found that small Hall parameters have only a weak effect on the growth and saturation of the subsonic dynamo, whereas a Hall parameter of 0.1 significantly suppresses it. The Hall cascade is bidirectional, forward at sub-ion scales and inverse at larger scales, and tends to enhance dynamo action. The Hall spatial-transport term removes magnetic energy from regions of strong magnetic field-line stretching to regions of weak stretching, overwhelming the cascade enhancement and producing a net suppression. In supersonic turbulence, compressibility reshapes the velocity-field topology, but the same spatial-transport suppression mechanism operates on both the magnetic field-line stretching and compression terms. These results clarify the dual role of the Hall effect in small-scale dynamos.",
+    "authors": [
+      "Bo Zeng",
+      "Zehao Chen",
+      "Ze Li",
+      "Bihao Xu",
+      "Ziqi Zhao",
+      "Hanghang Ma",
+      "Guobo Zhang",
+      "Yanyun Ma",
+      "Xiaohu Yang"
+    ],
+    "published": "2026-12-22T08:21:25Z",
+    "updated": "2026-12-22T08:21:25Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2612.36148v1",
+    "url": "https://arxiv.org/abs/2612.36148v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.36148v1.pdf",
+    "title": "Conservative Time Dependent Bases for Legendre representation of the Vlasov-Poisson system",
+    "abstract": "Numerical solutions of plasma kinetic equations, such as the six-dimensional Vlasov--Maxwell system, are fundamentally limited by the high dimensionality of phase space and the large separation of dynamically active scales characteristic of most systems of interest. Reduced-order models (ROMs) built on time-dependent low-rank bases offer a viable path, but standard low-rank integrators do not conserve mass, momentum, and energy. Here, we develop a conservative low-rank ROM for the Vlasov--Poisson system discretized with a Legendre spectral method in velocity and a Fourier spectral method in space. Following the Conservative Time Dependent Bases (CTDB) framework, the first three Legendre coefficients, which carry density, momentum, and energy, are split from the expansion and evolved exactly, while the remaining kinetic modes are approximated by a low-rank factorization whose spatial and velocity bases adapt to the dynamics without an offline training step. We show that the conserved quantities are independent of how the higher modes are approximated, so that particle number and momentum are conserved to machine precision and energy to the accuracy of the time integrator, and that the ROM inherits the $L^2$ balance of the full-order Legendre method. Model verification on several test problems is presented.",
+    "authors": [
+      "Yi Han Toh",
+      "Matthew Golden",
+      "Andrew Kitterman",
+      "Vadim Roytershteyn",
+      "Gian Luca Delzanno"
+    ],
+    "published": "2026-12-22T02:33:50Z",
+    "updated": "2026-12-22T02:33:50Z",
+    "categories": [
+      "math.NA",
+      "physics.comp-ph",
+      "physics.plasm-ph"
+    ],
+    "primary_category": "math.NA"
+  },
+  {
+    "arxiv_id": "2612.36139v1",
+    "url": "https://arxiv.org/abs/2612.36139v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.36139v1.pdf",
+    "title": "Access of a Millimeter-Wave Optical Vortex to the O-X Conversion Window under Injection Perpendicular to the Magnetic Field",
+    "abstract": "Full-wave three-dimensional finite-difference time-domain (FDTD) simulations are performed for a millimeter-wave optical vortex launched from a corrugated waveguide into an overdense magnetized plasma along the density gradient and perpendicular to the magnetic field. Beyond the O-mode cutoff, part of the power passes through the O-X mode conversion window around $φ= \\pm 90^\\circ$, where the azimuthal wavevector is parallel to the magnetic field and the O-X conversion condition is satisfied. Since the parallel refractive index at radius $r$ is $n_\\parallel = -(ν/k_0 r)\\sinφ$, the waveguide radius and topological charge $ν$ should be selected so as to fulfil $n_\\parallel \\approx n_{\\parallel,\\mathrm{opt}}$ at the radial power peak, to match the mode conversion condition. The matching condition, $a \\approx ν$ mm at 77 GHz and 2 T, is derived from the local refractive index on the ring and confirmed by an analytic scan, and the efficiency of an HE-mode vortex is shown to be bounded by its azimuthal power distribution.",
+    "authors": [
+      "Chenxu Wang",
+      "Hiroaki Nakamura",
+      "Shin Kubo",
+      "Ryota Usui",
+      "Hideki Kawaguchi"
+    ],
+    "published": "2026-12-22T02:24:43Z",
+    "updated": "2026-12-22T02:24:43Z",
+    "categories": [
+      "physics.plasm-ph",
+      "physics.optics"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2612.35923v1",
+    "url": "https://arxiv.org/abs/2612.35923v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.35923v1.pdf",
+    "title": "Scaling of the Shock Formation Time of Alfvén Waves in Thermally Misbalanced Solar Plasmas",
+    "abstract": "We investigate the physical conditions governing the formation of Alfvén shocks in thermally misbalanced active regions of the solar atmosphere. We flag out a pivotal regime that outlines whether Alfvén waves experience shocks, resulting in coronal heating or survive, possibly contributing to solar wind acceleration. The weakly nonlinear coupling of Alfvén waves with induced compressive perturbations is governed by the physical conditions from the photosphere to the corona. The obtained generalized evolutionary equation suitable for thermally active magnetic cylindrical structures experiencing thermal misbalance illustrates that the plasma-$β$ and the thermal misbalance timescale ratio play a dominant role via the nonlinear steepening coefficient. The coupling produces a suppressed Alfvén shock regime, in which the shock time diverges, while the steepening direction reverses across this point. The results open a seismological route to the heating function through the observed incidence of Alfvén shocks, and suggest that waves surviving in this suppressed regime may persist toward the heliosphere, where their eventual dissipation may, speculatively, be of interest for the anomalously energetic particle populations recently detected. Seismologically, for waves whose heating and cooling timescale ratio remains close to the suppressed Alfvén shock condition, shock formation would be delayed until it occurs near the heliosphere, which could be an indication of solar wind acceleration.",
+    "authors": [
+      "S. M. Hejazi",
+      "S. Nasiri",
+      "S. Vasheghani Farahani"
+    ],
+    "published": "2026-12-21T22:04:12Z",
+    "updated": "2026-12-21T22:04:12Z",
+    "categories": [
+      "astro-ph.SR",
+      "physics.plasm-ph",
+      "physics.space-ph"
+    ],
+    "primary_category": "astro-ph.SR"
+  },
+  {
+    "arxiv_id": "2612.35742v1",
+    "url": "https://arxiv.org/abs/2612.35742v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.35742v1.pdf",
+    "title": "Sparse-grid sensitivity analysis and reduced modeling of the GEMX/CST gyrokinetic model for power handling",
+    "abstract": "Predicting the divertor heat-flux falloff length, $λ_q$, is central to assessing power handling in tokamaks. We investigate how uncertainties in blob dynamics and background fields affect predictions of $λ_q$ using GEMX/CST, a computationally efficient gyrokinetic particle model of scrape-off-layer transport that combines an analytical blob model with equilibrium electric fields and temperature profiles from SOLPS-ITER. We employ sensitivity-driven dimension-adaptive sparse grids to perform forward uncertainty quantification and global sensitivity analysis with respect to five uncertain inputs: blob amplitude, blob width, blob propagation distance, magnetic-field strength, and radial electric-field strength. Our results reveal that blob amplitude, blob propagation distance, and magnetic-field strength dominate the variability of $λ_q$, whereas the background radial electric field has little influence. Both the propagated uncertainty and the sensitivity structure are largely preserved across the ion sourcing methods considered. We further reuse the sparse grid evaluations to construct compact, interpretable regression models for $λ_q$. Among these, a log-quadratic model provides accurate predictions both within and beyond the training domain, even when all three blob parameters simultaneously exceed their upper training bounds. To assess the potential for further improvements in predictive accuracy, we construct bi-fidelity models by augmenting each regression model with a multiplicative Gaussian process correction. Overall, our results demonstrate that adaptive sparse grids can simultaneously support uncertainty quantification and global sensitivity analysis while providing the training data for predictive reduced models.",
+    "authors": [
+      "Calder Haubrich",
+      "Ionuţ-Gabriel Farcaş",
+      "Zhichen Feng",
+      "James Myra",
+      "Yang Chen",
+      "Scott Parker"
+    ],
+    "published": "2026-12-21T19:48:22Z",
+    "updated": "2026-12-21T19:48:22Z",
+    "categories": [
+      "physics.plasm-ph",
+      "math.NA"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2612.35670v1",
+    "url": "https://arxiv.org/abs/2612.35670v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.35670v1.pdf",
+    "title": "Continues representation in coupled wave theory of structured waveguides",
+    "abstract": "This paper presents a new generalization of coupled-mode theory for structured waveguides. In the case of non-periodic structured waveguides, difficulties arise in applying the existing coupled mode theory to their description. The problem is to adequately modify the periodic eigenvectors to describe electromagnetic fields in an inhomogeneous waveguide. The fundamental idea of continuous-representation methods (establishing a correspondence between a discrete set and a functional space) was utilized to introduce a new class of basis functions based on the set of eigenmodes of a periodic waveguide. This made it possible to construct a system of coupled equations and take into account not only the inhomogeneity of the waveguide, but also to include the current load in the description of electromagnetic fields in structured waveguides. A single-mode approximation when the fields are represented as a sum of two components, one of which is associated with the right travelling eigen wave and the second with the left was investigated. The results of an analysis of the accuracy that can be achieved using the new basis functions in the single-mode approximation for inhomogeneous accelerating structures developed at the NSC KIPT are also presented. Numerical analysis showed that the single mode approximation is a good approach for describing structured waveguides with large gradients of geometrical parameters. The single wave approximation, where the fields are represented as a single component associated with the right travelling eigenwave, yields poorer accuracy.",
+    "authors": [
+      "M. I. Ayzatsky"
+    ],
+    "published": "2026-12-21T19:04:49Z",
+    "updated": "2026-12-21T19:04:49Z",
+    "categories": [
+      "physics.acc-ph",
+      "physics.comp-ph",
+      "physics.optics"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.35610v1",
+    "url": "https://arxiv.org/abs/2612.35610v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.35610v1.pdf",
+    "title": "The density spectrum does not trace the cascade in magnetized turbulence",
+    "abstract": "The density spectrum of a turbulent plasma is widely used to infer how turbulence transfers energy across scales. We derive density variance transfer functions and apply them to an exhaustive ensemble of 65 simulations of magnetic turbulence driven on large scales. Compression generates density fluctuations at every scale we probe, even in subsonic flows. At Mach 2--3, compression of existing fluctuations becomes dominant, explaining why density spectra flatten as the Mach number increases. Density spectra alone therefore cannot uniquely reveal where turbulence is driven or dissipated.",
+    "authors": [
+      "Ish Kaul",
+      "James R. Beattie",
+      "S. Peng Oh"
+    ],
+    "published": "2026-12-21T19:00:01Z",
+    "updated": "2026-12-21T19:00:01Z",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.SR",
+      "physics.plasm-ph"
+    ],
+    "primary_category": "astro-ph.GA"
+  },
+  {
+    "arxiv_id": "2606.12455v3",
+    "url": "https://arxiv.org/abs/2606.12455v3",
+    "pdf_url": "https://arxiv.org/pdf/2606.12455v3.pdf",
+    "title": "Asymptotically optimal approximation and minimax recovery from noisy King kernel measurements",
+    "abstract": "King kernels are radial factors in the spherical harmonic expansion of a shifted isotropic Gaussian. At fixed width, consider a Laguerre regularity ball of order $s>0$ and radius $M>0$ in a Gaussian-weighted radial $L^2$ space. For $N$ distinct nodes in $(0,R]$, $R>0$, the worst-case best approximation error in the kernel span is $1+O(N^{-1})$ times the Kolmogorov $N$-width. The relative remainder is uniform in the nodes and the spherical harmonic degree without any minimum separation condition, and its order is sharp. Fix the degree and a geometric grid $z_j=Rq^j$, $j\\ge0$, with $0<q<1$. The first $N$ nodes give a relative excess of order $N^{-3}$, yet recovering the projection from inner products with these kernels becomes increasingly ill-conditioned. For inner products with the first $N_{\\mathrm{obs}}$ unit-norm kernels and deterministic noise of total $\\ell^2$ norm at most $δ$, the minimax error is asymptotic to $M\\max\\{(N_{\\mathrm{obs}}+1)^{-s},[|\\log q|/(2\\log(M/δ))]^{s/2}\\}$ as $N_{\\mathrm{obs}}\\to\\infty$ and $0<δ/M\\to0$ at arbitrary relative rates. An explicit asymptotic cutoff and one minimizing a computable bound attain this leading term. The lower bound covers nonlinear methods using all measurements.",
+    "authors": [
+      "Yanpeng Wang",
+      "Zhe Gao",
+      "Yaqing Yang"
+    ],
+    "published": "2026-06-05T18:00:09Z",
+    "updated": "2026-12-21T17:00:41Z",
+    "categories": [
+      "math-ph",
+      "math.SP",
+      "physics.plasm-ph"
+    ],
+    "primary_category": "math-ph"
+  },
+  {
+    "arxiv_id": "2612.35024v1",
+    "url": "https://arxiv.org/abs/2612.35024v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.35024v1.pdf",
+    "title": "Bootstrap Neural PDE Solvers for Efficient Simulation of Magnetically Confined Plasmas",
+    "abstract": "In magnetic-confinement fusion, predicting turbulent, high-dimensional kinetic behavior of plasma is central to both device operation and physics research. Yet, traditional numerical simulation is prohibitively costly here. Neural surrogates could have accelerated these predictions, but that cost leaves them data-starved. Physics-informed neural operators offer a data-free alternative, with the governing equation providing the training signal. However, equation supervision alone does not yield physically consistent input fields, forcing a trade-off between capacity and distribution shift in long-horizon evolution. To make neural operators practical for plasma simulation, we introduce a bootstrap training framework. It combines a flow-based generative model with a self-evolving mechanism to generate training fields, with the equation residual providing supervision. This eliminates the need for costly paired data while still controlling distribution shift by training on diverse, physically consistent fields. Across four plasma-modeling problems spanning different neural architectures, bootstrap training achieves a better trade-off between training cost and prediction error. Notably, it is the first to train a neural surrogate without data for a five-dimensional gyrokinetic simulation, opening new opportunities for fusion-plasma simulation and beyond.",
+    "authors": [
+      "Ruiqi Feng",
+      "Xinan Dai",
+      "Tao Zhang",
+      "Hanxiao Zhang",
+      "Zhengxiong Wang",
+      "Feng Xu",
+      "Tailin Wu"
+    ],
+    "published": "2026-12-21T15:31:33Z",
+    "updated": "2026-12-21T15:31:33Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2612.39107v1",
+    "url": "https://arxiv.org/abs/2612.39107v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39107v1.pdf",
+    "title": "On the Parametrization of Turbulent Power-Law Spectra for Divergence-Free Homogeneous and Isotropic Vector Fields",
+    "abstract": "Homogeneous and isotropic turbulence has been studied for almost a century in contexts ranging from plasma physics and fluid dynamics to astrophysics and cosmology. This diversity of approaches has helped advance both the theory and its tools, but it also creates a practical problem: each community brings the formalisms and conventions of its own field, which can make direct comparison difficult. For instance, conventions often differ by a given factor, and spectral indices are defined inconsistently. Here we aim to provide a dictionary of sorts that unifies the various conventions found in the literature for stochastic power-law spectra of divergence-free, homogeneous, and isotropic vector fields. We then map these conventions onto a small set of parameters whose combinations uniquely identify each convention, and single out the combination of these parameters that relates the spectrum to the root-mean-square value of the field. Building on this formalism, we also propose a general parametrization of power-law spectra, which may help standardize studies of turbulence and ensure consistency across different analyses. Our results apply to, among others, stochastic magnetic fields and incompressible velocity fields, and provide a consistent basis for setting up and comparing numerical simulations.",
+    "authors": [
+      "Andrey Saveliev",
+      "Rafael Alves Batista",
+      "Feodor Mishin"
+    ],
+    "published": "2026-12-21T13:24:16Z",
+    "updated": "2026-12-21T13:24:16Z",
+    "categories": [
+      "physics.flu-dyn",
+      "physics.ao-ph",
+      "physics.comp-ph",
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.flu-dyn"
+  },
+  {
+    "arxiv_id": "2612.34700v1",
+    "url": "https://arxiv.org/abs/2612.34700v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.34700v1.pdf",
+    "title": "A Unified Dynamical Description of Maximum Energy Saturation in Plasma-Sheath-Accelerated Ions",
+    "abstract": "Predicting the maximum ion energy in Target Normal Sheath Acceleration (TNSA) is a long-standing problem, since the mechanism that limits the conversion of electron energy into ion acceleration remains still unclear. Here, we show that the adiabatic quasi-neutral plasma expansion depicts TNSA, and we identify the mechanism governing ion-energy saturation through a dynamical closure. Our closure matches the characteristic timescales of electron-energy redistribution and ion response, relating the maximum ion energy $E_{\\max}$ to the initial electron temperature $T_{e,0}$ solely through the particle masses and charges. For protons, it yields $E_{\\max}=W(m_p/m_e)\\,T_{e,0}\\simeq5.76\\,T_{e,0}$, where $m_p$ and $m_e$ are the proton and electron masses and $W$ is the Lambert function. A complementary quasi-static construction recovers the same relation, linking the expansion and sheath descriptions. We verify this prediction through kinetic simulations and 530 experimental spectra from the literature. This approach lays the ground for investigating ion-energy saturation in diverse laser-produced, space and astrophysical plasmas.",
+    "authors": [
+      "Francesco Mirani",
+      "Kevin Ambrogioni",
+      "Francesco Albertini",
+      "Marta Galbiati",
+      "Matteo Passoni",
+      "Alessandro Maffini"
+    ],
+    "published": "2026-12-21T12:51:50Z",
+    "updated": "2026-12-21T12:51:50Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2612.34535v1",
+    "url": "https://arxiv.org/abs/2612.34535v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.34535v1.pdf",
+    "title": "Study for a combined Second and Third Harmonic dispersion interferometry for plasma density measurement",
+    "abstract": "Several fusion devices have been implemented high harmonic dispersion interferometer, which has been used to measure the line-integrated electron density (LIED). This diagnostic technique is based on a laser beam which propagates through the plasma collinearly with the beam converted into one of its harmonics, typically the second-harmonic. Being the plasma a dispersive medium, the beams are subject to different phase shifts from which it is possible to retrieve the plasma free electron density. In this study, we propose the simultaneous use of more up-converted beams to collinearly probe the plasma at the same time. A third-harmonic beam may propagate collinearly to the fundamental and second-harmonic converted laser, with a small increase in the complexity of the setup. The use of more harmonics makes this device more robust to fringe skips and increases the robustness of the measurement. However, the low conversion efficiency of nonlinear crystals for higher-order harmonic generation remains one of the primary challenges to be addressed. The main advantages and issues of this proposed setup will be discussed. Estimations of the raw and processed signals in a typical fusion device scenario with a NdYAG laser will be presented, together with a schematic of a possible implementation of this diagnostic. The schematic presented here can be easily adapted to other laser wavelengths and other applications where high integrated refractive index variation is expected.",
+    "authors": [
+      "F. Filippi",
+      "D. Fiorucci",
+      "A. Fassina",
+      "M. A. Caponero",
+      "G. Rocchi",
+      "O. Tudisco",
+      "F. Alladio",
+      "P. Micozzi"
+    ],
+    "published": "2026-12-21T11:09:59Z",
+    "updated": "2026-12-21T11:09:59Z",
+    "categories": [
+      "physics.plasm-ph",
+      "physics.optics"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2612.34495v1",
+    "url": "https://arxiv.org/abs/2612.34495v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.34495v1.pdf",
+    "title": "Deterministic Description of Shot-to-Shot Fluctuations and Drifts in a 1 Hz Laser-Driven Multi-Species Ion Source",
+    "abstract": "Laser-driven ion acceleration in a plasma delivers ultrashort, multi-species ion bunches that are accelerated over micrometre scales. However, these bunches exhibit pronounced shot-to-shot fluctuations, which pose a major limitation for practical applications. The origin of these fluctuations remains unclear, largely owing to the limited shot numbers and the highly nonlinear nature of laser-plasma interactions. Here, we report on the continuous operation and production of multi-species ion bunches from a liquid leaf target for 1300 consecutive shots at 1 Hz driven by Petawatt-class laser pulses. Protons with energies exceeding 43.9 MeV are detected in parallel with fully ionised carbon and oxygen ions at 12.2 MeV/u and 11.3 MeV/u, respectively. The combination of high statistics and operational stability of the ion source enables identification and quantification of correlations between experimental observables and the shot-resolved spectral ion signal. This reveals that the majority of the signal variation can be explained by only five observables. Shot-to-shot fluctuations follow laser pulse energy, defocus and vertical astigmatism, whereas slow drifts are tracked by the centroid of the specularly reflected second harmonic, consistent with an angular drift of the ion emission. After calibration on 450 shots, a multiple linear regression model based on these observables is able to predict the measured ion signal for the remaining 850 shots with R^2 = 0.59. Since all inputs are recorded non-invasively on every shot, the model serves as a virtual diagnostic of the locally sampled ion spectrum and sheds light on a potential route towards a more reproducible laser-plasma interaction through closed-loop stabilisation.",
+    "authors": [
+      "Michael Bachhammer",
+      "Xiang Chen",
+      "Leonard Doyle",
+      "Sonja Gerlach",
+      "Luis Gwinner",
+      "Lianren He",
+      "Julia Liese",
+      "Timo Pohle",
+      "Alexander Praßelsperger",
+      "Anna-Katharina Schmidt",
+      "Florian Schweiger",
+      "Jörg Schreiber"
+    ],
+    "published": "2026-12-21T10:42:39Z",
+    "updated": "2026-12-21T10:42:39Z",
+    "categories": [
+      "physics.plasm-ph",
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2612.34415v1",
+    "url": "https://arxiv.org/abs/2612.34415v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.34415v1.pdf",
+    "title": "Hyperuniformity in the active one-component plasma",
+    "abstract": "Hyperuniformity, the anomalous suppression of long-range fluctuations, occurs in a variety of materials and biophysical processes. It is often observed in conjunction with activity. Here, we investigate this interplay in the three-dimensional one-component plasma, a prototypical class I hyperuniform system, using active Brownian, active Ornstein-Uhlenbeck and active Langevin dynamics. Using simulations, we show that all three active models remain class I hyperuniform, as the structure factor satisfies $S(k) \\sim k^2$ as $k\\to 0$. For active Langevin systems, there is an additional intermediate scaling regime where $S(k) \\sim k^α$ with $α> 2$, before crossing over to the $k^2$ scaling regime at small $k$. In terms of dynamical properties, we find a strong expected signature of caging in the mean-squared displacement in the passive limit, which is partially suppressed at higher Péclet numbers. Furthermore, we apply different definitions of active temperature to the system, and show that these do not lead to a well-defined active system temperature. This is further supported by our derivation of an analytical expression for $S(k)$ in the limit of $k\\to 0$ using a microscopic theory, which provides an approximation for a hyperuniform temperature in terms of activity parameters and interaction strength. In summary, this work presents insight into the combination of activity and hyperuniformity in the limit of strongly charged systems. We find that while activity can substantially modify structure and dynamics, the asymptotic hyperuniformity class of the system is preserved.",
+    "authors": [
+      "Christian Bair",
+      "René Wittmann",
+      "Michael A. Klatt",
+      "Erdal C. Oğuz",
+      "Hartmut Löwen",
+      "Margaret Rosenberg"
+    ],
+    "published": "2026-12-21T09:50:36Z",
+    "updated": "2026-12-21T09:50:36Z",
+    "categories": [
+      "cond-mat.stat-mech",
+      "cond-mat.soft",
+      "physics.plasm-ph"
+    ],
+    "primary_category": "cond-mat.stat-mech"
+  },
+  {
+    "arxiv_id": "2612.34224v1",
+    "url": "https://arxiv.org/abs/2612.34224v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.34224v1.pdf",
+    "title": "Effectively one-dimensional streamers in nitrogen and air",
+    "abstract": "We investigate effectively one-dimensional streamers by analyzing planar and spherically symmetric reductions of the three-dimensional fluid dynamics problem. For spherical streamers, a constant voltage results in an enhanced field ahead of the charge front, a crucial feature of positive streamers in air that allows them to propagate into regions where the electric field is below the intrinsic dielectric withstand. We consider streamers in nitrogen, where photoionization can be neglected, as well as in air, where diffusion is reduced. While positive streamers propagate in nitrogen due to diffusion, both photoionization as well as field enhancement is required for propagation in air. Our results illustrate that spherical streamers provide a one-dimensional model system that captures the relevant features of positive streamers in air while remaining a solution to the three-dimensional fluid dynamics problem.",
+    "authors": [
+      "Patrick P. Potts",
+      "Eduardo Cuervo Reyes",
+      "Edgar A. Engel"
+    ],
+    "published": "2026-12-21T07:52:08Z",
+    "updated": "2026-12-21T07:52:08Z",
+    "categories": [
+      "physics.plasm-ph",
+      "physics.flu-dyn"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2607.05930v2",
+    "url": "https://arxiv.org/abs/2607.05930v2",
+    "pdf_url": "https://arxiv.org/pdf/2607.05930v2.pdf",
+    "title": "Direct Analytical Evaluation of Electron-Impact Excitation Cross Sections via Multiconfigurational Binary Encounter Approach: Applications to Carbon Monoxide, Benzene, and Naphthalene",
+    "abstract": "We develop a multiconfigurational binary-encounter (MC-BE) framework for direct analytical evaluation of electron-impact electronic-excitation cross sections for dipole-allowed transitions from ab initio excited-state data. The method combines the threshold-modified Mott-Massey (TMMM) approximation with binary-encounter scaling. Its central extension is an effective binding energy obtained from amplitude-weighted occupied-orbital contributions in linear-response time-dependent density functional theory, without system-specific fitting. For CO, the valence-excited $\\mathrm{A}\\,{}^{1}\\!Π$ cross section reproduces the overall magnitude and energy dependence of reference data; the Rydberg-excited $\\mathrm{B}\\,{}^{1}\\!Σ^{+}$ state highlights oscillator-strength sensitivity and follows the smooth low-energy behavior of a published $R$-matrix close-coupling result outside its resonances. For benzene, the summed dipole-allowed singlet excitation cross section below the ionization potential follows the evaluated high-energy trend and agrees within 25 % over approximately 214-845 eV, while differences in the onset and cross-section profile remain at lower energies. Analysis of the optically strong Band~V reveals method-dependent redistribution of oscillator strength between the $1\\,{}^{1}E_{1u}$ and $2\\,{}^{1}E_{1u}$ states. For naphthalene, the calculated sum over dipole-allowed singlet excitations below the ionization potential shows nearly the same relative energy dependence as the apparent fluorescence cross section over 30-70 eV. At lower energies, the calculated onset of the $1\\,{}^{1}B_{2u}$ excitation at 4.66 eV is close to the observed fluorescence onset near 4.7 eV. Together, these results demonstrate a computationally inexpensive analytical approach to dipole-allowed electron-impact excitation in polyatomic molecules.",
+    "authors": [
+      "Kaoru Yamazaki"
+    ],
+    "published": "2026-07-07T07:31:49Z",
+    "updated": "2026-12-21T05:50:55Z",
+    "categories": [
+      "physics.chem-ph",
+      "physics.atm-clus",
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.chem-ph"
+  },
+  {
+    "arxiv_id": "2610.33917v2",
+    "url": "https://arxiv.org/abs/2610.33917v2",
+    "pdf_url": "https://arxiv.org/pdf/2610.33917v2.pdf",
+    "title": "Generalization of the Rosenbluth-Putvinski avalanche growth rate to the drift kinetic regime",
+    "abstract": "A new collisionless detrapping mechanism is shown to modify the rate of runaway electron (RE) generation by as much as a factor of two for strong inductive electric fields. This detrapping mechanism results from the magnetic well inherent to tokamak geometry being tilted by the strong inductive electric fields present during tokamak disruptions. The impact of this collisionless detrapping mechanism is found to be described by a single dimensionless parameter, whose identification enables the transition between distinct regimes of RE generation to be characterized. Using this composite parameter, it is shown that modifications to the avalanche growth rate by tokamak geometry across a broad range of plasma parameters collapse onto a one-dimensional curve that can be accurately fit with a two parameter function. The resulting analytical formula extends the classic Rosenbluth-Putvinski avalanche growth rate expression beyond the bounce-averaged limit into RE regimes where collisionless detrapping strongly modifies RE generation rates.",
+    "authors": [
+      "Christopher J. McDevitt",
+      "Jonathan S. Arnaud"
+    ],
+    "published": "2026-10-24T21:06:25Z",
+    "updated": "2026-12-20T22:23:27Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2612.03976v2",
+    "url": "https://arxiv.org/abs/2612.03976v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.03976v2.pdf",
+    "title": "Local Nonlinear Rigidity of Quasi-Axisymmetric Magnetohydrostatic Equilibria Near a Circular Axis",
+    "abstract": "The Garren--Boozer conjecture asserts that exact quasisymmetry throughout a toroidal volume forces a magnetohydrostatic equilibrium with scalar pressure to be axisymmetric. For quasi-axisymmetric families, we derive local obstructions to deforming a circular magnetic axis from the transverse Taylor coefficients of field strength through degree three. On an outward-decreasing pressure branch, we determine which values of the field-strength coefficients admit a first-order resonance for each toroidal mode $|m|\\ge 2$. Every first-order resonant displacement is obstructed at second order in mode $2m$ of the quasi-axisymmetry equations. For a tangent that preserves cubic quasi-axisymmetry, the cubic jet equations give a sharp lower bound on the poloidal root-mean-square variation at that frequency. This quadratic cost is least at $m=2$, the two-period fundamental. For a single resonant axis tangent, the same constants bound the total centered cubic variation under quasi-axisymmetry through degree two. In a strict toroidal vacuum, the cost is already linear, with sharp bounds attained by local harmonic potentials. Varying ten circular-axis parameters, we construct a single Zariski-open dense set on which every non-rigid resonant mode is obstructed at $2m$. The proofs apply to exact equilibrium families admitting a regular Boozer disk chart and require only finitely many derivatives on the axis, without assuming convergence of a radial power series. A companion Lean 4 development verifies the principal finite-jet and rigidity results.",
+    "authors": [
+      "Xinan Dai",
+      "Hanxiao Zhang",
+      "Tailin Wu"
+    ],
+    "published": "2026-12-02T15:07:01Z",
+    "updated": "2026-12-20T16:49:29Z",
+    "categories": [
+      "physics.plasm-ph",
+      "math-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2609.26742v3",
+    "url": "https://arxiv.org/abs/2609.26742v3",
+    "pdf_url": "https://arxiv.org/pdf/2609.26742v3.pdf",
+    "title": "Analytic toroidal 3D MHD equilibria and steady Euler flows with invariant surfaces",
+    "abstract": "Families of explicit analytic solutions of the magnetohydrodynamic equilibrium equations are presented, equivalent to steady incompressible Euler flow. The solutions are non-axisymmetric and possess exact nested toroidal flux surfaces. No expansion is made in inverse aspect ratio or in the deviation from axisymmetry. The magnetic field and flux surfaces are given explicitly in Cartesian coordinates using elementary functions. The field, current density, and scalar pressure are smooth over the toroidal domain. The pressure gradient vanishes only on the magnetic axis. One family of solutions has uniform rotational transform $ι=2$, while another family has a sheared $ι$ profile. These counterexamples to Grad's conjecture are valuable for understanding the existence and regularity of 3D equilibria and for testing numerical codes.",
+    "authors": [
+      "Matt Landreman"
+    ],
+    "published": "2026-09-22T17:27:44Z",
+    "updated": "2026-12-20T16:31:02Z",
+    "categories": [
+      "physics.plasm-ph",
+      "math.AP",
+      "physics.flu-dyn"
+    ],
+    "primary_category": "physics.plasm-ph"
+  },
+  {
+    "arxiv_id": "2606.30672v4",
+    "url": "https://arxiv.org/abs/2606.30672v4",
+    "pdf_url": "https://arxiv.org/pdf/2606.30672v4.pdf",
+    "title": "Comments on the paper \"Eliminating beam-induced depolarizing effects in the hydrogen jet target for high-precision proton beam polarimetry at the Electron-Ion Collider\"",
+    "abstract": "A critical review of the methodology used in F. Rathmann et al., Phys. Rev. Accel. Beams 29, 021001 (2026), to evaluate beam-induced depolarization of the Atomic Polarized Hydrogen Gas Jet (HJET) target at the Electron--Ion Collider (EIC) is presented. It is shown that several key assumptions underlying that analysis -- including the introduction of a photon emission threshold, the application of Fermi's Golden Rule to coherent hyperfine transitions, the interpretation of power broadening as a physical linewidth increase, and the treatment of spatial magnetic fields -- are either incorrect or internally inconsistent. As a consequence, the predicted large depolarization effects are demonstrated to be artifacts of the adopted methodology rather than genuine physical phenomena. A consistent quantum-mechanical treatment based on the time-dependent Schrödinger equation shows that beam-induced depolarization probabilities at the EIC are negligibly small.",
+    "authors": [
+      "Andrei Poblaguev"
+    ],
+    "published": "2026-06-24T21:10:24Z",
+    "updated": "2026-12-20T15:38:35Z",
+    "categories": [
+      "physics.acc-ph"
+    ],
+    "primary_category": "physics.acc-ph"
+  },
+  {
+    "arxiv_id": "2612.33395v1",
+    "url": "https://arxiv.org/abs/2612.33395v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.33395v1.pdf",
+    "title": "Orbit-invariant gyrokinetic eigenvalue solutions in stellarator flux tubes with many magnetic wells",
+    "abstract": "We extend the orbit-invariant gyrokinetic eigenvalue code MGK to three-dimensional stellarator flux tubes containing many magnetic wells, resolving competing electrostatic and electromagnetic microinstabilities. By integrating each connected trapped-orbit family separately in pitch angle and parameterizing orbits in physical bounce time, the formulation resolves slow particle passage near interior field maxima while keeping the kinetic equation one-dimensional along every orbit. For electromagnetic perturbations, applying the discrete orbit streaming-and-drift operator to the complete gyroaveraged field preserves cancellation of large parallel electron currents and eliminates spurious zero-gradient instabilities. We validate magnetic compression in the Cyclone base case and study ion-temperature-gradient (ITG) modes, trapped-electron modes (TEMs), and kinetic ballooning modes (KBMs) in Wendelstein 7-X (W7-X) high mirror. Multi-branch tracking recovers all dominant electrostatic roots across branch crossings, while at $β_e=2\\%$ ($k_yρ_s=0.3$) MGK separates two coexisting modes with close growth rates and distinct real frequencies, identifying the ITG-to-KBM transition as an exchange of dominance rather than a marginal KBM threshold. Localized KBMs agree with GENE within 1.17% in growth rate, and tests in the 149-well W7-X standard and quasi-axisymmetric equilibria confirm generality across three-dimensional geometries. A 16-point W7-X high-mirror electromagnetic $k_y$ scan completes in 311 s on a single 16 GB GPU, running 101-190 times faster per continuation step than GENE time integration on 24 CPU cores.",
+    "authors": [
+      "Jingyi Yu",
+      "Huasheng Xie"
+    ],
+    "published": "2026-12-20T15:38:04Z",
+    "updated": "2026-12-20T15:38:04Z",
+    "categories": [
+      "physics.plasm-ph"
+    ],
+    "primary_category": "physics.plasm-ph"
+  }
+]

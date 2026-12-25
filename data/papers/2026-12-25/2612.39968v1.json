@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.39968v1",
+  "url": "https://arxiv.org/abs/2612.39968v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.39968v1.pdf",
+  "title": "Sub-Grid Integration of Narrow Edge Current Profiles for Free-Boundary Tokamak Equilibrium Calculations",
+  "abstract": "Narrow current profile features in the plasma edge associated with H-mode pedestals pose a challenge for free-boundary tokamak equilibrium solvers operating on Cartesian grids. Barycentric evaluation of the toroidal current density or simple quadrature rules can lead to convergence problems and a dependence of the predicted dynamic plasma response on grid alignment. Traditionally, these cases require finer grids or adaptive refinement, often at the cost of computational speed. Exploiting the spatial smoothness of the poloidal flux, we present a sub-grid profile integration method to accurately account for sharp features in plasma profiles. We show that while cell-wise integration of the toroidal current density significantly improves solver performance and handling of non-zero edge currents, the resulting dynamic plasma response can remain sensitive to the position of the plasma relative to the computational grid. To address this, we additionally introduce a cloud-in-cell formulation that preserves the first-order spatial moments of the current distribution. Both methods are implemented in the MEQ equilibrium code suite. We demonstrate reduced grid sensitivity of vertical instability growth rate predictions for a synthetic TCV plasma and illustrate the impact of localized edge currents on the plasma boundary in ITER-like equilibria.",
+  "authors": [
+    "Cosmas Heiß",
+    "Francesco Carpanese",
+    "Antoine Merle"
+  ],
+  "published": "2026-12-23T21:03:50Z",
+  "updated": "2026-12-23T21:03:50Z",
+  "categories": [
+    "physics.plasm-ph"
+  ],
+  "primary_category": "physics.plasm-ph"
+}
