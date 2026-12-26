@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.40844v1",
+  "url": "https://arxiv.org/abs/2612.40844v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.40844v1.pdf",
+  "title": "Reverse-mode gradients of particle simulations with discrete random events and a shared field: beam-beam collisions and an agent-based epidemic",
+  "abstract": "Particle simulations combine continuous dynamics, discrete random events and a field made by the particles. Automatic differentiation holds each event at its sampled outcome; replacing events by expectations changes the model. In the proposed first-order reverse-mode estimator each particle carries a phantom with one event inverted, and a coupling term, a zero-valued density added before the field computation, carries the events' effect on other particles; the estimator's cost does not grow with the number of parameters. In a beam--beam simulation at seven published linear-collider designs its gradient of the conditioned peak luminosity agrees with central differences to 0.31\\% of the norm, where automatic differentiation and the expected-value program are up to 35\\% and 58\\% off and the smoothed derivative of stochastic automatic differentiation and straight-through, applied to each emission of the unmodified program, are biased. In an agent-based epidemic, where the coupling term is 86--93\\% of the gradient, it agrees with central differences on the attack rate at $10^4$ and $10^5$ agents except near the threshold at $10^4$ (2.06\\% off). On the peak luminosity its error at equal time is 55\\% (95\\% interval 40--74\\%) of that of central differences with 22 parameters and 38\\% (27--53\\%) with 64, and on the epidemic's attack rate 10\\% with 64, reaching equal accuracy in a fraction of the time. On the epidemic the smoothed derivative, not found biased there, is cheaper still.",
+  "authors": [
+    "Yiğitali Karaca"
+  ],
+  "published": "2026-12-24T11:52:12Z",
+  "updated": "2026-12-24T11:52:12Z",
+  "categories": [
+    "physics.comp-ph",
+    "physics.acc-ph"
+  ],
+  "primary_category": "physics.comp-ph"
+}

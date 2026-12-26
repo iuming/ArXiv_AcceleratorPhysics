@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2602.15041v2",
+  "url": "https://arxiv.org/abs/2602.15041v2",
+  "pdf_url": "https://arxiv.org/pdf/2602.15041v2.pdf",
+  "title": "VR-PIC: An entropic variance-reduction method for particle-in-cell solutions of the Vlasov-Poisson equation",
+  "abstract": "We extend the recently developed entropic and conservative variance reduction framework [M. Sadr, N. G. Hadjiconstantinou, A variance-reduced direct Monte Carlo simulation method for solving the Boltzmann equation over a wide range of rarefaction, Journal of Computational Physics 472 (2023) 111677.] to the particle-in-cell (PIC) method of solving Vlasov-Poisson equation. We show that a zeroth-order approximation that freezes the importance weights during the velocity-space kick is stable at the expense of introducing bias. Then, we propose a correction for the weight distribution using maximum cross-entropy formulation to ensure conservation laws while minimizing the introduced bias. In several test cases including Sod's shock tube and Landau damping we show that the proposed method maintains the substantial speed-up of variance reduction method compared to the PIC simulations in the low signal regime with minimal changes to the simulation code.",
+  "authors": [
+    "Victor Windhab",
+    "Andreas Adelmann",
+    "Mohsen Sadr"
+  ],
+  "published": "2026-02-04T10:50:36Z",
+  "updated": "2026-12-23T21:30:46Z",
+  "categories": [
+    "physics.comp-ph",
+    "physics.plasm-ph",
+    "stat.CO"
+  ],
+  "primary_category": "physics.comp-ph"
+}
